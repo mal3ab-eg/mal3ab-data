@@ -5,7 +5,8 @@ import { createHash } from 'node:crypto';
 
 const FD_KEY = process.env.FOOTBALL_DATA_KEY || '';
 const GEMINI_KEY = process.env.GEMINI_API_KEY || '';
-const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-flash-latest';
+const GEMINI_MODELS = (process.env.GEMINI_MODEL ? [process.env.GEMINI_MODEL] : []).concat(['gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-flash-latest']);
+let GEMINI_MODEL = GEMINI_MODELS[0];
 const OUT = 'data/data.json';
 const COMPS = ['PL', 'PD', 'SA', 'BL1', 'CL', 'PPL']; // free-tier codes; unavailable ones are skipped
 const FEEDS = JSON.parse(fs.readFileSync('scripts/feeds.json', 'utf8'));
@@ -93,12 +94,20 @@ async function summarize(items) {
     const prompt = `أنت محرر رياضي عربي. لكل خبر أدناه اكتب: عنوان عربي قصير وجذاب (title_ar)، وملخص من جملتين بالعربية البسيطة (summary_ar)، ووسم دوري أو بطولة (league_tag) مثل "الدوري المصري" أو "الدوري الإنجليزي" أو "دوري الأبطال" أو "عام". التزم بما في النص فقط ولا تضف معلومات. أعد JSON فقط: مصفوفة عناصرها {i, title_ar, summary_ar, league_tag}.\n\n` +
       todo.map((n, i) => `${i}. [${n.source}] ${n.title} | ${n.desc}`).join('\n');
     try {
-      const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent`, {
-        method: 'POST', signal: AbortSignal.timeout(60000), headers: { 'Content-Type': 'application/json', 'x-goog-api-key': GEMINI_KEY },
-        body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0.3 } }),
-      });
-      if (!res.ok) throw new Error(`gemini ${res.status}`);
-      const j = await res.json();
+      let j = null, lastErr = '';
+      for (const model of GEMINI_MODELS) {
+        for (let attempt = 0; attempt < 2 && !j; attempt++) {
+          if (attempt) await sleep(4000);
+          const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+            method: 'POST', signal: AbortSignal.timeout(60000), headers: { 'Content-Type': 'application/json', 'x-goog-api-key': GEMINI_KEY },
+            body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0.3 } }),
+          });
+          if (res.ok) { j = await res.json(); GEMINI_MODEL = model; ai.model = model; }
+          else { lastErr = `gemini ${model} ${res.status}`; log(lastErr); if (res.status === 404 || res.status === 400) break; }
+        }
+        if (j) break;
+      }
+      if (!j) throw new Error(lastErr);
       const arr = JSON.parse(j.candidates[0].content.parts[0].text);
       for (const r of arr) if (todo[r.i]) done.set(todo[r.i].url, r);
       ai.ok = true;
