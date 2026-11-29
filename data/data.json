@@ -1,31 +1,8 @@
 {
  "version": 1,
- "updated_at": "2026-11-29T07:39:47.709Z",
+ "updated_at": "2026-11-29T08:27:43.800Z",
  "delayed_scores": true,
  "matches": [
-  {
-   "id": "561972",
-   "competition": {
-    "code": "ELC",
-    "name": "Championship"
-   },
-   "utc_date": "2026-11-28T12:30:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "Lincoln City FC",
-    "short": "Lincoln City",
-    "tla": "LIN"
-   },
-   "away": {
-    "name": "Wolverhampton Wanderers FC",
-    "short": "Wolverhampton",
-    "tla": "WOL"
-   },
-   "score": {
-    "home": 0,
-    "away": 0
-   }
-  },
   {
    "id": "561973",
    "competition": {
@@ -69,6 +46,29 @@
    },
    "score": {
     "home": 1,
+    "away": 0
+   }
+  },
+  {
+   "id": "561972",
+   "competition": {
+    "code": "ELC",
+    "name": "Championship"
+   },
+   "utc_date": "2026-11-28T12:30:00Z",
+   "status": "FINISHED",
+   "home": {
+    "name": "Lincoln City FC",
+    "short": "Lincoln City",
+    "tla": "LIN"
+   },
+   "away": {
+    "name": "Wolverhampton Wanderers FC",
+    "short": "Wolverhampton",
+    "tla": "WOL"
+   },
+   "score": {
+    "home": 0,
     "away": 0
    }
   },
@@ -119,6 +119,52 @@
    }
   },
   {
+   "id": "565867",
+   "competition": {
+    "code": "BL1",
+    "name": "Bundesliga"
+   },
+   "utc_date": "2026-11-28T14:30:00Z",
+   "status": "FINISHED",
+   "home": {
+    "name": "1. FSV Mainz 05",
+    "short": "Mainz",
+    "tla": "M05"
+   },
+   "away": {
+    "name": "1. FC Union Berlin",
+    "short": "Union Berlin",
+    "tla": "UNB"
+   },
+   "score": {
+    "home": 2,
+    "away": 1
+   }
+  },
+  {
+   "id": "565874",
+   "competition": {
+    "code": "BL1",
+    "name": "Bundesliga"
+   },
+   "utc_date": "2026-11-28T14:30:00Z",
+   "status": "FINISHED",
+   "home": {
+    "name": "Hamburger SV",
+    "short": "HSV",
+    "tla": "HSV"
+   },
+   "away": {
+    "name": "FC Bayern München",
+    "short": "Bayern",
+    "tla": "FCB"
+   },
+   "score": {
+    "home": 0,
+    "away": 0
+   }
+  },
+  {
    "id": "565868",
    "competition": {
     "code": "BL1",
@@ -165,22 +211,68 @@
    }
   },
   {
-   "id": "565874",
+   "id": "561966",
    "competition": {
-    "code": "BL1",
-    "name": "Bundesliga"
+    "code": "ELC",
+    "name": "Championship"
    },
-   "utc_date": "2026-11-28T14:30:00Z",
+   "utc_date": "2026-11-28T15:00:00Z",
    "status": "FINISHED",
    "home": {
-    "name": "Hamburger SV",
-    "short": "HSV",
-    "tla": "HSV"
+    "name": "Queens Park Rangers FC",
+    "short": "QPR",
+    "tla": "QPR"
    },
    "away": {
-    "name": "FC Bayern München",
-    "short": "Bayern",
-    "tla": "FCB"
+    "name": "Sheffield United FC",
+    "short": "Sheffield Utd",
+    "tla": "SHE"
+   },
+   "score": {
+    "home": 1,
+    "away": 1
+   }
+  },
+  {
+   "id": "561975",
+   "competition": {
+    "code": "ELC",
+    "name": "Championship"
+   },
+   "utc_date": "2026-11-28T15:00:00Z",
+   "status": "FINISHED",
+   "home": {
+    "name": "West Bromwich Albion FC",
+    "short": "West Brom",
+    "tla": "WBA"
+   },
+   "away": {
+    "name": "Bristol City FC",
+    "short": "Bristol City",
+    "tla": "BRI"
+   },
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  {
+   "id": "561971",
+   "competition": {
+    "code": "ELC",
+    "name": "Championship"
+   },
+   "utc_date": "2026-11-28T15:00:00Z",
+   "status": "FINISHED",
+   "home": {
+    "name": "Derby County FC",
+    "short": "Derby County",
+    "tla": "DER"
+   },
+   "away": {
+    "name": "Watford FC",
+    "short": "Watford",
+    "tla": "WAT"
    },
    "score": {
     "home": 0,
@@ -188,25 +280,48 @@
    }
   },
   {
-   "id": "565867",
+   "id": "560652",
    "competition": {
-    "code": "BL1",
-    "name": "Bundesliga"
+    "code": "PL",
+    "name": "Premier League"
    },
-   "utc_date": "2026-11-28T14:30:00Z",
+   "utc_date": "2026-11-28T15:00:00Z",
    "status": "FINISHED",
    "home": {
-    "name": "1. FSV Mainz 05",
-    "short": "Mainz",
-    "tla": "M05"
+    "name": "Leeds United FC",
+    "short": "Leeds United",
+    "tla": "LEE"
    },
    "away": {
-    "name": "1. FC Union Berlin",
-    "short": "Union Berlin",
-    "tla": "UNB"
+    "name": "Coventry City FC",
+    "short": "Coventry City",
+    "tla": "COV"
    },
    "score": {
-    "home": 2,
+    "home": 3,
+    "away": 0
+   }
+  },
+  {
+   "id": "561967",
+   "competition": {
+    "code": "ELC",
+    "name": "Championship"
+   },
+   "utc_date": "2026-11-28T15:00:00Z",
+   "status": "FINISHED",
+   "home": {
+    "name": "Millwall FC",
+    "short": "Millwall",
+    "tla": "MIL"
+   },
+   "away": {
+    "name": "Burnley FC",
+    "short": "Burnley",
+    "tla": "BUR"
+   },
+   "score": {
+    "home": 0,
     "away": 1
    }
   },
@@ -303,121 +418,6 @@
    }
   },
   {
-   "id": "561967",
-   "competition": {
-    "code": "ELC",
-    "name": "Championship"
-   },
-   "utc_date": "2026-11-28T15:00:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "Millwall FC",
-    "short": "Millwall",
-    "tla": "MIL"
-   },
-   "away": {
-    "name": "Burnley FC",
-    "short": "Burnley",
-    "tla": "BUR"
-   },
-   "score": {
-    "home": 0,
-    "away": 1
-   }
-  },
-  {
-   "id": "561975",
-   "competition": {
-    "code": "ELC",
-    "name": "Championship"
-   },
-   "utc_date": "2026-11-28T15:00:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "West Bromwich Albion FC",
-    "short": "West Brom",
-    "tla": "WBA"
-   },
-   "away": {
-    "name": "Bristol City FC",
-    "short": "Bristol City",
-    "tla": "BRI"
-   },
-   "score": {
-    "home": 1,
-    "away": 0
-   }
-  },
-  {
-   "id": "561971",
-   "competition": {
-    "code": "ELC",
-    "name": "Championship"
-   },
-   "utc_date": "2026-11-28T15:00:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "Derby County FC",
-    "short": "Derby County",
-    "tla": "DER"
-   },
-   "away": {
-    "name": "Watford FC",
-    "short": "Watford",
-    "tla": "WAT"
-   },
-   "score": {
-    "home": 0,
-    "away": 0
-   }
-  },
-  {
-   "id": "560652",
-   "competition": {
-    "code": "PL",
-    "name": "Premier League"
-   },
-   "utc_date": "2026-11-28T15:00:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "Leeds United FC",
-    "short": "Leeds United",
-    "tla": "LEE"
-   },
-   "away": {
-    "name": "Coventry City FC",
-    "short": "Coventry City",
-    "tla": "COV"
-   },
-   "score": {
-    "home": 3,
-    "away": 0
-   }
-  },
-  {
-   "id": "561966",
-   "competition": {
-    "code": "ELC",
-    "name": "Championship"
-   },
-   "utc_date": "2026-11-28T15:00:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "Queens Park Rangers FC",
-    "short": "QPR",
-    "tla": "QPR"
-   },
-   "away": {
-    "name": "Sheffield United FC",
-    "short": "Sheffield Utd",
-    "tla": "SHE"
-   },
-   "score": {
-    "home": 1,
-    "away": 1
-   }
-  },
-  {
    "id": "564767",
    "competition": {
     "code": "PD",
@@ -441,26 +441,26 @@
    }
   },
   {
-   "id": "567357",
+   "id": "558825",
    "competition": {
-    "code": "PPL",
-    "name": "Primeira Liga"
+    "code": "DED",
+    "name": "Eredivisie"
    },
    "utc_date": "2026-11-28T15:30:00Z",
    "status": "FINISHED",
    "home": {
-    "name": "Moreirense FC",
-    "short": "Moreirense",
-    "tla": "MOR"
+    "name": "SBV Excelsior",
+    "short": "Excelsior",
+    "tla": "EXC"
    },
    "away": {
-    "name": "CD Santa Clara",
-    "short": "Santa Clara",
-    "tla": "CD "
+    "name": "Telstar 1963",
+    "short": "Telstar",
+    "tla": "TEL"
    },
    "score": {
-    "home": 0,
-    "away": 2
+    "home": 1,
+    "away": 0
    }
   },
   {
@@ -487,26 +487,26 @@
    }
   },
   {
-   "id": "558825",
+   "id": "567357",
    "competition": {
-    "code": "DED",
-    "name": "Eredivisie"
+    "code": "PPL",
+    "name": "Primeira Liga"
    },
    "utc_date": "2026-11-28T15:30:00Z",
    "status": "FINISHED",
    "home": {
-    "name": "SBV Excelsior",
-    "short": "Excelsior",
-    "tla": "EXC"
+    "name": "Moreirense FC",
+    "short": "Moreirense",
+    "tla": "MOR"
    },
    "away": {
-    "name": "Telstar 1963",
-    "short": "Telstar",
-    "tla": "TEL"
+    "name": "CD Santa Clara",
+    "short": "Santa Clara",
+    "tla": "CD "
    },
    "score": {
-    "home": 1,
-    "away": 0
+    "home": 0,
+    "away": 2
    }
   },
   {
@@ -556,26 +556,26 @@
    }
   },
   {
-   "id": "564759",
+   "id": "565870",
    "competition": {
-    "code": "PD",
-    "name": "Primera Division"
+    "code": "BL1",
+    "name": "Bundesliga"
    },
    "utc_date": "2026-11-28T17:30:00Z",
    "status": "FINISHED",
    "home": {
-    "name": "Elche CF",
-    "short": "Elche",
-    "tla": "ELC"
+    "name": "VfB Stuttgart",
+    "short": "Stuttgart",
+    "tla": "VFB"
    },
    "away": {
-    "name": "Club Atlético de Madrid",
-    "short": "Atleti",
-    "tla": "ATL"
+    "name": "Eintracht Frankfurt",
+    "short": "Frankfurt",
+    "tla": "SGE"
    },
    "score": {
     "home": 2,
-    "away": 3
+    "away": 2
    }
   },
   {
@@ -602,26 +602,26 @@
    }
   },
   {
-   "id": "565870",
+   "id": "564759",
    "competition": {
-    "code": "BL1",
-    "name": "Bundesliga"
+    "code": "PD",
+    "name": "Primera Division"
    },
    "utc_date": "2026-11-28T17:30:00Z",
    "status": "FINISHED",
    "home": {
-    "name": "VfB Stuttgart",
-    "short": "Stuttgart",
-    "tla": "VFB"
+    "name": "Elche CF",
+    "short": "Elche",
+    "tla": "ELC"
    },
    "away": {
-    "name": "Eintracht Frankfurt",
-    "short": "Frankfurt",
-    "tla": "SGE"
+    "name": "Club Atlético de Madrid",
+    "short": "Atleti",
+    "tla": "ATL"
    },
    "score": {
     "home": 2,
-    "away": 2
+    "away": 3
    }
   },
   {
@@ -668,52 +668,6 @@
    "score": {
     "home": 1,
     "away": 2
-   }
-  },
-  {
-   "id": "559614",
-   "competition": {
-    "code": "FL1",
-    "name": "Ligue 1"
-   },
-   "utc_date": "2026-11-28T19:45:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "Paris Saint-Germain FC",
-    "short": "PSG",
-    "tla": "PSG"
-   },
-   "away": {
-    "name": "FC Lorient",
-    "short": "Lorient",
-    "tla": "FCL"
-   },
-   "score": {
-    "home": 2,
-    "away": 0
-   }
-  },
-  {
-   "id": "559617",
-   "competition": {
-    "code": "FL1",
-    "name": "Ligue 1"
-   },
-   "utc_date": "2026-11-28T19:45:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "Le Mans FC",
-    "short": "Le Mans",
-    "tla": "LMF"
-   },
-   "away": {
-    "name": "Lille OSC",
-    "short": "Lille",
-    "tla": "LIL"
-   },
-   "score": {
-    "home": 2,
-    "away": 1
    }
   },
   {
@@ -786,25 +740,71 @@
    }
   },
   {
-   "id": "558819",
+   "id": "559614",
    "competition": {
-    "code": "DED",
-    "name": "Eredivisie"
+    "code": "FL1",
+    "name": "Ligue 1"
+   },
+   "utc_date": "2026-11-28T19:45:00Z",
+   "status": "FINISHED",
+   "home": {
+    "name": "Paris Saint-Germain FC",
+    "short": "PSG",
+    "tla": "PSG"
+   },
+   "away": {
+    "name": "FC Lorient",
+    "short": "Lorient",
+    "tla": "FCL"
+   },
+   "score": {
+    "home": 2,
+    "away": 0
+   }
+  },
+  {
+   "id": "559617",
+   "competition": {
+    "code": "FL1",
+    "name": "Ligue 1"
+   },
+   "utc_date": "2026-11-28T19:45:00Z",
+   "status": "FINISHED",
+   "home": {
+    "name": "Le Mans FC",
+    "short": "Le Mans",
+    "tla": "LMF"
+   },
+   "away": {
+    "name": "Lille OSC",
+    "short": "Lille",
+    "tla": "LIL"
+   },
+   "score": {
+    "home": 2,
+    "away": 1
+   }
+  },
+  {
+   "id": "564762",
+   "competition": {
+    "code": "PD",
+    "name": "Primera Division"
    },
    "utc_date": "2026-11-28T20:00:00Z",
    "status": "FINISHED",
    "home": {
-    "name": "SC Cambuur-Leeuwarden",
-    "short": "Cambuur",
-    "tla": "CAM"
+    "name": "Real Madrid CF",
+    "short": "Real Madrid",
+    "tla": "RMA"
    },
    "away": {
-    "name": "Sparta Rotterdam",
-    "short": "Sparta",
-    "tla": "SPA"
+    "name": "Deportivo Alavés",
+    "short": "Alavés",
+    "tla": "ALA"
    },
    "score": {
-    "home": 2,
+    "home": 1,
     "away": 2
    }
   },
@@ -832,25 +832,25 @@
    }
   },
   {
-   "id": "564762",
+   "id": "558819",
    "competition": {
-    "code": "PD",
-    "name": "Primera Division"
+    "code": "DED",
+    "name": "Eredivisie"
    },
    "utc_date": "2026-11-28T20:00:00Z",
    "status": "FINISHED",
    "home": {
-    "name": "Real Madrid CF",
-    "short": "Real Madrid",
-    "tla": "RMA"
+    "name": "SC Cambuur-Leeuwarden",
+    "short": "Cambuur",
+    "tla": "CAM"
    },
    "away": {
-    "name": "Deportivo Alavés",
-    "short": "Alavés",
-    "tla": "ALA"
+    "name": "Sparta Rotterdam",
+    "short": "Sparta",
+    "tla": "SPA"
    },
    "score": {
-    "home": 1,
+    "home": 2,
     "away": 2
    }
   },
@@ -884,7 +884,7 @@
     "name": "Campeonato Brasileiro Série A"
    },
    "utc_date": "2026-11-29T00:00:00Z",
-   "status": "FINISHED",
+   "status": "LIVE",
    "home": {
     "name": "Botafogo FR",
     "short": "Botafogo",
@@ -896,8 +896,8 @@
     "tla": "BAH"
    },
    "score": {
-    "home": 1,
-    "away": 2
+    "home": 0,
+    "away": 1
    }
   },
   {
@@ -947,29 +947,6 @@
    }
   },
   {
-   "id": "561976",
-   "competition": {
-    "code": "ELC",
-    "name": "Championship"
-   },
-   "utc_date": "2026-11-29T12:00:00Z",
-   "status": "SCHEDULED",
-   "home": {
-    "name": "Swansea City AFC",
-    "short": "Swansea",
-    "tla": "SWA"
-   },
-   "away": {
-    "name": "Cardiff City FC",
-    "short": "Cardiff",
-    "tla": "CAR"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   }
-  },
-  {
    "id": "560656",
    "competition": {
     "code": "PL",
@@ -986,6 +963,29 @@
     "name": "Liverpool FC",
     "short": "Liverpool",
     "tla": "LIV"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   }
+  },
+  {
+   "id": "561976",
+   "competition": {
+    "code": "ELC",
+    "name": "Championship"
+   },
+   "utc_date": "2026-11-29T12:00:00Z",
+   "status": "SCHEDULED",
+   "home": {
+    "name": "Swansea City AFC",
+    "short": "Swansea",
+    "tla": "SWA"
+   },
+   "away": {
+    "name": "Cardiff City FC",
+    "short": "Cardiff",
+    "tla": "CAR"
    },
    "score": {
     "home": null,
@@ -1016,6 +1016,29 @@
    }
   },
   {
+   "id": "558821",
+   "competition": {
+    "code": "DED",
+    "name": "Eredivisie"
+   },
+   "utc_date": "2026-11-29T13:30:00Z",
+   "status": "SCHEDULED",
+   "home": {
+    "name": "Fortuna Sittard",
+    "short": "Sittard",
+    "tla": "SIT"
+   },
+   "away": {
+    "name": "SC Heerenveen",
+    "short": "Heerenveen",
+    "tla": "HEE"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   }
+  },
+  {
    "id": "558824",
    "competition": {
     "code": "DED",
@@ -1039,22 +1062,22 @@
    }
   },
   {
-   "id": "558821",
+   "id": "558509",
    "competition": {
-    "code": "DED",
-    "name": "Eredivisie"
+    "code": "SA",
+    "name": "Serie A"
    },
-   "utc_date": "2026-11-29T13:30:00Z",
+   "utc_date": "2026-11-29T14:00:00Z",
    "status": "SCHEDULED",
    "home": {
-    "name": "Fortuna Sittard",
-    "short": "Sittard",
-    "tla": "SIT"
+    "name": "US Sassuolo Calcio",
+    "short": "Sassuolo",
+    "tla": "SAS"
    },
    "away": {
-    "name": "SC Heerenveen",
-    "short": "Heerenveen",
-    "tla": "HEE"
+    "name": "SSC Napoli",
+    "short": "Napoli",
+    "tla": "NAP"
    },
    "score": {
     "home": null,
@@ -1085,22 +1108,45 @@
    }
   },
   {
-   "id": "558509",
+   "id": "560659",
    "competition": {
-    "code": "SA",
-    "name": "Serie A"
+    "code": "PL",
+    "name": "Premier League"
    },
-   "utc_date": "2026-11-29T14:00:00Z",
+   "utc_date": "2026-11-29T14:05:00Z",
    "status": "SCHEDULED",
    "home": {
-    "name": "US Sassuolo Calcio",
-    "short": "Sassuolo",
-    "tla": "SAS"
+    "name": "Brighton & Hove Albion FC",
+    "short": "Brighton Hove",
+    "tla": "BHA"
    },
    "away": {
-    "name": "SSC Napoli",
-    "short": "Napoli",
-    "tla": "NAP"
+    "name": "Newcastle United FC",
+    "short": "Newcastle",
+    "tla": "NEW"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   }
+  },
+  {
+   "id": "560661",
+   "competition": {
+    "code": "PL",
+    "name": "Premier League"
+   },
+   "utc_date": "2026-11-29T14:05:00Z",
+   "status": "SCHEDULED",
+   "home": {
+    "name": "Crystal Palace FC",
+    "short": "Crystal Palace",
+    "tla": "CRY"
+   },
+   "away": {
+    "name": "Hull City AFC",
+    "short": "Hull City",
+    "tla": "HUL"
    },
    "score": {
     "home": null,
@@ -1147,52 +1193,6 @@
     "name": "AFC Bournemouth",
     "short": "Bournemouth",
     "tla": "BOU"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   }
-  },
-  {
-   "id": "560661",
-   "competition": {
-    "code": "PL",
-    "name": "Premier League"
-   },
-   "utc_date": "2026-11-29T14:05:00Z",
-   "status": "SCHEDULED",
-   "home": {
-    "name": "Crystal Palace FC",
-    "short": "Crystal Palace",
-    "tla": "CRY"
-   },
-   "away": {
-    "name": "Hull City AFC",
-    "short": "Hull City",
-    "tla": "HUL"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   }
-  },
-  {
-   "id": "560659",
-   "competition": {
-    "code": "PL",
-    "name": "Premier League"
-   },
-   "utc_date": "2026-11-29T14:05:00Z",
-   "status": "SCHEDULED",
-   "home": {
-    "name": "Brighton & Hove Albion FC",
-    "short": "Brighton Hove",
-    "tla": "BHA"
-   },
-   "away": {
-    "name": "Newcastle United FC",
-    "short": "Newcastle",
-    "tla": "NEW"
    },
    "score": {
     "home": null,
@@ -1292,29 +1292,6 @@
    }
   },
   {
-   "id": "565871",
-   "competition": {
-    "code": "BL1",
-    "name": "Bundesliga"
-   },
-   "utc_date": "2026-11-29T16:30:00Z",
-   "status": "SCHEDULED",
-   "home": {
-    "name": "TSG 1899 Hoffenheim",
-    "short": "Hoffenheim",
-    "tla": "TSG"
-   },
-   "away": {
-    "name": "FC Augsburg",
-    "short": "Augsburg",
-    "tla": "FCA"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   }
-  },
-  {
    "id": "560654",
    "competition": {
     "code": "PL",
@@ -1331,6 +1308,29 @@
     "name": "Manchester City FC",
     "short": "Man City",
     "tla": "MCI"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   }
+  },
+  {
+   "id": "565871",
+   "competition": {
+    "code": "BL1",
+    "name": "Bundesliga"
+   },
+   "utc_date": "2026-11-29T16:30:00Z",
+   "status": "SCHEDULED",
+   "home": {
+    "name": "TSG 1899 Hoffenheim",
+    "short": "Hoffenheim",
+    "tla": "TSG"
+   },
+   "away": {
+    "name": "FC Augsburg",
+    "short": "Augsburg",
+    "tla": "FCA"
    },
    "score": {
     "home": null,
@@ -1430,22 +1430,22 @@
    }
   },
   {
-   "id": "558822",
+   "id": "555104",
    "competition": {
-    "code": "DED",
-    "name": "Eredivisie"
+    "code": "BSA",
+    "name": "Campeonato Brasileiro Série A"
    },
    "utc_date": "2026-11-29T19:00:00Z",
    "status": "SCHEDULED",
    "home": {
-    "name": "NEC",
-    "short": "NEC",
-    "tla": "NEC"
+    "name": "Coritiba FBC",
+    "short": "Coritiba",
+    "tla": "COR"
    },
    "away": {
-    "name": "FC Twente '65",
-    "short": "Twente",
-    "tla": "TWE"
+    "name": "CR Flamengo",
+    "short": "Flamengo",
+    "tla": "FLA"
    },
    "score": {
     "home": null,
@@ -1476,45 +1476,22 @@
    }
   },
   {
-   "id": "555104",
+   "id": "558822",
    "competition": {
-    "code": "BSA",
-    "name": "Campeonato Brasileiro Série A"
+    "code": "DED",
+    "name": "Eredivisie"
    },
    "utc_date": "2026-11-29T19:00:00Z",
    "status": "SCHEDULED",
    "home": {
-    "name": "Coritiba FBC",
-    "short": "Coritiba",
-    "tla": "COR"
+    "name": "NEC",
+    "short": "NEC",
+    "tla": "NEC"
    },
    "away": {
-    "name": "CR Flamengo",
-    "short": "Flamengo",
-    "tla": "FLA"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   }
-  },
-  {
-   "id": "559615",
-   "competition": {
-    "code": "FL1",
-    "name": "Ligue 1"
-   },
-   "utc_date": "2026-11-29T19:45:00Z",
-   "status": "SCHEDULED",
-   "home": {
-    "name": "Olympique Lyonnais",
-    "short": "Olympique Lyon",
-    "tla": "LYO"
-   },
-   "away": {
-    "name": "AS Monaco FC",
-    "short": "Monaco",
-    "tla": "ASM"
+    "name": "FC Twente '65",
+    "short": "Twente",
+    "tla": "TWE"
    },
    "score": {
     "home": null,
@@ -1538,6 +1515,29 @@
     "name": "Juventus FC",
     "short": "Juventus",
     "tla": "JUV"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   }
+  },
+  {
+   "id": "559615",
+   "competition": {
+    "code": "FL1",
+    "name": "Ligue 1"
+   },
+   "utc_date": "2026-11-29T19:45:00Z",
+   "status": "SCHEDULED",
+   "home": {
+    "name": "Olympique Lyonnais",
+    "short": "Olympique Lyon",
+    "tla": "LYO"
+   },
+   "away": {
+    "name": "AS Monaco FC",
+    "short": "Monaco",
+    "tla": "ASM"
    },
    "score": {
     "home": null,
@@ -1591,6 +1591,29 @@
    }
   },
   {
+   "id": "555107",
+   "competition": {
+    "code": "BSA",
+    "name": "Campeonato Brasileiro Série A"
+   },
+   "utc_date": "2026-11-29T21:30:00Z",
+   "status": "SCHEDULED",
+   "home": {
+    "name": "Mirassol FC",
+    "short": "Mirassol",
+    "tla": "MIR"
+   },
+   "away": {
+    "name": "CA Paranaense",
+    "short": "Paranaense",
+    "tla": "CAP"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   }
+  },
+  {
    "id": "555103",
    "competition": {
     "code": "BSA",
@@ -1630,29 +1653,6 @@
     "name": "RB Bragantino",
     "short": "Bragantino",
     "tla": "RBB"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   }
-  },
-  {
-   "id": "555107",
-   "competition": {
-    "code": "BSA",
-    "name": "Campeonato Brasileiro Série A"
-   },
-   "utc_date": "2026-11-29T21:30:00Z",
-   "status": "SCHEDULED",
-   "home": {
-    "name": "Mirassol FC",
-    "short": "Mirassol",
-    "tla": "MIR"
-   },
-   "away": {
-    "name": "CA Paranaense",
-    "short": "Paranaense",
-    "tla": "CAP"
    },
    "score": {
     "home": null,
@@ -1752,29 +1752,6 @@
    }
   },
   {
-   "id": "567359",
-   "competition": {
-    "code": "PPL",
-    "name": "Primeira Liga"
-   },
-   "utc_date": "2026-11-30T20:15:00Z",
-   "status": "SCHEDULED",
-   "home": {
-    "name": "Casa Pia AC",
-    "short": "Casa Pia",
-    "tla": "CAS"
-   },
-   "away": {
-    "name": "Sporting Clube de Braga",
-    "short": "Braga",
-    "tla": "SCB"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   }
-  },
-  {
    "id": "567360",
    "competition": {
     "code": "PPL",
@@ -1791,6 +1768,29 @@
     "name": "FC Famalicão",
     "short": "Famalicão",
     "tla": "FAM"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   }
+  },
+  {
+   "id": "567359",
+   "competition": {
+    "code": "PPL",
+    "name": "Primeira Liga"
+   },
+   "utc_date": "2026-11-30T20:15:00Z",
+   "status": "SCHEDULED",
+   "home": {
+    "name": "Casa Pia AC",
+    "short": "Casa Pia",
+    "tla": "CAS"
+   },
+   "away": {
+    "name": "Sporting Clube de Braga",
+    "short": "Braga",
+    "tla": "SCB"
    },
    "score": {
     "home": null,
@@ -3113,6 +3113,96 @@
  ],
  "news": [
   {
+   "id": "6f870bd8748c",
+   "source": "اليوم السابع",
+   "url": "https://www.youm7.com/story/2026/11/29/بيراميدز-يتصدر-ترتيب-الدوري-المصري-الممتاز-قبل-انطلاق-الجولة-العاشرة/7634499",
+   "published_at": "2026-11-29T08:28:31.484Z",
+   "title_ar": "بيراميدز على قمة الدوري المصري",
+   "summary_ar": "يعتلي فريق بيراميدز صدارة ترتيب مسابقة الدوري المصري الممتاز برصيد 27 نقطة. يأتي هذا الصدارة قبل انطلاق منافسات الجولة العاشرة من بطولة الدوري الممتاز.",
+   "league_tag": "الدوري المصري",
+   "ai_written": true
+  },
+  {
+   "id": "16216f1411fc",
+   "source": "اليوم السابع",
+   "url": "https://www.youm7.com/story/2026/11/29/الأهلي-يبدأ-رحلة-تصحيح-المسار-أمام-أول-أغسطس-الأنجولى-الليلة/7634133",
+   "published_at": "2026-11-29T08:28:31.484Z",
+   "title_ar": "الأهلي يواجه أول أغسطس بالكونفدرالية",
+   "summary_ar": "تتجه أنظار جماهير النادي الأهلي مساء اليوم إلى استاد القاهرة الدولي لمتابعة المواجهة المرتقبة. يلتقي الفريقان في افتتاح مشوار دور المجموعات لبطولة كأس الكونفدرالية الأفريقية.",
+   "league_tag": "عام",
+   "ai_written": true
+  },
+  {
+   "id": "d9432074f17d",
+   "source": "اليوم السابع",
+   "url": "https://www.youm7.com/story/2026/11/29/لاعبو-الزمالك-يترقبون-صرف-جزء-من-مستحقاتهم-المالية/7635031",
+   "published_at": "2026-11-29T08:28:31.484Z",
+   "title_ar": "لاعبو الزمالك يترقبون المستحقات",
+   "summary_ar": "يترقب لاعبو الفريق الأول لكرة القدم بنادي الزمالك تحرك مجلس الإدارة لصرف المستحقات المتأخرة. يأتي ذلك خلال شهر ديسمبر بعدما حصل اللاعبون على وعد سابق من الإدارة.",
+   "league_tag": "الدوري المصري",
+   "ai_written": true
+  },
+  {
+   "id": "ec6fab868b97",
+   "source": "اليوم السابع",
+   "url": "https://www.youm7.com/story/2026/11/29/اتحاد-الكرة-يضيف-بند-الخطاب-الإعلامي-فى-عقد-على-ماهر/7634981",
+   "published_at": "2026-11-29T08:28:31.484Z",
+   "title_ar": "بند جديد في عقد على ماهر",
+   "summary_ar": "قرر مجلس إدارة اتحاد الكرة إضافة بند في عقد على ماهر يتعلق بالخطاب الإعلامي. يهدف هذا البند إلى ضبط التصريحات ومنع الدخول في مناوشات مع الأندية أو الجماهير.",
+   "league_tag": "عام",
+   "ai_written": true
+  },
+  {
+   "id": "a85330072a5e",
+   "source": "اليوم السابع",
+   "url": "https://www.youm7.com/story/2026/11/29/5-معلومات-عن-مباراة-الأهلي-أمام-أول-أغسطس-الأنجولي-اليوم/7634127",
+   "published_at": "2026-11-29T08:28:31.484Z",
+   "title_ar": "الأهلي يستعد لأول أغسطس الأفريقي",
+   "summary_ar": "يستعد النادي الأهلي لخوض مواجهة مهمة أمام أول أغسطس الأنجولي مساء اليوم الأحد. تقام المباراة على استاد القاهرة الدولي ضمن منافسات الجولة الأولى لدور المجموعات بالكونفدرالية.",
+   "league_tag": "عام",
+   "ai_written": true
+  },
+  {
+   "id": "de4c823d3249",
+   "source": "اليوم السابع",
+   "url": "https://www.youm7.com/story/2026/11/29/الزمالك-يسافر-إلى-الجزائر-الثلاثاء-بطائرة-عادية-استعدادًا-لمواجهة-المولودية/7635017",
+   "published_at": "2026-11-29T08:28:31.484Z",
+   "title_ar": "الزمالك يشد الرحال إلى الجزائر",
+   "summary_ar": "استقر مجلس إدارة نادي الزمالك على سفر بعثة فريق الكرة إلى الجزائر صباح الثلاثاء. تقري الرحلة على متن طائرة عادية استعداداً لمواجهة المولودية.",
+   "league_tag": "الدوري المصري",
+   "ai_written": true
+  },
+  {
+   "id": "6d7fce5858f4",
+   "source": "اليوم السابع",
+   "url": "https://www.youm7.com/story/2026/11/29/حسين-عبد-اللطيف-يستعين-بدورة-سويسرا-لدراسة-كولومبيا-قبل-لقاء/7634984",
+   "published_at": "2026-11-29T08:28:31.484Z",
+   "title_ar": "دراسة كولومبيا لمونديال الناشئين",
+   "summary_ar": "استعان حسين عبد اللطيف بدورة الصداقة الودية في سويسرا لدراسة منتخب كولومبيا جيداً. يأتي ذلك استعداداً للمواجهة المرتقبة بين المنتخبين في دور الـ32 لكأس العالم للناشئين في قطر.",
+   "league_tag": "عام",
+   "ai_written": true
+  },
+  {
+   "id": "57a948f75b18",
+   "source": "اليوم السابع",
+   "url": "https://www.youm7.com/story/2026/11/29/غياب-الأهلي-والزمالك-يشعل-الجولة-الثالثة-لكأس-عاصمة-مصر-اعرف/7634224",
+   "published_at": "2026-11-29T08:28:31.484Z",
+   "title_ar": "انطلاق الجولة الثالثة لكأس عاصمة مصر",
+   "summary_ar": "تتجه الأنظار نحو منافسات الجولة الثالثة من بطولة كأس عاصمة مصر التي تنطلق بعد غد الثلاثاء. تشهد الجولة مواجهات جديدة بين الأندية المشاركة وسط غياب الأهلي والزمالك.",
+   "league_tag": "الدوري المصري",
+   "ai_written": true
+  },
+  {
+   "id": "12a88b81ae46",
+   "source": "Sky Sports",
+   "url": "https://www.skysports.com/cricket/live-blog/12040/13617441/australia-vs-england-fourth-t20-live-latest-cricket-score-and-updates-from-the-sydney-cricket-ground-as-harry-brooks-side-target-series-win",
+   "published_at": "2026-11-29T07:55:00.000Z",
+   "title_ar": "England slip to 15-2 batting first as look to wrap up series win over Australia LIVE!",
+   "summary_ar": "",
+   "league_tag": "عام",
+   "ai_written": false
+  },
+  {
    "id": "cbe13d42e171",
    "source": "Sky Sports",
    "url": "https://www.skysports.com/watch/video/13617863/watch-ombudsman-storms-to-japan-cup-success",
@@ -3230,16 +3320,6 @@
    "title_ar": "بداية كارثية لبوكيتينو وسقوط ثقيل لمانشستر يونايتد",
    "summary_ar": "تلقى مانشستر يونايتد هزيمته الثانية على التوالي برباعية نظيفة، وهذه المرة أمام برينتفورد في أول مباراة يقودها المدرب ماوريسيو بوكيتينو على ملعب أولد ترافورد.",
    "league_tag": "الدوري الإنجليزي",
-   "ai_written": true
-  },
-  {
-   "id": "f7d814f3d9e2",
-   "source": "Sky Sports",
-   "url": "https://www.skysports.com/football/motherwell-vs-hibernian/report/558420",
-   "published_at": "2026-11-28T20:00:00.000Z",
-   "title_ar": "ماذرويل يغادر مراكز الهبوط بفوز مريح على هيبرنيان",
-   "summary_ar": "قفز فريق ماذرويل فوق ضيفه هيبرنيان مبتعداً عن مركز ملحق الهبوط في الدوري الاسكتلندي الممتاز. جاء ذلك بعد تحقيق فوز مستحق بثلاثية نظيفة على ملعبه فير بارك.",
-   "league_tag": "عام",
    "ai_written": true
   },
   {
