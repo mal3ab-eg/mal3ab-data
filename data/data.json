@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-11-29T07:33:42.250Z",
+ "updated_at": "2026-11-29T07:36:21.688Z",
  "delayed_scores": true,
  "matches": [
   {
@@ -119,29 +119,6 @@
    }
   },
   {
-   "id": "565868",
-   "competition": {
-    "code": "BL1",
-    "name": "Bundesliga"
-   },
-   "utc_date": "2026-11-28T14:30:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "SC Paderborn 07",
-    "short": "SC Paderborn",
-    "tla": "SCP"
-   },
-   "away": {
-    "name": "FC Schalke 04",
-    "short": "Schalke",
-    "tla": "S04"
-   },
-   "score": {
-    "home": 8,
-    "away": 1
-   }
-  },
-  {
    "id": "565866",
    "competition": {
     "code": "BL1",
@@ -162,6 +139,29 @@
    "score": {
     "home": 5,
     "away": 0
+   }
+  },
+  {
+   "id": "565868",
+   "competition": {
+    "code": "BL1",
+    "name": "Bundesliga"
+   },
+   "utc_date": "2026-11-28T14:30:00Z",
+   "status": "FINISHED",
+   "home": {
+    "name": "SC Paderborn 07",
+    "short": "SC Paderborn",
+    "tla": "SCP"
+   },
+   "away": {
+    "name": "FC Schalke 04",
+    "short": "Schalke",
+    "tla": "S04"
+   },
+   "score": {
+    "home": 8,
+    "away": 1
    }
   },
   {
@@ -207,6 +207,29 @@
    },
    "score": {
     "home": 0,
+    "away": 0
+   }
+  },
+  {
+   "id": "561965",
+   "competition": {
+    "code": "ELC",
+    "name": "Championship"
+   },
+   "utc_date": "2026-11-28T15:00:00Z",
+   "status": "FINISHED",
+   "home": {
+    "name": "Wrexham AFC",
+    "short": "Wrexham",
+    "tla": "WRE"
+   },
+   "away": {
+    "name": "Portsmouth FC",
+    "short": "Portsmouth",
+    "tla": "POR"
+   },
+   "score": {
+    "home": 1,
     "away": 0
    }
   },
@@ -303,7 +326,7 @@
    }
   },
   {
-   "id": "561965",
+   "id": "561971",
    "competition": {
     "code": "ELC",
     "name": "Championship"
@@ -311,17 +334,17 @@
    "utc_date": "2026-11-28T15:00:00Z",
    "status": "FINISHED",
    "home": {
-    "name": "Wrexham AFC",
-    "short": "Wrexham",
-    "tla": "WRE"
+    "name": "Derby County FC",
+    "short": "Derby County",
+    "tla": "DER"
    },
    "away": {
-    "name": "Portsmouth FC",
-    "short": "Portsmouth",
-    "tla": "POR"
+    "name": "Watford FC",
+    "short": "Watford",
+    "tla": "WAT"
    },
    "score": {
-    "home": 1,
+    "home": 0,
     "away": 0
    }
   },
@@ -391,29 +414,6 @@
    },
    "score": {
     "home": 1,
-    "away": 0
-   }
-  },
-  {
-   "id": "561971",
-   "competition": {
-    "code": "ELC",
-    "name": "Championship"
-   },
-   "utc_date": "2026-11-28T15:00:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "Derby County FC",
-    "short": "Derby County",
-    "tla": "DER"
-   },
-   "away": {
-    "name": "Watford FC",
-    "short": "Watford",
-    "tla": "WAT"
-   },
-   "score": {
-    "home": 0,
     "away": 0
    }
   },
@@ -786,6 +786,29 @@
    }
   },
   {
+   "id": "576807",
+   "competition": {
+    "code": "CLI",
+    "name": "Copa Libertadores"
+   },
+   "utc_date": "2026-11-28T20:00:00Z",
+   "status": "FINISHED",
+   "home": {
+    "name": "SE Palmeiras",
+    "short": "Palmeiras",
+    "tla": "PAL"
+   },
+   "away": {
+    "name": "Estudiantes de La Plata",
+    "short": "Estudiantes LP",
+    "tla": "EST"
+   },
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  {
    "id": "558819",
    "competition": {
     "code": "DED",
@@ -829,29 +852,6 @@
    "score": {
     "home": 1,
     "away": 2
-   }
-  },
-  {
-   "id": "576807",
-   "competition": {
-    "code": "CLI",
-    "name": "Copa Libertadores"
-   },
-   "utc_date": "2026-11-28T20:00:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "SE Palmeiras",
-    "short": "Palmeiras",
-    "tla": "PAL"
-   },
-   "away": {
-    "name": "Estudiantes de La Plata",
-    "short": "Estudiantes LP",
-    "tla": "EST"
-   },
-   "score": {
-    "home": 1,
-    "away": 0
    }
   },
   {
@@ -1430,29 +1430,6 @@
    }
   },
   {
-   "id": "555109",
-   "competition": {
-    "code": "BSA",
-    "name": "Campeonato Brasileiro Série A"
-   },
-   "utc_date": "2026-11-29T19:00:00Z",
-   "status": "SCHEDULED",
-   "home": {
-    "name": "EC Vitória",
-    "short": "Vitória",
-    "tla": "VIT"
-   },
-   "away": {
-    "name": "Santos FC",
-    "short": "Santos",
-    "tla": "SAN"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   }
-  },
-  {
    "id": "558822",
    "competition": {
     "code": "DED",
@@ -1469,6 +1446,29 @@
     "name": "FC Twente '65",
     "short": "Twente",
     "tla": "TWE"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   }
+  },
+  {
+   "id": "555109",
+   "competition": {
+    "code": "BSA",
+    "name": "Campeonato Brasileiro Série A"
+   },
+   "utc_date": "2026-11-29T19:00:00Z",
+   "status": "SCHEDULED",
+   "home": {
+    "name": "EC Vitória",
+    "short": "Vitória",
+    "tla": "VIT"
+   },
+   "away": {
+    "name": "Santos FC",
+    "short": "Santos",
+    "tla": "SAN"
    },
    "score": {
     "home": null,
@@ -1499,29 +1499,6 @@
    }
   },
   {
-   "id": "558511",
-   "competition": {
-    "code": "SA",
-    "name": "Serie A"
-   },
-   "utc_date": "2026-11-29T19:45:00Z",
-   "status": "SCHEDULED",
-   "home": {
-    "name": "Como 1907",
-    "short": "Como 1907",
-    "tla": "COM"
-   },
-   "away": {
-    "name": "Juventus FC",
-    "short": "Juventus",
-    "tla": "JUV"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   }
-  },
-  {
    "id": "559615",
    "competition": {
     "code": "FL1",
@@ -1538,6 +1515,29 @@
     "name": "AS Monaco FC",
     "short": "Monaco",
     "tla": "ASM"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   }
+  },
+  {
+   "id": "558511",
+   "competition": {
+    "code": "SA",
+    "name": "Serie A"
+   },
+   "utc_date": "2026-11-29T19:45:00Z",
+   "status": "SCHEDULED",
+   "home": {
+    "name": "Como 1907",
+    "short": "Como 1907",
+    "tla": "COM"
+   },
+   "away": {
+    "name": "Juventus FC",
+    "short": "Juventus",
+    "tla": "JUV"
    },
    "score": {
     "home": null,
@@ -3113,20 +3113,10 @@
  ],
  "news": [
   {
-   "id": "ec6fab868b97",
-   "source": "اليوم السابع",
-   "url": "https://www.youm7.com/story/2026/11/29/اتحاد-الكرة-يضيف-بند-الخطاب-الإعلامي-فى-عقد-على-ماهر/7634981",
-   "published_at": "2026-11-29T07:34:30.098Z",
-   "title_ar": "اتحاد الكرة يضيف بند الخطاب الإعلامي فى عقد على ماهر",
-   "summary_ar": "",
-   "league_tag": "عام",
-   "ai_written": false
-  },
-  {
    "id": "a85330072a5e",
    "source": "اليوم السابع",
    "url": "https://www.youm7.com/story/2026/11/29/5-معلومات-عن-مباراة-الأهلي-أمام-أول-أغسطس-الأنجولي-اليوم/7634127",
-   "published_at": "2026-11-29T07:34:30.098Z",
+   "published_at": "2026-11-29T07:37:08.969Z",
    "title_ar": "5 معلومات عن مباراة الأهلي أمام أول أغسطس الأنجولي اليوم بالكونفدرالية",
    "summary_ar": "",
    "league_tag": "عام",
@@ -3136,7 +3126,7 @@
    "id": "de4c823d3249",
    "source": "اليوم السابع",
    "url": "https://www.youm7.com/story/2026/11/29/الزمالك-يسافر-إلى-الجزائر-الثلاثاء-بطائرة-عادية-استعدادًا-لمواجهة-المولودية/7635017",
-   "published_at": "2026-11-29T07:34:30.098Z",
+   "published_at": "2026-11-29T07:37:08.969Z",
    "title_ar": "الزمالك يسافر إلى الجزائر الثلاثاء بطائرة عادية استعدادًا لمواجهة المولودية",
    "summary_ar": "",
    "league_tag": "عام",
@@ -3146,7 +3136,7 @@
    "id": "6d7fce5858f4",
    "source": "اليوم السابع",
    "url": "https://www.youm7.com/story/2026/11/29/حسين-عبد-اللطيف-يستعين-بدورة-سويسرا-لدراسة-كولومبيا-قبل-لقاء/7634984",
-   "published_at": "2026-11-29T07:34:30.098Z",
+   "published_at": "2026-11-29T07:37:08.969Z",
    "title_ar": "حسين عبد اللطيف يستعين بدورة سويسرا لدراسة كولومبيا قبل لقاء مونديال الناشئين",
    "summary_ar": "",
    "league_tag": "عام",
@@ -3156,7 +3146,7 @@
    "id": "57a948f75b18",
    "source": "اليوم السابع",
    "url": "https://www.youm7.com/story/2026/11/29/غياب-الأهلي-والزمالك-يشعل-الجولة-الثالثة-لكأس-عاصمة-مصر-اعرف/7634224",
-   "published_at": "2026-11-29T07:34:30.098Z",
+   "published_at": "2026-11-29T07:37:08.969Z",
    "title_ar": "غياب الأهلي والزمالك يشعل الجولة الثالثة لكأس عاصمة مصر.. اعرف جدول المباريات",
    "summary_ar": "",
    "league_tag": "عام",
@@ -3166,7 +3156,7 @@
    "id": "3db2ec19b678",
    "source": "اليوم السابع",
    "url": "https://www.youm7.com/story/2026/11/29/القيد-الشتوي-فى-الدوري-اتحاد-الكرة-يحدد-موعد-فتح-وغلق/7634979",
-   "published_at": "2026-11-29T07:34:30.098Z",
+   "published_at": "2026-11-29T07:37:08.969Z",
    "title_ar": "القيد الشتوي فى الدوري.. اتحاد الكرة يحدد موعد فتح وغلق باب الانتقالات",
    "summary_ar": "",
    "league_tag": "عام",
@@ -3176,7 +3166,7 @@
    "id": "90e94bed093e",
    "source": "اليوم السابع",
    "url": "https://www.youm7.com/story/2026/11/29/79-عاما-على-ميلاد-أسطورة-الدراويش-أرقام-وإنجازات-لا-تنسى/7634172",
-   "published_at": "2026-11-29T07:34:30.098Z",
+   "published_at": "2026-11-29T07:37:08.969Z",
    "title_ar": "79 عاما على ميلاد أسطورة الدراويش.. أرقام وإنجازات لا تنسى لـ علي أبوجريشة",
    "summary_ar": "",
    "league_tag": "عام",
@@ -3186,8 +3176,18 @@
    "id": "d9432074f17d",
    "source": "اليوم السابع",
    "url": "https://www.youm7.com/story/2026/11/29/لاعبو-الزمالك-يترقبون-صرف-جزء-من-مستحقاتهم-المالية/7635031",
-   "published_at": "2026-11-29T07:34:30.097Z",
+   "published_at": "2026-11-29T07:37:08.968Z",
    "title_ar": "لاعبو الزمالك يترقبون صرف جزء من مستحقاتهم المالية",
+   "summary_ar": "",
+   "league_tag": "عام",
+   "ai_written": false
+  },
+  {
+   "id": "ec6fab868b97",
+   "source": "اليوم السابع",
+   "url": "https://www.youm7.com/story/2026/11/29/اتحاد-الكرة-يضيف-بند-الخطاب-الإعلامي-فى-عقد-على-ماهر/7634981",
+   "published_at": "2026-11-29T07:37:08.968Z",
+   "title_ar": "اتحاد الكرة يضيف بند الخطاب الإعلامي فى عقد على ماهر",
    "summary_ar": "",
    "league_tag": "عام",
    "ai_written": false
