@@ -17,7 +17,7 @@ let old = {};
 try { old = JSON.parse(fs.readFileSync(OUT, 'utf8')); } catch {}
 
 async function fd(path) {
-  const res = await fetch('https://api.football-data.org/v4' + path, { headers: { 'X-Auth-Token': FD_KEY } });
+  const res = await fetch('https://api.football-data.org/v4' + path, { headers: { 'X-Auth-Token': FD_KEY }, signal: AbortSignal.timeout(20000) });
   if (!res.ok) throw new Error(`football-data ${path} -> ${res.status}`);
   return res.json();
 }
@@ -67,7 +67,7 @@ async function getNews() {
   const items = [];
   for (const f of FEEDS) {
     try {
-      const res = await fetch(f.url, { headers: { 'User-Agent': 'Mozilla/5.0 Mal3abBot' } });
+      const res = await fetch(f.url, { headers: { 'User-Agent': 'Mozilla/5.0 Mal3abBot' }, signal: AbortSignal.timeout(15000) });
       if (!res.ok) throw new Error(res.status);
       const xml = await res.text();
       for (const raw of xml.split(/<item[ >]/i).slice(1, 9)) {
@@ -94,7 +94,7 @@ async function summarize(items) {
       todo.map((n, i) => `${i}. [${n.source}] ${n.title} | ${n.desc}`).join('\n');
     try {
       const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent`, {
-        method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': GEMINI_KEY },
+        method: 'POST', signal: AbortSignal.timeout(60000), headers: { 'Content-Type': 'application/json', 'x-goog-api-key': GEMINI_KEY },
         body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0.3 } }),
       });
       if (!res.ok) throw new Error(`gemini ${res.status}`);
@@ -115,12 +115,13 @@ async function summarize(items) {
   return { news, ai };
 }
 
+log('start', { fd: !!FD_KEY, gemini: !!GEMINI_KEY, model: GEMINI_MODEL });
 const result = { version: 1, updated_at: new Date().toISOString(), delayed_scores: true, matches: old.matches || [], standings: old.standings || [], news: old.news || [], ai: old.ai || {} };
 if (FD_KEY) {
   try { result.matches = await getMatches(); } catch (e) { log('matches failed', e.message); }
   try { const s = await getStandings(); if (s.length) result.standings = s; } catch (e) { log('standings failed', e.message); }
 } else log('no FOOTBALL_DATA_KEY: keeping old matches/standings');
-try { const items = await getNews(); if (items.length) { const r = await summarize(items); result.news = r.news; result.ai = r.ai; } } catch (e) { log('news failed', e.message); }
+try { const items = await getNews(); log('news items', items.length); if (items.length) { const r = await summarize(items); result.news = r.news; result.ai = r.ai; } } catch (e) { log('news failed', e.message); }
 
 fs.mkdirSync('data', { recursive: true });
 fs.writeFileSync(OUT, JSON.stringify(result, null, 1));
