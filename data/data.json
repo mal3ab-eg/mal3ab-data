@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-11-29T07:36:21.688Z",
+ "updated_at": "2026-11-29T07:39:47.709Z",
  "delayed_scores": true,
  "matches": [
   {
@@ -119,29 +119,6 @@
    }
   },
   {
-   "id": "565866",
-   "competition": {
-    "code": "BL1",
-    "name": "Bundesliga"
-   },
-   "utc_date": "2026-11-28T14:30:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "1. FC Köln",
-    "short": "1. FC Köln",
-    "tla": "KOE"
-   },
-   "away": {
-    "name": "SV 07 Elversberg",
-    "short": "Elversberg",
-    "tla": "ELV"
-   },
-   "score": {
-    "home": 5,
-    "away": 0
-   }
-  },
-  {
    "id": "565868",
    "competition": {
     "code": "BL1",
@@ -165,7 +142,7 @@
    }
   },
   {
-   "id": "565867",
+   "id": "565866",
    "competition": {
     "code": "BL1",
     "name": "Bundesliga"
@@ -173,18 +150,18 @@
    "utc_date": "2026-11-28T14:30:00Z",
    "status": "FINISHED",
    "home": {
-    "name": "1. FSV Mainz 05",
-    "short": "Mainz",
-    "tla": "M05"
+    "name": "1. FC Köln",
+    "short": "1. FC Köln",
+    "tla": "KOE"
    },
    "away": {
-    "name": "1. FC Union Berlin",
-    "short": "Union Berlin",
-    "tla": "UNB"
+    "name": "SV 07 Elversberg",
+    "short": "Elversberg",
+    "tla": "ELV"
    },
    "score": {
-    "home": 2,
-    "away": 1
+    "home": 5,
+    "away": 0
    }
   },
   {
@@ -211,48 +188,25 @@
    }
   },
   {
-   "id": "561965",
+   "id": "565867",
    "competition": {
-    "code": "ELC",
-    "name": "Championship"
+    "code": "BL1",
+    "name": "Bundesliga"
    },
-   "utc_date": "2026-11-28T15:00:00Z",
+   "utc_date": "2026-11-28T14:30:00Z",
    "status": "FINISHED",
    "home": {
-    "name": "Wrexham AFC",
-    "short": "Wrexham",
-    "tla": "WRE"
+    "name": "1. FSV Mainz 05",
+    "short": "Mainz",
+    "tla": "M05"
    },
    "away": {
-    "name": "Portsmouth FC",
-    "short": "Portsmouth",
-    "tla": "POR"
+    "name": "1. FC Union Berlin",
+    "short": "Union Berlin",
+    "tla": "UNB"
    },
    "score": {
-    "home": 1,
-    "away": 0
-   }
-  },
-  {
-   "id": "561967",
-   "competition": {
-    "code": "ELC",
-    "name": "Championship"
-   },
-   "utc_date": "2026-11-28T15:00:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "Millwall FC",
-    "short": "Millwall",
-    "tla": "MIL"
-   },
-   "away": {
-    "name": "Burnley FC",
-    "short": "Burnley",
-    "tla": "BUR"
-   },
-   "score": {
-    "home": 0,
+    "home": 2,
     "away": 1
    }
   },
@@ -326,6 +280,75 @@
    }
   },
   {
+   "id": "561965",
+   "competition": {
+    "code": "ELC",
+    "name": "Championship"
+   },
+   "utc_date": "2026-11-28T15:00:00Z",
+   "status": "FINISHED",
+   "home": {
+    "name": "Wrexham AFC",
+    "short": "Wrexham",
+    "tla": "WRE"
+   },
+   "away": {
+    "name": "Portsmouth FC",
+    "short": "Portsmouth",
+    "tla": "POR"
+   },
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  {
+   "id": "561967",
+   "competition": {
+    "code": "ELC",
+    "name": "Championship"
+   },
+   "utc_date": "2026-11-28T15:00:00Z",
+   "status": "FINISHED",
+   "home": {
+    "name": "Millwall FC",
+    "short": "Millwall",
+    "tla": "MIL"
+   },
+   "away": {
+    "name": "Burnley FC",
+    "short": "Burnley",
+    "tla": "BUR"
+   },
+   "score": {
+    "home": 0,
+    "away": 1
+   }
+  },
+  {
+   "id": "561975",
+   "competition": {
+    "code": "ELC",
+    "name": "Championship"
+   },
+   "utc_date": "2026-11-28T15:00:00Z",
+   "status": "FINISHED",
+   "home": {
+    "name": "West Bromwich Albion FC",
+    "short": "West Brom",
+    "tla": "WBA"
+   },
+   "away": {
+    "name": "Bristol City FC",
+    "short": "Bristol City",
+    "tla": "BRI"
+   },
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  {
    "id": "561971",
    "competition": {
     "code": "ELC",
@@ -395,29 +418,6 @@
    }
   },
   {
-   "id": "561975",
-   "competition": {
-    "code": "ELC",
-    "name": "Championship"
-   },
-   "utc_date": "2026-11-28T15:00:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "West Bromwich Albion FC",
-    "short": "West Brom",
-    "tla": "WBA"
-   },
-   "away": {
-    "name": "Bristol City FC",
-    "short": "Bristol City",
-    "tla": "BRI"
-   },
-   "score": {
-    "home": 1,
-    "away": 0
-   }
-  },
-  {
    "id": "564767",
    "competition": {
     "code": "PD",
@@ -441,29 +441,6 @@
    }
   },
   {
-   "id": "567362",
-   "competition": {
-    "code": "PPL",
-    "name": "Primeira Liga"
-   },
-   "utc_date": "2026-11-28T15:30:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "FC Arouca",
-    "short": "Arouca",
-    "tla": "FCA"
-   },
-   "away": {
-    "name": "Rio Ave FC",
-    "short": "Rio Ave",
-    "tla": "RIO"
-   },
-   "score": {
-    "home": 0,
-    "away": 0
-   }
-  },
-  {
    "id": "567357",
    "competition": {
     "code": "PPL",
@@ -484,6 +461,29 @@
    "score": {
     "home": 0,
     "away": 2
+   }
+  },
+  {
+   "id": "567362",
+   "competition": {
+    "code": "PPL",
+    "name": "Primeira Liga"
+   },
+   "utc_date": "2026-11-28T15:30:00Z",
+   "status": "FINISHED",
+   "home": {
+    "name": "FC Arouca",
+    "short": "Arouca",
+    "tla": "FCA"
+   },
+   "away": {
+    "name": "Rio Ave FC",
+    "short": "Rio Ave",
+    "tla": "RIO"
+   },
+   "score": {
+    "home": 0,
+    "away": 0
    }
   },
   {
@@ -556,29 +556,6 @@
    }
   },
   {
-   "id": "560653",
-   "competition": {
-    "code": "PL",
-    "name": "Premier League"
-   },
-   "utc_date": "2026-11-28T17:30:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "Ipswich Town FC",
-    "short": "Ipswich Town",
-    "tla": "IPS"
-   },
-   "away": {
-    "name": "Aston Villa FC",
-    "short": "Aston Villa",
-    "tla": "AVL"
-   },
-   "score": {
-    "home": 2,
-    "away": 2
-   }
-  },
-  {
    "id": "564759",
    "competition": {
     "code": "PD",
@@ -599,6 +576,29 @@
    "score": {
     "home": 2,
     "away": 3
+   }
+  },
+  {
+   "id": "560653",
+   "competition": {
+    "code": "PL",
+    "name": "Premier League"
+   },
+   "utc_date": "2026-11-28T17:30:00Z",
+   "status": "FINISHED",
+   "home": {
+    "name": "Ipswich Town FC",
+    "short": "Ipswich Town",
+    "tla": "IPS"
+   },
+   "away": {
+    "name": "Aston Villa FC",
+    "short": "Aston Villa",
+    "tla": "AVL"
+   },
+   "score": {
+    "home": 2,
+    "away": 2
    }
   },
   {
@@ -671,29 +671,6 @@
    }
   },
   {
-   "id": "559617",
-   "competition": {
-    "code": "FL1",
-    "name": "Ligue 1"
-   },
-   "utc_date": "2026-11-28T19:45:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "Le Mans FC",
-    "short": "Le Mans",
-    "tla": "LMF"
-   },
-   "away": {
-    "name": "Lille OSC",
-    "short": "Lille",
-    "tla": "LIL"
-   },
-   "score": {
-    "home": 2,
-    "away": 1
-   }
-  },
-  {
    "id": "559614",
    "competition": {
     "code": "FL1",
@@ -714,6 +691,29 @@
    "score": {
     "home": 2,
     "away": 0
+   }
+  },
+  {
+   "id": "559617",
+   "competition": {
+    "code": "FL1",
+    "name": "Ligue 1"
+   },
+   "utc_date": "2026-11-28T19:45:00Z",
+   "status": "FINISHED",
+   "home": {
+    "name": "Le Mans FC",
+    "short": "Le Mans",
+    "tla": "LMF"
+   },
+   "away": {
+    "name": "Lille OSC",
+    "short": "Lille",
+    "tla": "LIL"
+   },
+   "score": {
+    "home": 2,
+    "away": 1
    }
   },
   {
@@ -786,29 +786,6 @@
    }
   },
   {
-   "id": "576807",
-   "competition": {
-    "code": "CLI",
-    "name": "Copa Libertadores"
-   },
-   "utc_date": "2026-11-28T20:00:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "SE Palmeiras",
-    "short": "Palmeiras",
-    "tla": "PAL"
-   },
-   "away": {
-    "name": "Estudiantes de La Plata",
-    "short": "Estudiantes LP",
-    "tla": "EST"
-   },
-   "score": {
-    "home": 1,
-    "away": 0
-   }
-  },
-  {
    "id": "558819",
    "competition": {
     "code": "DED",
@@ -829,6 +806,29 @@
    "score": {
     "home": 2,
     "away": 2
+   }
+  },
+  {
+   "id": "576807",
+   "competition": {
+    "code": "CLI",
+    "name": "Copa Libertadores"
+   },
+   "utc_date": "2026-11-28T20:00:00Z",
+   "status": "FINISHED",
+   "home": {
+    "name": "SE Palmeiras",
+    "short": "Palmeiras",
+    "tla": "PAL"
+   },
+   "away": {
+    "name": "Estudiantes de La Plata",
+    "short": "Estudiantes LP",
+    "tla": "EST"
+   },
+   "score": {
+    "home": 1,
+    "away": 0
    }
   },
   {
@@ -1108,29 +1108,6 @@
    }
   },
   {
-   "id": "560657",
-   "competition": {
-    "code": "PL",
-    "name": "Premier League"
-   },
-   "utc_date": "2026-11-29T14:05:00Z",
-   "status": "SCHEDULED",
-   "home": {
-    "name": "Fulham FC",
-    "short": "Fulham",
-    "tla": "FUL"
-   },
-   "away": {
-    "name": "AFC Bournemouth",
-    "short": "Bournemouth",
-    "tla": "BOU"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   }
-  },
-  {
    "id": "560660",
    "competition": {
     "code": "PL",
@@ -1154,7 +1131,7 @@
    }
   },
   {
-   "id": "560659",
+   "id": "560657",
    "competition": {
     "code": "PL",
     "name": "Premier League"
@@ -1162,14 +1139,14 @@
    "utc_date": "2026-11-29T14:05:00Z",
    "status": "SCHEDULED",
    "home": {
-    "name": "Brighton & Hove Albion FC",
-    "short": "Brighton Hove",
-    "tla": "BHA"
+    "name": "Fulham FC",
+    "short": "Fulham",
+    "tla": "FUL"
    },
    "away": {
-    "name": "Newcastle United FC",
-    "short": "Newcastle",
-    "tla": "NEW"
+    "name": "AFC Bournemouth",
+    "short": "Bournemouth",
+    "tla": "BOU"
    },
    "score": {
     "home": null,
@@ -1193,6 +1170,29 @@
     "name": "Hull City AFC",
     "short": "Hull City",
     "tla": "HUL"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   }
+  },
+  {
+   "id": "560659",
+   "competition": {
+    "code": "PL",
+    "name": "Premier League"
+   },
+   "utc_date": "2026-11-29T14:05:00Z",
+   "status": "SCHEDULED",
+   "home": {
+    "name": "Brighton & Hove Albion FC",
+    "short": "Brighton Hove",
+    "tla": "BHA"
+   },
+   "away": {
+    "name": "Newcastle United FC",
+    "short": "Newcastle",
+    "tla": "NEW"
    },
    "score": {
     "home": null,
@@ -3113,249 +3113,168 @@
  ],
  "news": [
   {
-   "id": "a85330072a5e",
-   "source": "اليوم السابع",
-   "url": "https://www.youm7.com/story/2026/11/29/5-معلومات-عن-مباراة-الأهلي-أمام-أول-أغسطس-الأنجولي-اليوم/7634127",
-   "published_at": "2026-11-29T07:37:08.969Z",
-   "title_ar": "5 معلومات عن مباراة الأهلي أمام أول أغسطس الأنجولي اليوم بالكونفدرالية",
-   "summary_ar": "",
-   "league_tag": "عام",
-   "ai_written": false
-  },
-  {
-   "id": "de4c823d3249",
-   "source": "اليوم السابع",
-   "url": "https://www.youm7.com/story/2026/11/29/الزمالك-يسافر-إلى-الجزائر-الثلاثاء-بطائرة-عادية-استعدادًا-لمواجهة-المولودية/7635017",
-   "published_at": "2026-11-29T07:37:08.969Z",
-   "title_ar": "الزمالك يسافر إلى الجزائر الثلاثاء بطائرة عادية استعدادًا لمواجهة المولودية",
-   "summary_ar": "",
-   "league_tag": "عام",
-   "ai_written": false
-  },
-  {
-   "id": "6d7fce5858f4",
-   "source": "اليوم السابع",
-   "url": "https://www.youm7.com/story/2026/11/29/حسين-عبد-اللطيف-يستعين-بدورة-سويسرا-لدراسة-كولومبيا-قبل-لقاء/7634984",
-   "published_at": "2026-11-29T07:37:08.969Z",
-   "title_ar": "حسين عبد اللطيف يستعين بدورة سويسرا لدراسة كولومبيا قبل لقاء مونديال الناشئين",
-   "summary_ar": "",
-   "league_tag": "عام",
-   "ai_written": false
-  },
-  {
-   "id": "57a948f75b18",
-   "source": "اليوم السابع",
-   "url": "https://www.youm7.com/story/2026/11/29/غياب-الأهلي-والزمالك-يشعل-الجولة-الثالثة-لكأس-عاصمة-مصر-اعرف/7634224",
-   "published_at": "2026-11-29T07:37:08.969Z",
-   "title_ar": "غياب الأهلي والزمالك يشعل الجولة الثالثة لكأس عاصمة مصر.. اعرف جدول المباريات",
-   "summary_ar": "",
-   "league_tag": "عام",
-   "ai_written": false
-  },
-  {
-   "id": "3db2ec19b678",
-   "source": "اليوم السابع",
-   "url": "https://www.youm7.com/story/2026/11/29/القيد-الشتوي-فى-الدوري-اتحاد-الكرة-يحدد-موعد-فتح-وغلق/7634979",
-   "published_at": "2026-11-29T07:37:08.969Z",
-   "title_ar": "القيد الشتوي فى الدوري.. اتحاد الكرة يحدد موعد فتح وغلق باب الانتقالات",
-   "summary_ar": "",
-   "league_tag": "عام",
-   "ai_written": false
-  },
-  {
-   "id": "90e94bed093e",
-   "source": "اليوم السابع",
-   "url": "https://www.youm7.com/story/2026/11/29/79-عاما-على-ميلاد-أسطورة-الدراويش-أرقام-وإنجازات-لا-تنسى/7634172",
-   "published_at": "2026-11-29T07:37:08.969Z",
-   "title_ar": "79 عاما على ميلاد أسطورة الدراويش.. أرقام وإنجازات لا تنسى لـ علي أبوجريشة",
-   "summary_ar": "",
-   "league_tag": "عام",
-   "ai_written": false
-  },
-  {
-   "id": "d9432074f17d",
-   "source": "اليوم السابع",
-   "url": "https://www.youm7.com/story/2026/11/29/لاعبو-الزمالك-يترقبون-صرف-جزء-من-مستحقاتهم-المالية/7635031",
-   "published_at": "2026-11-29T07:37:08.968Z",
-   "title_ar": "لاعبو الزمالك يترقبون صرف جزء من مستحقاتهم المالية",
-   "summary_ar": "",
-   "league_tag": "عام",
-   "ai_written": false
-  },
-  {
-   "id": "ec6fab868b97",
-   "source": "اليوم السابع",
-   "url": "https://www.youm7.com/story/2026/11/29/اتحاد-الكرة-يضيف-بند-الخطاب-الإعلامي-فى-عقد-على-ماهر/7634981",
-   "published_at": "2026-11-29T07:37:08.968Z",
-   "title_ar": "اتحاد الكرة يضيف بند الخطاب الإعلامي فى عقد على ماهر",
-   "summary_ar": "",
-   "league_tag": "عام",
-   "ai_written": false
-  },
-  {
    "id": "cbe13d42e171",
    "source": "Sky Sports",
    "url": "https://www.skysports.com/watch/video/13617863/watch-ombudsman-storms-to-japan-cup-success",
    "published_at": "2026-11-29T07:18:00.000Z",
-   "title_ar": "Ombudsman storms to Japan Cup success!",
-   "summary_ar": "",
+   "title_ar": "إنجاز تاريخي لـ Ombudsman في سباق اليابان",
+   "summary_ar": "حقق الحصان أومبودزمان فوزاً رائعاً وملحمياً في سباق اليابان ليختتم مسيرته بأفضل طريقة ممكنة. جاء هذا الأداء الاستثنائي بإشراف الثنائي جون وثادي جوسدن ولصالح جودلفين.",
    "league_tag": "عام",
-   "ai_written": false
+   "ai_written": true
   },
   {
    "id": "e3ddc2062a38",
    "source": "BBC Sport",
    "url": "https://www.bbc.co.uk/sport/football/articles/c60md827w38mo?at_medium=RSS&at_campaign=rss",
    "published_at": "2026-11-29T06:51:26.000Z",
-   "title_ar": "Why counter-attacks will be crucial for Man City against Arsenal - Pulis",
-   "summary_ar": "",
-   "league_tag": "عام",
-   "ai_written": false
+   "title_ar": "أهمية الهجمات المرتدة لمانشستر سيتي أمام أرسنال",
+   "summary_ar": "يوضح المحلل توني بوليس أن سلوك أرسنال ومانشستر سيتي بدون الكرة قد يحسم قمة الدوري الإنجليزي. وأشار إلى أن الهجمات المرتدة ستلعب دوراً حاسماً لمصلحة السيتي في هذه المواجهة.",
+   "league_tag": "الدوري الإنجليزي",
+   "ai_written": true
   },
   {
    "id": "e3b824c0a2ab",
    "source": "BBC Sport",
    "url": "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do?at_medium=RSS&at_campaign=rss",
    "published_at": "2026-11-29T06:25:57.000Z",
-   "title_ar": "Arsenal v Man City: The title showdown that probably doesn't matter",
-   "summary_ar": "",
-   "league_tag": "عام",
-   "ai_written": false
+   "title_ar": "مواجهة أرسنال ومانشستر سيتي: قمة بلا حسم لللقب",
+   "summary_ar": "يلتقي فريقا أرسنال ومانشستر سيتي في مواجهة مباشرة ضمن صراع اللقب. قد تنتهي هذه المباراة الكبرى دون أن يكون لها تأثير حاسم على مصير بطولة الدوري.",
+   "league_tag": "الدوري الإنجليزي",
+   "ai_written": true
   },
   {
    "id": "c974271e572b",
    "source": "BBC Sport",
    "url": "https://www.bbc.co.uk/sport/football/articles/cmn4k7vdqx4vo?at_medium=RSS&at_campaign=rss",
    "published_at": "2026-11-29T06:08:23.000Z",
-   "title_ar": "Derby day arrives as Liverpool find belief again with Iraola",
-   "summary_ar": "",
-   "league_tag": "عام",
-   "ai_written": false
+   "title_ar": "ديربي مرتقب وليفربول يستعيد الثقة",
+   "summary_ar": "نجح أندوني إيراولا في إعادة الثقة لجماهير ليفربول مع تحسن الأداء الهجومي وصلابة الدفاع. يأتي هذا التطور الإيجابي في الوقت المناسب قبل خوض مباراة الديربي.",
+   "league_tag": "الدوري الإنجليزي",
+   "ai_written": true
   },
   {
    "id": "93279cc530db",
    "source": "BBC Sport",
    "url": "https://www.bbc.co.uk/sport/football/videos/cq7420v0ene3o?at_medium=RSS&at_campaign=rss",
    "published_at": "2026-11-29T00:02:04.000Z",
-   "title_ar": "What Farke is doing right at Leeds United",
-   "summary_ar": "",
-   "league_tag": "عام",
-   "ai_written": false
+   "title_ar": "سر التألق تحت قيادة فاركي في ليدز يونايتد",
+   "summary_ar": "ناقش كاسبر شمايكل وداني ميرفي الأداء الرائع لفريق ليدز يونايتد تحت قيادة المدرب دانييل فاركي. حقق الفريق فوزاً جديداً وثميناً ضمن منافسات الدوري الإنجليزي الممتاز.",
+   "league_tag": "الدوري الإنجليزي",
+   "ai_written": true
   },
   {
    "id": "d51e242dd275",
    "source": "BBC Sport",
    "url": "https://www.bbc.co.uk/sport/football/videos/crlyeqw8ve0lo?at_medium=RSS&at_campaign=rss",
    "published_at": "2026-11-29T00:02:01.000Z",
-   "title_ar": "How 'clever' Damsgaard picked apart Man Utd",
-   "summary_ar": "",
-   "league_tag": "عام",
-   "ai_written": false
+   "title_ar": "دانسغارد يفكك دفاع مانشستر يونايتد بذكاء",
+   "summary_ar": "حلل داني ميرفي وكاسبر شمايكل الدور البارز الذي لعبه ميكيل دانسغارد في قيادة برينتفورد لتحقيق فوز كبير بنتيجة 4-0 على مانشستر يونايتد. جاء هذا الانتصار المدوي ضمن منافسات الدوري الإنجليزي الممتاز.",
+   "league_tag": "الدوري الإنجليزي",
+   "ai_written": true
   },
   {
    "id": "35bd07b09894",
    "source": "Sky Sports",
    "url": "https://www.skysports.com/boxing/news/12040/13617843/agit-kabayel-stops-nelson-hysa-in-two-rounds-to-retain-wbc-world-heavyweight-title-in-first-defence-in-dusseldorf",
    "published_at": "2026-11-28T23:00:00.000Z",
-   "title_ar": "Kabayel eyes Fury-AJ winner after WBC heavyweight title defence",
-   "summary_ar": "",
+   "title_ar": "كاباييل يترقب الفائز من قمة فيوري وأج",
+   "summary_ar": "نجح أجيت كاباييل في الدفاع عن لقب العالم للوزن الثقيل لمنظمة المجلس العالمي للبوكسنغ. جاء ذلك بعد فوزه بالضربة القاضية في الجولة الثانية على نيلسون هيسا في مدينة دوسلدورف.",
    "league_tag": "عام",
-   "ai_written": false
+   "ai_written": true
   },
   {
    "id": "e42d36f2b9e2",
    "source": "Sky Sports",
    "url": "https://www.skysports.com/rugby-union/news/12040/13617804/england-8-26-new-zealand-wasteful-ill-disciplined-did-steve-borthwicks-side-get-ahead-of-themselves",
    "published_at": "2026-11-28T23:00:00.000Z",
-   "title_ar": "Wasteful, ill-disciplined - did England get ahead of themselves?",
-   "summary_ar": "",
+   "title_ar": "خسارة قاسية لإنجلترا بعد أسبوع من التألق",
+   "summary_ar": "تعرض منتخب إنجلترا لهزيمة بفارق 18 نقطة أمام نفس المنافس نيوزيلندا بعد أسبوع فقط من تحقيقه فوزاً ساحقاً. أثار هذا التراجع المفاجئ تساؤلات حول أسباب ضياع التفوق والانضباط لدى الفريق.",
    "league_tag": "عام",
-   "ai_written": false
+   "ai_written": true
   },
   {
    "id": "a01461b28fc4",
    "source": "Sky Sports",
    "url": "https://www.skysports.com/darts/news/12040/13617597/players-championship-finals-michael-van-gerwen-jonny-clayton-set-up-quarter-final-showdown-as-luke-humphries-and-beau-greaves-beaten",
    "published_at": "2026-11-28T22:45:00.000Z",
-   "title_ar": "MVG and Clayton set up showdown in PC Finals as Humphries, Greaves beaten",
-   "summary_ar": "",
+   "title_ar": "مواجهة مرتقبة بين إم في جي وكلايتون نهائيات البطولة",
+   "summary_ar": "تأهل جوني كلايتون لمواجهة حاسمة بعد فوزه المثير في اللحظات الأخيرة على لوك همفريز في دور الـ16 لبطولة بلايرز تشامبيونشيب في ماينهيد.",
    "league_tag": "عام",
-   "ai_written": false
+   "ai_written": true
   },
   {
    "id": "c30a2f7fbd91",
    "source": "Sky Sports",
    "url": "https://www.skysports.com/football/news/12040/13617797/manchester-united-get-worse-by-the-week-is-this-rock-bottom-or-can-new-levels-of-low-be-found-in-the-perils-of-the-premier-league-relegation-scrap",
    "published_at": "2026-11-28T22:30:00.000Z",
-   "title_ar": "How much worse can it possibly get for Man Utd?",
-   "summary_ar": "",
-   "league_tag": "عام",
-   "ai_written": false
+   "title_ar": "تساؤلات مستمرة حول أزمات مانشستر يونايتد",
+   "summary_ar": "يمر المدرب الجديد ماوريسيو بوكيتينو بفترة صعبة لا يتحمل وزرها وحده. وأشير إلى أن جوشوا زيركزي لم يبدأ أي مباراة بالدوري منذ أوائل مايو، نظراً لتواضع مستواه.",
+   "league_tag": "الدوري الإنجليزي",
+   "ai_written": true
   },
   {
    "id": "2d39fd23c293",
    "source": "Sky Sports",
    "url": "https://www.skysports.com/f1/news/12040/13617471/kimi-antonelli-explains-qatar-gp-qualifying-unhappiness-as-george-russell-targets-victory-from-pole-position",
    "published_at": "2026-11-28T21:50:00.000Z",
-   "title_ar": "Frustrated Antonelli left unhappy with Mercedes decision",
-   "summary_ar": "",
+   "title_ar": "أنطونيلي يعرب عن استيائه من قرار مرسيدس",
+   "summary_ar": "أبدى السائق كييمي أنطونيلي رغبته في مراجعة قرار فريق مرسيدس بعدم تلبية طلبه بشأن تمركز السيارة في الجولة الأخيرة لتصفيات سباق جائزة قطر الكبرى. وكان زميله جورج راسل قد خطف منه مركز الانطلاق الأول.",
    "league_tag": "عام",
-   "ai_written": false
+   "ai_written": true
   },
   {
    "id": "6e5aaaa600cf",
    "source": "BBC Sport",
    "url": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss",
    "published_at": "2026-11-28T20:00:15.000Z",
-   "title_ar": "Pochettino's Man Utd in crisis after Brentford battering",
-   "summary_ar": "",
-   "league_tag": "عام",
-   "ai_written": false
+   "title_ar": "بداية كارثية لبوكيتينو وسقوط ثقيل لمانشستر يونايتد",
+   "summary_ar": "تلقى مانشستر يونايتد هزيمته الثانية على التوالي برباعية نظيفة، وهذه المرة أمام برينتفورد في أول مباراة يقودها المدرب ماوريسيو بوكيتينو على ملعب أولد ترافورد.",
+   "league_tag": "الدوري الإنجليزي",
+   "ai_written": true
   },
   {
    "id": "f7d814f3d9e2",
    "source": "Sky Sports",
    "url": "https://www.skysports.com/football/motherwell-vs-hibernian/report/558420",
    "published_at": "2026-11-28T20:00:00.000Z",
-   "title_ar": "Motherwell seal comfortable win over Hibernian to climb out of bottom two",
-   "summary_ar": "",
+   "title_ar": "ماذرويل يغادر مراكز الهبوط بفوز مريح على هيبرنيان",
+   "summary_ar": "قفز فريق ماذرويل فوق ضيفه هيبرنيان مبتعداً عن مركز ملحق الهبوط في الدوري الاسكتلندي الممتاز. جاء ذلك بعد تحقيق فوز مستحق بثلاثية نظيفة على ملعبه فير بارك.",
    "league_tag": "عام",
-   "ai_written": false
+   "ai_written": true
   },
   {
    "id": "47fc283bcbdc",
    "source": "BBC Sport",
    "url": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss",
    "published_at": "2026-11-28T19:36:59.000Z",
-   "title_ar": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
-   "summary_ar": "",
-   "league_tag": "عام",
-   "ai_written": false
+   "title_ar": "بداية صعبة لبوكيتينو ودفاع يعاني في مانشستر يونايتد",
+   "summary_ar": "يواجه المدير الفني ماوريسيو بوكيتينو بداية كابوسية مع مانشستر يونايتد بعد استقبال فريقه 10 أهداف في ثلاث مباريات. ويبقى التساؤل قائماً حول إمكانية خروج النادي من هذه الأزمة.",
+   "league_tag": "الدوري الإنجليزي",
+   "ai_written": true
   },
   {
    "id": "262f084d483b",
    "source": "BBC Sport",
    "url": "https://www.bbc.co.uk/sport/football/articles/c6x2wjegj9nko?at_medium=RSS&at_campaign=rss",
    "published_at": "2026-11-28T17:04:43.000Z",
-   "title_ar": "Whose Man Utd days look numbered? Player ratings v Brentford",
-   "summary_ar": "",
-   "league_tag": "عام",
-   "ai_written": false
+   "title_ar": "تقييم لاعبي مانشستر يونايتد بعد السقوط أمام برينتفورد",
+   "summary_ar": "سجل كالوم ويلسون هدفين ليمنح برينتفورد أول فوز له على ملعب أولد ترافورد منذ عام 1937. وساهمت هذه الهتيجة في إبقاء مانشستر يونايتد مهدداً بخطر الهبوط.",
+   "league_tag": "الدوري الإنجليزي",
+   "ai_written": true
   },
   {
    "id": "fcb2778db699",
    "source": "Sky Sports",
    "url": "https://www.skysports.com/nfl/live-blog/12040/13572639/nfl-news-trades-injuries-and-rumours-latest-updates-and-highlights-from-2026-pre-season-regular-season-playoffs-and-super-bowl",
    "published_at": "2026-11-20T18:30:00.000Z",
-   "title_ar": "Falcons release quarterback Tagovailoa",
-   "summary_ar": "",
+   "title_ar": "فريق فالكونز يستغني عن المدافع القرصي تاغوفايلوا",
+   "summary_ar": "أعلن نادي فالكونز عن الاستغناء عن خدمات لاعب الوسط الهجومي تاغوفايلوا.",
    "league_tag": "عام",
-   "ai_written": false
+   "ai_written": true
   }
  ],
  "ai": {
-  "model": "gemini-flash-latest",
-  "ok": false,
-  "error": "gemini 503"
+  "model": "gemini-3.5-flash-lite",
+  "ok": true
  }
 }
