@@ -43,6 +43,7 @@ async function from365(todo, result) {
     const g = idx.get(findTeam(m.home.name, m.home.short) + '|' + findTeam(m.away.name, m.away.short));
     if (!g || Math.abs(new Date(g.startTime) - new Date(m.utc_date)) > 6 * 3600e3) continue;
     hit++;
+    (m.tv ||= {}).gid = g.id; // 365Scores game id, polled by the app for live data
     if (!g.hasTVNetworks && !g.venue) continue;
     try {
       if (n++) await sleep(250);
