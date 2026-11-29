@@ -17,7 +17,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: node scripts/update.mjs && node scripts/post.mjs
+      - run: node scripts/update.mjs && node scripts/post.mjs && node scripts/tv.mjs
         env:
           FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
