@@ -14,6 +14,9 @@ export async function makeDB(){
     onUser:cb=>Au.onAuthStateChanged(auth,cb),
     login:(e,p)=>Au.signInWithEmailAndPassword(auth,e,p),
     register:(e,p)=>Au.createUserWithEmailAndPassword(auth,e,p),
+    createAccount:async(e,p)=>{const s=A.initializeApp(CFG,'sec'+Date.now()),sa=Au.getAuth(s);try{const c=await Au.createUserWithEmailAndPassword(sa,e,p);return c.user.uid}finally{try{await Au.signOut(sa)}catch(x){}try{await A.deleteApp(s)}catch(x){}}},
+    resetEmail:e=>Au.sendPasswordResetEmail(auth,e),
+    changePassword:async(cur,nw)=>{const u=auth.currentUser;await Au.reauthenticateWithCredential(u,Au.EmailAuthProvider.credential(u.email,cur));await Au.updatePassword(u,nw)},
     logout:()=>Au.signOut(auth),
     list:async(col,o)=>(await F.getDocs(F.query(F.collection(fs,col),...cons(o)))).docs.map(mapDoc),
     get:async(col,id)=>{const d=await F.getDoc(F.doc(fs,col,id));return d.exists()?mapDoc(d):null},
@@ -39,7 +42,7 @@ function demoDB(){
   let n=100;const ts=v=>v&&v.toDate?v:v;
   return {demo:true,
     onUser:cb=>setTimeout(()=>cb({uid:OWNER_UID,email:'admin@mal3ab.app'}),50),
-    login:async()=>{},register:async()=>{},logout:async()=>{},
+    login:async()=>{},register:async()=>{},logout:async()=>{},createAccount:async()=>'demo_'+Date.now(),resetEmail:async()=>{},changePassword:async()=>{},
     list:async(c,o={})=>{let a=(T[c]||[]).slice();(o.where||[]).forEach(([f,op,v])=>{a=a.filter(x=>op=='=='?x[f]===v:true)});return o.limit?a.slice(0,o.limit):a},
     get:async(c,id)=>(T[c]||[]).find(x=>x.id===id)||null,
     set:async(c,id,d)=>{T[c]=T[c]||[];const i=T[c].findIndex(x=>x.id===id);if(i<0)T[c].push({id,...d});else Object.assign(T[c][i],d)},
