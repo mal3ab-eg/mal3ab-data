@@ -1,82 +1,36 @@
 {
  "version": 1,
- "updated_at": "2026-11-29T08:48:37.010Z",
+ "updated_at": "2026-11-29T08:53:06.155Z",
  "delayed_scores": true,
  "matches": [
   {
-   "id": "561973",
+   "id": "of-match_fmb_sau1_2026-27_20261128_al_hazem_al_nassr_fc",
    "competition": {
-    "code": "ELC",
-    "name": "Championship"
+    "code": "SAU1",
+    "name": "الدوري السعودي"
    },
-   "utc_date": "2026-11-28T12:30:00Z",
+   "utc_date": "2026-11-28T12:15:00Z",
    "status": "FINISHED",
    "home": {
-    "name": "Preston North End FC",
-    "short": "Preston NE",
-    "tla": "PNE"
+    "name": "Al Hazem",
+    "short": "Al Hazem",
+    "tla": "AH"
    },
    "away": {
-    "name": "Norwich City FC",
-    "short": "Norwich",
-    "tla": "NOR"
-   },
-   "score": {
-    "home": 1,
-    "away": 1
-   }
-  },
-  {
-   "id": "561969",
-   "competition": {
-    "code": "ELC",
-    "name": "Championship"
-   },
-   "utc_date": "2026-11-28T12:30:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "Blackburn Rovers FC",
-    "short": "Blackburn",
-    "tla": "BLA"
-   },
-   "away": {
-    "name": "Charlton Athletic FC",
-    "short": "Charlton",
-    "tla": "CHA"
-   },
-   "score": {
-    "home": 1,
-    "away": 0
-   }
-  },
-  {
-   "id": "561972",
-   "competition": {
-    "code": "ELC",
-    "name": "Championship"
-   },
-   "utc_date": "2026-11-28T12:30:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "Lincoln City FC",
-    "short": "Lincoln City",
-    "tla": "LIN"
-   },
-   "away": {
-    "name": "Wolverhampton Wanderers FC",
-    "short": "Wolverhampton",
-    "tla": "WOL"
+    "name": "Al Nassr FC",
+    "short": "Al Nassr FC",
+    "tla": "ANF"
    },
    "score": {
     "home": 0,
-    "away": 0
+    "away": 1
    }
   },
   {
    "id": "564760",
    "competition": {
     "code": "PD",
-    "name": "Primera Division"
+    "name": "الدوري الإسباني"
    },
    "utc_date": "2026-11-28T13:00:00Z",
    "status": "FINISHED",
@@ -99,7 +53,7 @@
    "id": "558513",
    "competition": {
     "code": "SA",
-    "name": "Serie A"
+    "name": "الدوري الإيطالي"
    },
    "utc_date": "2026-11-28T14:00:00Z",
    "status": "FINISHED",
@@ -119,10 +73,79 @@
    }
   },
   {
+   "id": "of-match_fmb_sau1_2026-27_20261128_al_ettifaq_al_hilal",
+   "competition": {
+    "code": "SAU1",
+    "name": "الدوري السعودي"
+   },
+   "utc_date": "2026-11-28T14:20:00Z",
+   "status": "FINISHED",
+   "home": {
+    "name": "Al-Ettifaq",
+    "short": "Al-Ettifaq",
+    "tla": "AE"
+   },
+   "away": {
+    "name": "Al Hilal",
+    "short": "Al Hilal",
+    "tla": "AH"
+   },
+   "score": {
+    "home": 1,
+    "away": 3
+   }
+  },
+  {
+   "id": "565866",
+   "competition": {
+    "code": "BL1",
+    "name": "الدوري الألماني"
+   },
+   "utc_date": "2026-11-28T14:30:00Z",
+   "status": "FINISHED",
+   "home": {
+    "name": "1. FC Köln",
+    "short": "1. FC Köln",
+    "tla": "KOE"
+   },
+   "away": {
+    "name": "SV 07 Elversberg",
+    "short": "Elversberg",
+    "tla": "ELV"
+   },
+   "score": {
+    "home": 5,
+    "away": 0
+   }
+  },
+  {
+   "id": "565868",
+   "competition": {
+    "code": "BL1",
+    "name": "الدوري الألماني"
+   },
+   "utc_date": "2026-11-28T14:30:00Z",
+   "status": "FINISHED",
+   "home": {
+    "name": "SC Paderborn 07",
+    "short": "SC Paderborn",
+    "tla": "SCP"
+   },
+   "away": {
+    "name": "FC Schalke 04",
+    "short": "Schalke",
+    "tla": "S04"
+   },
+   "score": {
+    "home": 8,
+    "away": 1
+   }
+  },
+  {
    "id": "565867",
    "competition": {
     "code": "BL1",
-    "name": "Bundesliga"
+    "name": "الدوري الألماني"
    },
    "utc_date": "2026-11-28T14:30:00Z",
    "status": "FINISHED",
@@ -145,7 +168,7 @@
    "id": "565874",
    "competition": {
     "code": "BL1",
-    "name": "Bundesliga"
+    "name": "الدوري الألماني"
    },
    "utc_date": "2026-11-28T14:30:00Z",
    "status": "FINISHED",
@@ -165,194 +188,10 @@
    }
   },
   {
-   "id": "565868",
-   "competition": {
-    "code": "BL1",
-    "name": "Bundesliga"
-   },
-   "utc_date": "2026-11-28T14:30:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "SC Paderborn 07",
-    "short": "SC Paderborn",
-    "tla": "SCP"
-   },
-   "away": {
-    "name": "FC Schalke 04",
-    "short": "Schalke",
-    "tla": "S04"
-   },
-   "score": {
-    "home": 8,
-    "away": 1
-   }
-  },
-  {
-   "id": "565866",
-   "competition": {
-    "code": "BL1",
-    "name": "Bundesliga"
-   },
-   "utc_date": "2026-11-28T14:30:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "1. FC Köln",
-    "short": "1. FC Köln",
-    "tla": "KOE"
-   },
-   "away": {
-    "name": "SV 07 Elversberg",
-    "short": "Elversberg",
-    "tla": "ELV"
-   },
-   "score": {
-    "home": 5,
-    "away": 0
-   }
-  },
-  {
-   "id": "561975",
-   "competition": {
-    "code": "ELC",
-    "name": "Championship"
-   },
-   "utc_date": "2026-11-28T15:00:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "West Bromwich Albion FC",
-    "short": "West Brom",
-    "tla": "WBA"
-   },
-   "away": {
-    "name": "Bristol City FC",
-    "short": "Bristol City",
-    "tla": "BRI"
-   },
-   "score": {
-    "home": 1,
-    "away": 0
-   }
-  },
-  {
-   "id": "561971",
-   "competition": {
-    "code": "ELC",
-    "name": "Championship"
-   },
-   "utc_date": "2026-11-28T15:00:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "Derby County FC",
-    "short": "Derby County",
-    "tla": "DER"
-   },
-   "away": {
-    "name": "Watford FC",
-    "short": "Watford",
-    "tla": "WAT"
-   },
-   "score": {
-    "home": 0,
-    "away": 0
-   }
-  },
-  {
-   "id": "560652",
-   "competition": {
-    "code": "PL",
-    "name": "Premier League"
-   },
-   "utc_date": "2026-11-28T15:00:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "Leeds United FC",
-    "short": "Leeds United",
-    "tla": "LEE"
-   },
-   "away": {
-    "name": "Coventry City FC",
-    "short": "Coventry City",
-    "tla": "COV"
-   },
-   "score": {
-    "home": 3,
-    "away": 0
-   }
-  },
-  {
-   "id": "561966",
-   "competition": {
-    "code": "ELC",
-    "name": "Championship"
-   },
-   "utc_date": "2026-11-28T15:00:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "Queens Park Rangers FC",
-    "short": "QPR",
-    "tla": "QPR"
-   },
-   "away": {
-    "name": "Sheffield United FC",
-    "short": "Sheffield Utd",
-    "tla": "SHE"
-   },
-   "score": {
-    "home": 1,
-    "away": 1
-   }
-  },
-  {
-   "id": "561967",
-   "competition": {
-    "code": "ELC",
-    "name": "Championship"
-   },
-   "utc_date": "2026-11-28T15:00:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "Millwall FC",
-    "short": "Millwall",
-    "tla": "MIL"
-   },
-   "away": {
-    "name": "Burnley FC",
-    "short": "Burnley",
-    "tla": "BUR"
-   },
-   "score": {
-    "home": 0,
-    "away": 1
-   }
-  },
-  {
-   "id": "561974",
-   "competition": {
-    "code": "ELC",
-    "name": "Championship"
-   },
-   "utc_date": "2026-11-28T15:00:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "West Ham United FC",
-    "short": "West Ham",
-    "tla": "WHU"
-   },
-   "away": {
-    "name": "Stoke City FC",
-    "short": "Stoke",
-    "tla": "STK"
-   },
-   "score": {
-    "home": 1,
-    "away": 0
-   }
-  },
-  {
    "id": "560655",
    "competition": {
     "code": "PL",
-    "name": "Premier League"
+    "name": "الدوري الإنجليزي الممتاز"
    },
    "utc_date": "2026-11-28T15:00:00Z",
    "status": "FINISHED",
@@ -372,48 +211,25 @@
    }
   },
   {
-   "id": "561970",
+   "id": "560652",
    "competition": {
-    "code": "ELC",
-    "name": "Championship"
+    "code": "PL",
+    "name": "الدوري الإنجليزي الممتاز"
    },
    "utc_date": "2026-11-28T15:00:00Z",
    "status": "FINISHED",
    "home": {
-    "name": "Birmingham City FC",
-    "short": "Birmingham",
-    "tla": "BIR"
+    "name": "Leeds United FC",
+    "short": "Leeds United",
+    "tla": "LEE"
    },
    "away": {
-    "name": "Bolton Wanderers FC",
-    "short": "Bolton",
-    "tla": "BOL"
+    "name": "Coventry City FC",
+    "short": "Coventry City",
+    "tla": "COV"
    },
    "score": {
-    "home": 2,
-    "away": 4
-   }
-  },
-  {
-   "id": "561965",
-   "competition": {
-    "code": "ELC",
-    "name": "Championship"
-   },
-   "utc_date": "2026-11-28T15:00:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "Wrexham AFC",
-    "short": "Wrexham",
-    "tla": "WRE"
-   },
-   "away": {
-    "name": "Portsmouth FC",
-    "short": "Portsmouth",
-    "tla": "POR"
-   },
-   "score": {
-    "home": 1,
+    "home": 3,
     "away": 0
    }
   },
@@ -421,7 +237,7 @@
    "id": "564767",
    "competition": {
     "code": "PD",
-    "name": "Primera Division"
+    "name": "الدوري الإسباني"
    },
    "utc_date": "2026-11-28T15:15:00Z",
    "status": "FINISHED",
@@ -441,79 +257,10 @@
    }
   },
   {
-   "id": "558825",
-   "competition": {
-    "code": "DED",
-    "name": "Eredivisie"
-   },
-   "utc_date": "2026-11-28T15:30:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "SBV Excelsior",
-    "short": "Excelsior",
-    "tla": "EXC"
-   },
-   "away": {
-    "name": "Telstar 1963",
-    "short": "Telstar",
-    "tla": "TEL"
-   },
-   "score": {
-    "home": 1,
-    "away": 0
-   }
-  },
-  {
-   "id": "567362",
-   "competition": {
-    "code": "PPL",
-    "name": "Primeira Liga"
-   },
-   "utc_date": "2026-11-28T15:30:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "FC Arouca",
-    "short": "Arouca",
-    "tla": "FCA"
-   },
-   "away": {
-    "name": "Rio Ave FC",
-    "short": "Rio Ave",
-    "tla": "RIO"
-   },
-   "score": {
-    "home": 0,
-    "away": 0
-   }
-  },
-  {
-   "id": "567357",
-   "competition": {
-    "code": "PPL",
-    "name": "Primeira Liga"
-   },
-   "utc_date": "2026-11-28T15:30:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "Moreirense FC",
-    "short": "Moreirense",
-    "tla": "MOR"
-   },
-   "away": {
-    "name": "CD Santa Clara",
-    "short": "Santa Clara",
-    "tla": "CD "
-   },
-   "score": {
-    "home": 0,
-    "away": 2
-   }
-  },
-  {
    "id": "559612",
    "competition": {
     "code": "FL1",
-    "name": "Ligue 1"
+    "name": "الدوري الفرنسي"
    },
    "utc_date": "2026-11-28T16:15:00Z",
    "status": "FINISHED",
@@ -536,7 +283,7 @@
    "id": "558514",
    "competition": {
     "code": "SA",
-    "name": "Serie A"
+    "name": "الدوري الإيطالي"
    },
    "utc_date": "2026-11-28T17:00:00Z",
    "status": "FINISHED",
@@ -556,33 +303,10 @@
    }
   },
   {
-   "id": "565870",
-   "competition": {
-    "code": "BL1",
-    "name": "Bundesliga"
-   },
-   "utc_date": "2026-11-28T17:30:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "VfB Stuttgart",
-    "short": "Stuttgart",
-    "tla": "VFB"
-   },
-   "away": {
-    "name": "Eintracht Frankfurt",
-    "short": "Frankfurt",
-    "tla": "SGE"
-   },
-   "score": {
-    "home": 2,
-    "away": 2
-   }
-  },
-  {
    "id": "560653",
    "competition": {
     "code": "PL",
-    "name": "Premier League"
+    "name": "الدوري الإنجليزي الممتاز"
    },
    "utc_date": "2026-11-28T17:30:00Z",
    "status": "FINISHED",
@@ -605,7 +329,7 @@
    "id": "564759",
    "competition": {
     "code": "PD",
-    "name": "Primera Division"
+    "name": "الدوري الإسباني"
    },
    "utc_date": "2026-11-28T17:30:00Z",
    "status": "FINISHED",
@@ -625,56 +349,102 @@
    }
   },
   {
-   "id": "558826",
+   "id": "565870",
    "competition": {
-    "code": "DED",
-    "name": "Eredivisie"
+    "code": "BL1",
+    "name": "الدوري الألماني"
    },
-   "utc_date": "2026-11-28T17:45:00Z",
+   "utc_date": "2026-11-28T17:30:00Z",
    "status": "FINISHED",
    "home": {
-    "name": "PSV",
-    "short": "PSV",
-    "tla": "PSV"
+    "name": "VfB Stuttgart",
+    "short": "Stuttgart",
+    "tla": "VFB"
    },
    "away": {
-    "name": "Go Ahead Eagles",
-    "short": "Go Ahead",
-    "tla": "GOA"
+    "name": "Eintracht Frankfurt",
+    "short": "Frankfurt",
+    "tla": "SGE"
    },
    "score": {
-    "home": 4,
-    "away": 0
+    "home": 2,
+    "away": 2
    }
   },
   {
-   "id": "567364",
+   "id": "of-match_fmb_sau1_2026-27_20261128_al_ahli_al_taawoun",
    "competition": {
-    "code": "PPL",
-    "name": "Primeira Liga"
+    "code": "SAU1",
+    "name": "الدوري السعودي"
    },
-   "utc_date": "2026-11-28T18:00:00Z",
+   "utc_date": "2026-11-28T17:30:00Z",
    "status": "FINISHED",
    "home": {
-    "name": "Académico de Viseu FC",
-    "short": "Acad. Viseu",
-    "tla": "ACV"
+    "name": "Al Ahli",
+    "short": "Al Ahli",
+    "tla": "AA"
    },
    "away": {
-    "name": "FC Alverca",
-    "short": "Alverca",
-    "tla": "ALV"
+    "name": "Al-Taawoun",
+    "short": "Al-Taawoun",
+    "tla": "AT"
    },
    "score": {
-    "home": 1,
-    "away": 2
+    "home": 3,
+    "away": 1
+   }
+  },
+  {
+   "id": "559617",
+   "competition": {
+    "code": "FL1",
+    "name": "الدوري الفرنسي"
+   },
+   "utc_date": "2026-11-28T19:45:00Z",
+   "status": "FINISHED",
+   "home": {
+    "name": "Le Mans FC",
+    "short": "Le Mans",
+    "tla": "LMF"
+   },
+   "away": {
+    "name": "Lille OSC",
+    "short": "Lille",
+    "tla": "LIL"
+   },
+   "score": {
+    "home": 2,
+    "away": 1
+   }
+  },
+  {
+   "id": "559614",
+   "competition": {
+    "code": "FL1",
+    "name": "الدوري الفرنسي"
+   },
+   "utc_date": "2026-11-28T19:45:00Z",
+   "status": "FINISHED",
+   "home": {
+    "name": "Paris Saint-Germain FC",
+    "short": "PSG",
+    "tla": "PSG"
+   },
+   "away": {
+    "name": "FC Lorient",
+    "short": "Lorient",
+    "tla": "FCL"
+   },
+   "score": {
+    "home": 2,
+    "away": 0
    }
   },
   {
    "id": "558518",
    "competition": {
     "code": "SA",
-    "name": "Serie A"
+    "name": "الدوري الإيطالي"
    },
    "utc_date": "2026-11-28T19:45:00Z",
    "status": "FINISHED",
@@ -697,7 +467,7 @@
    "id": "559613",
    "competition": {
     "code": "FL1",
-    "name": "Ligue 1"
+    "name": "الدوري الفرنسي"
    },
    "utc_date": "2026-11-28T19:45:00Z",
    "status": "FINISHED",
@@ -720,7 +490,7 @@
    "id": "559620",
    "competition": {
     "code": "FL1",
-    "name": "Ligue 1"
+    "name": "الدوري الفرنسي"
    },
    "utc_date": "2026-11-28T19:45:00Z",
    "status": "FINISHED",
@@ -740,56 +510,10 @@
    }
   },
   {
-   "id": "559614",
-   "competition": {
-    "code": "FL1",
-    "name": "Ligue 1"
-   },
-   "utc_date": "2026-11-28T19:45:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "Paris Saint-Germain FC",
-    "short": "PSG",
-    "tla": "PSG"
-   },
-   "away": {
-    "name": "FC Lorient",
-    "short": "Lorient",
-    "tla": "FCL"
-   },
-   "score": {
-    "home": 2,
-    "away": 0
-   }
-  },
-  {
-   "id": "559617",
-   "competition": {
-    "code": "FL1",
-    "name": "Ligue 1"
-   },
-   "utc_date": "2026-11-28T19:45:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "Le Mans FC",
-    "short": "Le Mans",
-    "tla": "LMF"
-   },
-   "away": {
-    "name": "Lille OSC",
-    "short": "Lille",
-    "tla": "LIL"
-   },
-   "score": {
-    "home": 2,
-    "away": 1
-   }
-  },
-  {
    "id": "564762",
    "competition": {
     "code": "PD",
-    "name": "Primera Division"
+    "name": "الدوري الإسباني"
    },
    "utc_date": "2026-11-28T20:00:00Z",
    "status": "FINISHED",
@@ -809,125 +533,10 @@
    }
   },
   {
-   "id": "576807",
-   "competition": {
-    "code": "CLI",
-    "name": "Copa Libertadores"
-   },
-   "utc_date": "2026-11-28T20:00:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "SE Palmeiras",
-    "short": "Palmeiras",
-    "tla": "PAL"
-   },
-   "away": {
-    "name": "Estudiantes de La Plata",
-    "short": "Estudiantes LP",
-    "tla": "EST"
-   },
-   "score": {
-    "home": 1,
-    "away": 0
-   }
-  },
-  {
-   "id": "558819",
-   "competition": {
-    "code": "DED",
-    "name": "Eredivisie"
-   },
-   "utc_date": "2026-11-28T20:00:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "SC Cambuur-Leeuwarden",
-    "short": "Cambuur",
-    "tla": "CAM"
-   },
-   "away": {
-    "name": "Sparta Rotterdam",
-    "short": "Sparta",
-    "tla": "SPA"
-   },
-   "score": {
-    "home": 2,
-    "away": 2
-   }
-  },
-  {
-   "id": "567356",
-   "competition": {
-    "code": "PPL",
-    "name": "Primeira Liga"
-   },
-   "utc_date": "2026-11-28T20:30:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "Vitória SC",
-    "short": "Vitória SC",
-    "tla": "GUI"
-   },
-   "away": {
-    "name": "CF Estrela da Amadora",
-    "short": "Amadora",
-    "tla": "AMA"
-   },
-   "score": {
-    "home": 1,
-    "away": 1
-   }
-  },
-  {
-   "id": "555101",
-   "competition": {
-    "code": "BSA",
-    "name": "Campeonato Brasileiro Série A"
-   },
-   "utc_date": "2026-11-29T00:00:00Z",
-   "status": "FINISHED",
-   "home": {
-    "name": "Botafogo FR",
-    "short": "Botafogo",
-    "tla": "BOT"
-   },
-   "away": {
-    "name": "EC Bahia",
-    "short": "Bahia",
-    "tla": "BAH"
-   },
-   "score": {
-    "home": 1,
-    "away": 2
-   }
-  },
-  {
-   "id": "558827",
-   "competition": {
-    "code": "DED",
-    "name": "Eredivisie"
-   },
-   "utc_date": "2026-11-29T11:15:00Z",
-   "status": "SCHEDULED",
-   "home": {
-    "name": "ADO Den Haag",
-    "short": "Den Haag",
-    "tla": "ADO"
-   },
-   "away": {
-    "name": "FC Utrecht",
-    "short": "Utrecht",
-    "tla": "UTR"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   }
-  },
-  {
    "id": "558517",
    "competition": {
     "code": "SA",
-    "name": "Serie A"
+    "name": "الدوري الإيطالي"
    },
    "utc_date": "2026-11-29T11:30:00Z",
    "status": "SCHEDULED",
@@ -950,7 +559,7 @@
    "id": "560656",
    "competition": {
     "code": "PL",
-    "name": "Premier League"
+    "name": "الدوري الإنجليزي الممتاز"
    },
    "utc_date": "2026-11-29T12:00:00Z",
    "status": "SCHEDULED",
@@ -970,33 +579,10 @@
    }
   },
   {
-   "id": "561976",
-   "competition": {
-    "code": "ELC",
-    "name": "Championship"
-   },
-   "utc_date": "2026-11-29T12:00:00Z",
-   "status": "SCHEDULED",
-   "home": {
-    "name": "Swansea City AFC",
-    "short": "Swansea",
-    "tla": "SWA"
-   },
-   "away": {
-    "name": "Cardiff City FC",
-    "short": "Cardiff",
-    "tla": "CAR"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   }
-  },
-  {
    "id": "564761",
    "competition": {
     "code": "PD",
-    "name": "Primera Division"
+    "name": "الدوري الإسباني"
    },
    "utc_date": "2026-11-29T13:00:00Z",
    "status": "SCHEDULED",
@@ -1016,79 +602,10 @@
    }
   },
   {
-   "id": "558821",
-   "competition": {
-    "code": "DED",
-    "name": "Eredivisie"
-   },
-   "utc_date": "2026-11-29T13:30:00Z",
-   "status": "SCHEDULED",
-   "home": {
-    "name": "Fortuna Sittard",
-    "short": "Sittard",
-    "tla": "SIT"
-   },
-   "away": {
-    "name": "SC Heerenveen",
-    "short": "Heerenveen",
-    "tla": "HEE"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   }
-  },
-  {
-   "id": "558824",
-   "competition": {
-    "code": "DED",
-    "name": "Eredivisie"
-   },
-   "utc_date": "2026-11-29T13:30:00Z",
-   "status": "SCHEDULED",
-   "home": {
-    "name": "Feyenoord Rotterdam",
-    "short": "Feyenoord",
-    "tla": "FEY"
-   },
-   "away": {
-    "name": "AFC Ajax",
-    "short": "Ajax",
-    "tla": "AJA"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   }
-  },
-  {
-   "id": "558509",
-   "competition": {
-    "code": "SA",
-    "name": "Serie A"
-   },
-   "utc_date": "2026-11-29T14:00:00Z",
-   "status": "SCHEDULED",
-   "home": {
-    "name": "US Sassuolo Calcio",
-    "short": "Sassuolo",
-    "tla": "SAS"
-   },
-   "away": {
-    "name": "SSC Napoli",
-    "short": "Napoli",
-    "tla": "NAP"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   }
-  },
-  {
    "id": "559619",
    "competition": {
     "code": "FL1",
-    "name": "Ligue 1"
+    "name": "الدوري الفرنسي"
    },
    "utc_date": "2026-11-29T14:00:00Z",
    "status": "SCHEDULED",
@@ -1108,68 +625,22 @@
    }
   },
   {
-   "id": "560659",
+   "id": "558509",
    "competition": {
-    "code": "PL",
-    "name": "Premier League"
+    "code": "SA",
+    "name": "الدوري الإيطالي"
    },
-   "utc_date": "2026-11-29T14:05:00Z",
+   "utc_date": "2026-11-29T14:00:00Z",
    "status": "SCHEDULED",
    "home": {
-    "name": "Brighton & Hove Albion FC",
-    "short": "Brighton Hove",
-    "tla": "BHA"
+    "name": "US Sassuolo Calcio",
+    "short": "Sassuolo",
+    "tla": "SAS"
    },
    "away": {
-    "name": "Newcastle United FC",
-    "short": "Newcastle",
-    "tla": "NEW"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   }
-  },
-  {
-   "id": "560661",
-   "competition": {
-    "code": "PL",
-    "name": "Premier League"
-   },
-   "utc_date": "2026-11-29T14:05:00Z",
-   "status": "SCHEDULED",
-   "home": {
-    "name": "Crystal Palace FC",
-    "short": "Crystal Palace",
-    "tla": "CRY"
-   },
-   "away": {
-    "name": "Hull City AFC",
-    "short": "Hull City",
-    "tla": "HUL"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   }
-  },
-  {
-   "id": "560660",
-   "competition": {
-    "code": "PL",
-    "name": "Premier League"
-   },
-   "utc_date": "2026-11-29T14:05:00Z",
-   "status": "SCHEDULED",
-   "home": {
-    "name": "Sunderland AFC",
-    "short": "Sunderland",
-    "tla": "SUN"
-   },
-   "away": {
-    "name": "Tottenham Hotspur FC",
-    "short": "Tottenham",
-    "tla": "TOT"
+    "name": "SSC Napoli",
+    "short": "Napoli",
+    "tla": "NAP"
    },
    "score": {
     "home": null,
@@ -1180,7 +651,7 @@
    "id": "560657",
    "competition": {
     "code": "PL",
-    "name": "Premier League"
+    "name": "الدوري الإنجليزي الممتاز"
    },
    "utc_date": "2026-11-29T14:05:00Z",
    "status": "SCHEDULED",
@@ -1200,10 +671,79 @@
    }
   },
   {
+   "id": "560660",
+   "competition": {
+    "code": "PL",
+    "name": "الدوري الإنجليزي الممتاز"
+   },
+   "utc_date": "2026-11-29T14:05:00Z",
+   "status": "SCHEDULED",
+   "home": {
+    "name": "Sunderland AFC",
+    "short": "Sunderland",
+    "tla": "SUN"
+   },
+   "away": {
+    "name": "Tottenham Hotspur FC",
+    "short": "Tottenham",
+    "tla": "TOT"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   }
+  },
+  {
+   "id": "560661",
+   "competition": {
+    "code": "PL",
+    "name": "الدوري الإنجليزي الممتاز"
+   },
+   "utc_date": "2026-11-29T14:05:00Z",
+   "status": "SCHEDULED",
+   "home": {
+    "name": "Crystal Palace FC",
+    "short": "Crystal Palace",
+    "tla": "CRY"
+   },
+   "away": {
+    "name": "Hull City AFC",
+    "short": "Hull City",
+    "tla": "HUL"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   }
+  },
+  {
+   "id": "560659",
+   "competition": {
+    "code": "PL",
+    "name": "الدوري الإنجليزي الممتاز"
+   },
+   "utc_date": "2026-11-29T14:05:00Z",
+   "status": "SCHEDULED",
+   "home": {
+    "name": "Brighton & Hove Albion FC",
+    "short": "Brighton Hove",
+    "tla": "BHA"
+   },
+   "away": {
+    "name": "Newcastle United FC",
+    "short": "Newcastle",
+    "tla": "NEW"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   }
+  },
+  {
    "id": "565873",
    "competition": {
     "code": "BL1",
-    "name": "Bundesliga"
+    "name": "الدوري الألماني"
    },
    "utc_date": "2026-11-29T14:30:00Z",
    "status": "SCHEDULED",
@@ -1226,7 +766,7 @@
    "id": "564766",
    "competition": {
     "code": "PD",
-    "name": "Primera Division"
+    "name": "الدوري الإسباني"
    },
    "utc_date": "2026-11-29T15:15:00Z",
    "status": "SCHEDULED",
@@ -1246,33 +786,10 @@
    }
   },
   {
-   "id": "558823",
-   "competition": {
-    "code": "DED",
-    "name": "Eredivisie"
-   },
-   "utc_date": "2026-11-29T15:45:00Z",
-   "status": "SCHEDULED",
-   "home": {
-    "name": "PEC Zwolle",
-    "short": "Zwolle",
-    "tla": "ZWO"
-   },
-   "away": {
-    "name": "AZ",
-    "short": "AZ",
-    "tla": "AZ"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   }
-  },
-  {
    "id": "559618",
    "competition": {
     "code": "FL1",
-    "name": "Ligue 1"
+    "name": "الدوري الفرنسي"
    },
    "utc_date": "2026-11-29T16:15:00Z",
    "status": "SCHEDULED",
@@ -1292,33 +809,10 @@
    }
   },
   {
-   "id": "560654",
-   "competition": {
-    "code": "PL",
-    "name": "Premier League"
-   },
-   "utc_date": "2026-11-29T16:30:00Z",
-   "status": "SCHEDULED",
-   "home": {
-    "name": "Arsenal FC",
-    "short": "Arsenal",
-    "tla": "ARS"
-   },
-   "away": {
-    "name": "Manchester City FC",
-    "short": "Man City",
-    "tla": "MCI"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   }
-  },
-  {
    "id": "565871",
    "competition": {
     "code": "BL1",
-    "name": "Bundesliga"
+    "name": "الدوري الألماني"
    },
    "utc_date": "2026-11-29T16:30:00Z",
    "status": "SCHEDULED",
@@ -1338,10 +832,33 @@
    }
   },
   {
+   "id": "560654",
+   "competition": {
+    "code": "PL",
+    "name": "الدوري الإنجليزي الممتاز"
+   },
+   "utc_date": "2026-11-29T16:30:00Z",
+   "status": "SCHEDULED",
+   "home": {
+    "name": "Arsenal FC",
+    "short": "Arsenal",
+    "tla": "ARS"
+   },
+   "away": {
+    "name": "Manchester City FC",
+    "short": "Man City",
+    "tla": "MCI"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   }
+  },
+  {
    "id": "558512",
    "competition": {
     "code": "SA",
-    "name": "Serie A"
+    "name": "الدوري الإيطالي"
    },
    "utc_date": "2026-11-29T17:00:00Z",
    "status": "SCHEDULED",
@@ -1364,7 +881,7 @@
    "id": "564758",
    "competition": {
     "code": "PD",
-    "name": "Primera Division"
+    "name": "الدوري الإسباني"
    },
    "utc_date": "2026-11-29T17:30:00Z",
    "status": "SCHEDULED",
@@ -1384,33 +901,10 @@
    }
   },
   {
-   "id": "567363",
-   "competition": {
-    "code": "PPL",
-    "name": "Primeira Liga"
-   },
-   "utc_date": "2026-11-29T18:00:00Z",
-   "status": "SCHEDULED",
-   "home": {
-    "name": "Gil Vicente FC",
-    "short": "Gil Vicente",
-    "tla": "GIL"
-   },
-   "away": {
-    "name": "GD Estoril Praia",
-    "short": "Estoril Praia",
-    "tla": "EST"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   }
-  },
-  {
    "id": "565872",
    "competition": {
     "code": "BL1",
-    "name": "Bundesliga"
+    "name": "الدوري الألماني"
    },
    "utc_date": "2026-11-29T18:30:00Z",
    "status": "SCHEDULED",
@@ -1430,102 +924,10 @@
    }
   },
   {
-   "id": "555104",
-   "competition": {
-    "code": "BSA",
-    "name": "Campeonato Brasileiro Série A"
-   },
-   "utc_date": "2026-11-29T19:00:00Z",
-   "status": "SCHEDULED",
-   "home": {
-    "name": "Coritiba FBC",
-    "short": "Coritiba",
-    "tla": "COR"
-   },
-   "away": {
-    "name": "CR Flamengo",
-    "short": "Flamengo",
-    "tla": "FLA"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   }
-  },
-  {
-   "id": "555109",
-   "competition": {
-    "code": "BSA",
-    "name": "Campeonato Brasileiro Série A"
-   },
-   "utc_date": "2026-11-29T19:00:00Z",
-   "status": "SCHEDULED",
-   "home": {
-    "name": "EC Vitória",
-    "short": "Vitória",
-    "tla": "VIT"
-   },
-   "away": {
-    "name": "Santos FC",
-    "short": "Santos",
-    "tla": "SAN"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   }
-  },
-  {
-   "id": "558822",
-   "competition": {
-    "code": "DED",
-    "name": "Eredivisie"
-   },
-   "utc_date": "2026-11-29T19:00:00Z",
-   "status": "SCHEDULED",
-   "home": {
-    "name": "NEC",
-    "short": "NEC",
-    "tla": "NEC"
-   },
-   "away": {
-    "name": "FC Twente '65",
-    "short": "Twente",
-    "tla": "TWE"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   }
-  },
-  {
-   "id": "558511",
-   "competition": {
-    "code": "SA",
-    "name": "Serie A"
-   },
-   "utc_date": "2026-11-29T19:45:00Z",
-   "status": "SCHEDULED",
-   "home": {
-    "name": "Como 1907",
-    "short": "Como 1907",
-    "tla": "COM"
-   },
-   "away": {
-    "name": "Juventus FC",
-    "short": "Juventus",
-    "tla": "JUV"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   }
-  },
-  {
    "id": "559615",
    "competition": {
     "code": "FL1",
-    "name": "Ligue 1"
+    "name": "الدوري الفرنسي"
    },
    "utc_date": "2026-11-29T19:45:00Z",
    "status": "SCHEDULED",
@@ -1545,10 +947,33 @@
    }
   },
   {
+   "id": "558511",
+   "competition": {
+    "code": "SA",
+    "name": "الدوري الإيطالي"
+   },
+   "utc_date": "2026-11-29T19:45:00Z",
+   "status": "SCHEDULED",
+   "home": {
+    "name": "Como 1907",
+    "short": "Como 1907",
+    "tla": "COM"
+   },
+   "away": {
+    "name": "Juventus FC",
+    "short": "Juventus",
+    "tla": "JUV"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   }
+  },
+  {
    "id": "564764",
    "competition": {
     "code": "PD",
-    "name": "Primera Division"
+    "name": "الدوري الإسباني"
    },
    "utc_date": "2026-11-29T20:00:00Z",
    "status": "SCHEDULED",
@@ -1568,125 +993,10 @@
    }
   },
   {
-   "id": "567358",
-   "competition": {
-    "code": "PPL",
-    "name": "Primeira Liga"
-   },
-   "utc_date": "2026-11-29T20:30:00Z",
-   "status": "SCHEDULED",
-   "home": {
-    "name": "FC Porto",
-    "short": "Porto",
-    "tla": "FCP"
-   },
-   "away": {
-    "name": "Sporting Clube de Portugal",
-    "short": "Sporting CP",
-    "tla": "SPO"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   }
-  },
-  {
-   "id": "555107",
-   "competition": {
-    "code": "BSA",
-    "name": "Campeonato Brasileiro Série A"
-   },
-   "utc_date": "2026-11-29T21:30:00Z",
-   "status": "SCHEDULED",
-   "home": {
-    "name": "Mirassol FC",
-    "short": "Mirassol",
-    "tla": "MIR"
-   },
-   "away": {
-    "name": "CA Paranaense",
-    "short": "Paranaense",
-    "tla": "CAP"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   }
-  },
-  {
-   "id": "555103",
-   "competition": {
-    "code": "BSA",
-    "name": "Campeonato Brasileiro Série A"
-   },
-   "utc_date": "2026-11-29T21:30:00Z",
-   "status": "SCHEDULED",
-   "home": {
-    "name": "SC Corinthians Paulista",
-    "short": "Corinthians",
-    "tla": "COR"
-   },
-   "away": {
-    "name": "Grêmio FBPA",
-    "short": "Grêmio",
-    "tla": "FBP"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   }
-  },
-  {
-   "id": "555106",
-   "competition": {
-    "code": "BSA",
-    "name": "Campeonato Brasileiro Série A"
-   },
-   "utc_date": "2026-11-29T21:30:00Z",
-   "status": "SCHEDULED",
-   "home": {
-    "name": "SC Internacional",
-    "short": "Internacional",
-    "tla": "SCI"
-   },
-   "away": {
-    "name": "RB Bragantino",
-    "short": "Bragantino",
-    "tla": "RBB"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   }
-  },
-  {
-   "id": "555100",
-   "competition": {
-    "code": "BSA",
-    "name": "Campeonato Brasileiro Série A"
-   },
-   "utc_date": "2026-11-29T22:30:00Z",
-   "status": "SCHEDULED",
-   "home": {
-    "name": "CA Mineiro",
-    "short": "Mineiro",
-    "tla": "CAM"
-   },
-   "away": {
-    "name": "CR Vasco da Gama",
-    "short": "Vasco da Gama",
-    "tla": "VAS"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   }
-  },
-  {
    "id": "558516",
    "competition": {
     "code": "SA",
-    "name": "Serie A"
+    "name": "الدوري الإيطالي"
    },
    "utc_date": "2026-11-30T17:30:00Z",
    "status": "SCHEDULED",
@@ -1709,7 +1019,7 @@
    "id": "558510",
    "competition": {
     "code": "SA",
-    "name": "Serie A"
+    "name": "الدوري الإيطالي"
    },
    "utc_date": "2026-11-30T19:45:00Z",
    "status": "SCHEDULED",
@@ -1732,7 +1042,7 @@
    "id": "564763",
    "competition": {
     "code": "PD",
-    "name": "Primera Division"
+    "name": "الدوري الإسباني"
    },
    "utc_date": "2026-11-30T20:00:00Z",
    "status": "SCHEDULED",
@@ -1752,56 +1062,10 @@
    }
   },
   {
-   "id": "567360",
-   "competition": {
-    "code": "PPL",
-    "name": "Primeira Liga"
-   },
-   "utc_date": "2026-11-30T20:15:00Z",
-   "status": "SCHEDULED",
-   "home": {
-    "name": "Sport Lisboa e Benfica",
-    "short": "SL Benfica",
-    "tla": "BEN"
-   },
-   "away": {
-    "name": "FC Famalicão",
-    "short": "Famalicão",
-    "tla": "FAM"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   }
-  },
-  {
-   "id": "567359",
-   "competition": {
-    "code": "PPL",
-    "name": "Primeira Liga"
-   },
-   "utc_date": "2026-11-30T20:15:00Z",
-   "status": "SCHEDULED",
-   "home": {
-    "name": "Casa Pia AC",
-    "short": "Casa Pia",
-    "tla": "CAS"
-   },
-   "away": {
-    "name": "Sporting Clube de Braga",
-    "short": "Braga",
-    "tla": "SCB"
-   },
-   "score": {
-    "home": null,
-    "away": null
-   }
-  },
-  {
    "id": "560668",
    "competition": {
     "code": "PL",
-    "name": "Premier League"
+    "name": "الدوري الإنجليزي الممتاز"
    },
    "utc_date": "2026-12-01T20:00:00Z",
    "status": "SCHEDULED",
@@ -1819,13 +1083,220 @@
     "home": null,
     "away": null
    }
+  },
+  {
+   "id": "of-match_fmb_sau1_2026-27_20261203_al_shabab_al_ettifaq",
+   "competition": {
+    "code": "SAU1",
+    "name": "الدوري السعودي"
+   },
+   "utc_date": "2026-12-03T14:40:00Z",
+   "status": "SCHEDULED",
+   "home": {
+    "name": "Al Shabab",
+    "short": "Al Shabab",
+    "tla": "AS"
+   },
+   "away": {
+    "name": "Al-Ettifaq",
+    "short": "Al-Ettifaq",
+    "tla": "AE"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   }
+  },
+  {
+   "id": "of-match_fmb_sau1_2026-27_20261203_al_taawoun_abha",
+   "competition": {
+    "code": "SAU1",
+    "name": "الدوري السعودي"
+   },
+   "utc_date": "2026-12-03T14:45:00Z",
+   "status": "SCHEDULED",
+   "home": {
+    "name": "Al-Taawoun",
+    "short": "Al-Taawoun",
+    "tla": "AT"
+   },
+   "away": {
+    "name": "Abha",
+    "short": "Abha",
+    "tla": "ABH"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   }
+  },
+  {
+   "id": "of-match_fmb_sau1_2026-27_20261203_al_hilal_al_diriyah",
+   "competition": {
+    "code": "SAU1",
+    "name": "الدوري السعودي"
+   },
+   "utc_date": "2026-12-03T17:30:00Z",
+   "status": "SCHEDULED",
+   "home": {
+    "name": "Al Hilal",
+    "short": "Al Hilal",
+    "tla": "AH"
+   },
+   "away": {
+    "name": "Al Diriyah",
+    "short": "Al Diriyah",
+    "tla": "AD"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   }
+  },
+  {
+   "id": "of-match_fmb_sau1_2026-27_20261204_neom_sc_al_kholood",
+   "competition": {
+    "code": "SAU1",
+    "name": "الدوري السعودي"
+   },
+   "utc_date": "2026-12-04T12:40:00Z",
+   "status": "SCHEDULED",
+   "home": {
+    "name": "Neom SC",
+    "short": "Neom SC",
+    "tla": "NS"
+   },
+   "away": {
+    "name": "Al Kholood",
+    "short": "Al Kholood",
+    "tla": "AK"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   }
+  },
+  {
+   "id": "of-match_fmb_sau1_2026-27_20261204_al_khaleej_al_ittihad",
+   "competition": {
+    "code": "SAU1",
+    "name": "الدوري السعودي"
+   },
+   "utc_date": "2026-12-04T12:55:00Z",
+   "status": "SCHEDULED",
+   "home": {
+    "name": "Al Khaleej",
+    "short": "Al Khaleej",
+    "tla": "AK"
+   },
+   "away": {
+    "name": "Al Ittihad",
+    "short": "Al Ittihad",
+    "tla": "AI"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   }
+  },
+  {
+   "id": "of-match_fmb_sau1_2026-27_20261204_al_ahli_al_faisaly",
+   "competition": {
+    "code": "SAU1",
+    "name": "الدوري السعودي"
+   },
+   "utc_date": "2026-12-04T15:15:00Z",
+   "status": "SCHEDULED",
+   "home": {
+    "name": "Al Ahli",
+    "short": "Al Ahli",
+    "tla": "AA"
+   },
+   "away": {
+    "name": "Al-Faisaly",
+    "short": "Al-Faisaly",
+    "tla": "AF"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   }
+  },
+  {
+   "id": "of-match_fmb_sau1_2026-27_20261204_al_nassr_fc_al_qadsiah",
+   "competition": {
+    "code": "SAU1",
+    "name": "الدوري السعودي"
+   },
+   "utc_date": "2026-12-04T17:30:00Z",
+   "status": "SCHEDULED",
+   "home": {
+    "name": "Al Nassr FC",
+    "short": "Al Nassr FC",
+    "tla": "ANF"
+   },
+   "away": {
+    "name": "Al Qadsiah",
+    "short": "Al Qadsiah",
+    "tla": "AQ"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   }
+  },
+  {
+   "id": "of-match_fmb_sau1_2026-27_20261205_al_fayha_al_fateh_fc",
+   "competition": {
+    "code": "SAU1",
+    "name": "الدوري السعودي"
+   },
+   "utc_date": "2026-12-05T12:15:00Z",
+   "status": "SCHEDULED",
+   "home": {
+    "name": "Al-Fayha",
+    "short": "Al-Fayha",
+    "tla": "AF"
+   },
+   "away": {
+    "name": "Al Fateh FC",
+    "short": "Al Fateh FC",
+    "tla": "AFF"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   }
+  },
+  {
+   "id": "of-match_fmb_sau1_2026-27_20261205_al_riyadh_al_hazem",
+   "competition": {
+    "code": "SAU1",
+    "name": "الدوري السعودي"
+   },
+   "utc_date": "2026-12-05T14:40:00Z",
+   "status": "SCHEDULED",
+   "home": {
+    "name": "Al Riyadh",
+    "short": "Al Riyadh",
+    "tla": "AR"
+   },
+   "away": {
+    "name": "Al Hazem",
+    "short": "Al Hazem",
+    "tla": "AH"
+   },
+   "score": {
+    "home": null,
+    "away": null
+   }
   }
  ],
  "standings": [
   {
    "competition": {
     "code": "PL",
-    "name": "Premier League"
+    "name": "الدوري الإنجليزي الممتاز"
    },
    "table": [
     {
@@ -2093,7 +1564,7 @@
   {
    "competition": {
     "code": "PD",
-    "name": "Primera Division"
+    "name": "الدوري الإسباني"
    },
    "table": [
     {
@@ -2361,7 +1832,7 @@
   {
    "competition": {
     "code": "SA",
-    "name": "Serie A"
+    "name": "الدوري الإيطالي"
    },
    "table": [
     {
@@ -2629,7 +2100,7 @@
   {
    "competition": {
     "code": "BL1",
-    "name": "Bundesliga"
+    "name": "الدوري الألماني"
    },
    "table": [
     {
@@ -2870,243 +2341,1229 @@
   },
   {
    "competition": {
-    "code": "PPL",
-    "name": "Primeira Liga"
+    "code": "FL1",
+    "name": "الدوري الفرنسي"
    },
    "table": [
     {
      "pos": 1,
-     "team": "Porto",
-     "tla": "FCP",
-     "played": 11,
-     "won": 11,
-     "draw": 0,
-     "lost": 0,
+     "team": "PSG",
+     "tla": "PSG",
+     "played": 12,
+     "won": 9,
+     "draw": 2,
+     "lost": 1,
      "gf": 27,
-     "ga": 5,
-     "gd": 22,
-     "points": 33
+     "ga": 12,
+     "gd": 15,
+     "points": 29
     },
     {
      "pos": 2,
-     "team": "SL Benfica",
-     "tla": "BEN",
-     "played": 11,
-     "won": 9,
-     "draw": 1,
-     "lost": 1,
-     "gf": 30,
-     "ga": 10,
-     "gd": 20,
-     "points": 28
+     "team": "Paris FC",
+     "tla": "PFC",
+     "played": 12,
+     "won": 7,
+     "draw": 2,
+     "lost": 3,
+     "gf": 21,
+     "ga": 11,
+     "gd": 10,
+     "points": 23
     },
     {
      "pos": 3,
-     "team": "Sporting CP",
-     "tla": "SPO",
-     "played": 11,
-     "won": 7,
-     "draw": 3,
-     "lost": 1,
-     "gf": 24,
-     "ga": 11,
-     "gd": 13,
-     "points": 24
-    },
-    {
-     "pos": 4,
-     "team": "Santa Clara",
-     "tla": "CD ",
-     "played": 12,
-     "won": 7,
-     "draw": 3,
-     "lost": 2,
-     "gf": 18,
-     "ga": 8,
-     "gd": 10,
-     "points": 24
-    },
-    {
-     "pos": 5,
-     "team": "Arouca",
-     "tla": "FCA",
+     "team": "Brest",
+     "tla": "BRE",
      "played": 12,
      "won": 6,
      "draw": 3,
      "lost": 3,
-     "gf": 13,
-     "ga": 8,
+     "gf": 20,
+     "ga": 12,
+     "gd": 8,
+     "points": 21
+    },
+    {
+     "pos": 4,
+     "team": "Lille",
+     "tla": "LIL",
+     "played": 12,
+     "won": 6,
+     "draw": 3,
+     "lost": 3,
+     "gf": 15,
+     "ga": 10,
      "gd": 5,
      "points": 21
     },
     {
+     "pos": 5,
+     "team": "Olympique Lyon",
+     "tla": "LYO",
+     "played": 11,
+     "won": 6,
+     "draw": 2,
+     "lost": 3,
+     "gf": 16,
+     "ga": 9,
+     "gd": 7,
+     "points": 20
+    },
+    {
      "pos": 6,
-     "team": "Acad. Viseu",
-     "tla": "ACV",
+     "team": "Nice",
+     "tla": "NIC",
      "played": 12,
      "won": 6,
      "draw": 2,
      "lost": 4,
-     "gf": 16,
-     "ga": 15,
-     "gd": 1,
+     "gf": 21,
+     "ga": 16,
+     "gd": 5,
      "points": 20
     },
     {
      "pos": 7,
-     "team": "Gil Vicente",
-     "tla": "GIL",
+     "team": "Marseille",
+     "tla": "MAR",
      "played": 11,
-     "won": 5,
-     "draw": 3,
-     "lost": 3,
-     "gf": 10,
-     "ga": 8,
-     "gd": 2,
+     "won": 6,
+     "draw": 0,
+     "lost": 5,
+     "gf": 24,
+     "ga": 17,
+     "gd": 7,
      "points": 18
     },
     {
      "pos": 8,
-     "team": "Braga",
-     "tla": "SCB",
-     "played": 11,
+     "team": "RC Lens",
+     "tla": "RCL",
+     "played": 12,
      "won": 5,
      "draw": 2,
-     "lost": 4,
-     "gf": 13,
-     "ga": 11,
-     "gd": 2,
+     "lost": 5,
+     "gf": 23,
+     "ga": 18,
+     "gd": 5,
      "points": 17
     },
     {
      "pos": 9,
-     "team": "Alverca",
-     "tla": "ALV",
-     "played": 12,
+     "team": "Monaco",
+     "tla": "ASM",
+     "played": 11,
      "won": 4,
-     "draw": 3,
-     "lost": 5,
-     "gf": 16,
-     "ga": 16,
-     "gd": 0,
-     "points": 15
+     "draw": 5,
+     "lost": 2,
+     "gf": 14,
+     "ga": 12,
+     "gd": 2,
+     "points": 17
     },
     {
      "pos": 10,
-     "team": "Moreirense",
-     "tla": "MOR",
-     "played": 12,
-     "won": 4,
+     "team": "Stade Rennais",
+     "tla": "REN",
+     "played": 11,
+     "won": 5,
      "draw": 2,
-     "lost": 6,
-     "gf": 13,
-     "ga": 20,
-     "gd": -7,
-     "points": 14
+     "lost": 4,
+     "gf": 22,
+     "ga": 22,
+     "gd": 0,
+     "points": 17
     },
     {
      "pos": 11,
-     "team": "Famalicão",
-     "tla": "FAM",
-     "played": 11,
-     "won": 3,
+     "team": "Lorient",
+     "tla": "FCL",
+     "played": 12,
+     "won": 4,
      "draw": 4,
      "lost": 4,
-     "gf": 15,
-     "ga": 14,
-     "gd": 1,
-     "points": 13
+     "gf": 10,
+     "ga": 11,
+     "gd": -1,
+     "points": 16
     },
     {
      "pos": 12,
-     "team": "CD Nacional",
-     "tla": "CDN",
+     "team": "Toulouse",
+     "tla": "TOU",
+     "played": 11,
+     "won": 3,
+     "draw": 5,
+     "lost": 3,
+     "gf": 16,
+     "ga": 15,
+     "gd": 1,
+     "points": 14
+    },
+    {
+     "pos": 13,
+     "team": "Le Mans",
+     "tla": "LMF",
+     "played": 12,
+     "won": 3,
+     "draw": 5,
+     "lost": 4,
+     "gf": 17,
+     "ga": 22,
+     "gd": -5,
+     "points": 14
+    },
+    {
+     "pos": 14,
+     "team": "Strasbourg",
+     "tla": "RC ",
      "played": 12,
      "won": 4,
      "draw": 1,
      "lost": 7,
-     "gf": 13,
-     "ga": 20,
-     "gd": -7,
+     "gf": 21,
+     "ga": 24,
+     "gd": -3,
      "points": 13
     },
     {
-     "pos": 13,
-     "team": "Amadora",
-     "tla": "AMA",
-     "played": 12,
-     "won": 2,
-     "draw": 5,
-     "lost": 5,
-     "gf": 18,
-     "ga": 23,
-     "gd": -5,
+     "pos": 15,
+     "team": "Auxerre",
+     "tla": "AJA",
+     "played": 11,
+     "won": 3,
+     "draw": 2,
+     "lost": 6,
+     "gf": 14,
+     "ga": 25,
+     "gd": -11,
      "points": 11
     },
     {
-     "pos": 14,
-     "team": "Vitória SC",
-     "tla": "GUI",
-     "played": 12,
-     "won": 2,
-     "draw": 4,
-     "lost": 6,
-     "gf": 12,
-     "ga": 13,
-     "gd": -1,
-     "points": 10
-    },
-    {
-     "pos": 15,
-     "team": "Marítimo",
-     "tla": "CSM",
-     "played": 11,
-     "won": 2,
-     "draw": 2,
-     "lost": 7,
-     "gf": 10,
-     "ga": 23,
-     "gd": -13,
-     "points": 8
-    },
-    {
      "pos": 16,
-     "team": "Casa Pia",
-     "tla": "CAS",
-     "played": 11,
-     "won": 2,
+     "team": "Troyes",
+     "tla": "ETR",
+     "played": 12,
+     "won": 3,
      "draw": 2,
      "lost": 7,
-     "gf": 6,
-     "ga": 20,
-     "gd": -14,
-     "points": 8
+     "gf": 11,
+     "ga": 22,
+     "gd": -11,
+     "points": 11
     },
     {
      "pos": 17,
-     "team": "Rio Ave",
-     "tla": "RIO",
+     "team": "Angers SCO",
+     "tla": "ANG",
      "played": 12,
      "won": 2,
      "draw": 2,
      "lost": 8,
-     "gf": 9,
-     "ga": 24,
-     "gd": -15,
+     "gf": 11,
+     "ga": 28,
+     "gd": -17,
      "points": 8
     },
     {
      "pos": 18,
-     "team": "Estoril Praia",
-     "tla": "EST",
-     "played": 10,
+     "team": "Le Havre",
+     "tla": "HAC",
+     "played": 12,
      "won": 0,
      "draw": 2,
-     "lost": 8,
+     "lost": 10,
+     "gf": 11,
+     "ga": 28,
+     "gd": -17,
+     "points": 2
+    }
+   ]
+  },
+  {
+   "competition": {
+    "code": "CL",
+    "name": "دوري أبطال أوروبا"
+   },
+   "table": [
+    {
+     "pos": 1,
+     "team": "Real Madrid",
+     "tla": "RMA",
+     "played": 5,
+     "won": 5,
+     "draw": 0,
+     "lost": 0,
+     "gf": 18,
+     "ga": 8,
+     "gd": 10,
+     "points": 15
+    },
+    {
+     "pos": 2,
+     "team": "PSG",
+     "tla": "PSG",
+     "played": 5,
+     "won": 4,
+     "draw": 1,
+     "lost": 0,
+     "gf": 22,
+     "ga": 7,
+     "gd": 15,
+     "points": 13
+    },
+    {
+     "pos": 3,
+     "team": "Como 1907",
+     "tla": "COM",
+     "played": 5,
+     "won": 4,
+     "draw": 0,
+     "lost": 1,
+     "gf": 20,
+     "ga": 6,
+     "gd": 14,
+     "points": 12
+    },
+    {
+     "pos": 4,
+     "team": "Barça",
+     "tla": "FCB",
+     "played": 5,
+     "won": 4,
+     "draw": 0,
+     "lost": 1,
+     "gf": 18,
+     "ga": 7,
+     "gd": 11,
+     "points": 12
+    },
+    {
+     "pos": 5,
+     "team": "Liverpool",
+     "tla": "LIV",
+     "played": 5,
+     "won": 4,
+     "draw": 0,
+     "lost": 1,
+     "gf": 17,
+     "ga": 10,
+     "gd": 7,
+     "points": 12
+    },
+    {
+     "pos": 6,
+     "team": "Real Betis",
+     "tla": "BET",
+     "played": 5,
+     "won": 4,
+     "draw": 0,
+     "lost": 1,
+     "gf": 10,
+     "ga": 6,
+     "gd": 4,
+     "points": 12
+    },
+    {
+     "pos": 7,
+     "team": "Arsenal",
+     "tla": "ARS",
+     "played": 5,
+     "won": 3,
+     "draw": 2,
+     "lost": 0,
+     "gf": 9,
+     "ga": 4,
+     "gd": 5,
+     "points": 11
+    },
+    {
+     "pos": 8,
+     "team": "Man City",
+     "tla": "MCI",
+     "played": 5,
+     "won": 3,
+     "draw": 1,
+     "lost": 1,
+     "gf": 14,
+     "ga": 9,
+     "gd": 5,
+     "points": 10
+    },
+    {
+     "pos": 9,
+     "team": "Sporting CP",
+     "tla": "SPO",
+     "played": 5,
+     "won": 3,
+     "draw": 1,
+     "lost": 1,
+     "gf": 10,
+     "ga": 6,
+     "gd": 4,
+     "points": 10
+    },
+    {
+     "pos": 10,
+     "team": "Dortmund",
+     "tla": "BVB",
+     "played": 5,
+     "won": 3,
+     "draw": 1,
+     "lost": 1,
+     "gf": 8,
+     "ga": 6,
+     "gd": 2,
+     "points": 10
+    },
+    {
+     "pos": 11,
+     "team": "Aston Villa",
+     "tla": "AVL",
+     "played": 5,
+     "won": 3,
+     "draw": 0,
+     "lost": 2,
+     "gf": 12,
+     "ga": 7,
+     "gd": 5,
+     "points": 9
+    },
+    {
+     "pos": 12,
+     "team": "Inter",
+     "tla": "INT",
+     "played": 5,
+     "won": 3,
+     "draw": 0,
+     "lost": 2,
+     "gf": 10,
+     "ga": 6,
+     "gd": 4,
+     "points": 9
+    },
+    {
+     "pos": 13,
+     "team": "Club Brugge",
+     "tla": "BRU",
+     "played": 5,
+     "won": 3,
+     "draw": 0,
+     "lost": 2,
+     "gf": 11,
+     "ga": 10,
+     "gd": 1,
+     "points": 9
+    },
+    {
+     "pos": 14,
+     "team": "Galatasaray",
+     "tla": "GAL",
+     "played": 5,
+     "won": 3,
+     "draw": 0,
+     "lost": 2,
+     "gf": 9,
+     "ga": 9,
+     "gd": 0,
+     "points": 9
+    },
+    {
+     "pos": 15,
+     "team": "Bayern",
+     "tla": "FCB",
+     "played": 5,
+     "won": 2,
+     "draw": 2,
+     "lost": 1,
+     "gf": 13,
+     "ga": 7,
+     "gd": 6,
+     "points": 8
+    },
+    {
+     "pos": 16,
+     "team": "Fenerbahçe",
+     "tla": "FEN",
+     "played": 5,
+     "won": 2,
+     "draw": 2,
+     "lost": 1,
+     "gf": 7,
+     "ga": 11,
+     "gd": -4,
+     "points": 8
+    },
+    {
+     "pos": 17,
+     "team": "Stuttgart",
+     "tla": "VFB",
+     "played": 5,
+     "won": 2,
+     "draw": 1,
+     "lost": 2,
+     "gf": 7,
+     "ga": 6,
+     "gd": 1,
+     "points": 7
+    },
+    {
+     "pos": 18,
+     "team": "Atleti",
+     "tla": "ATL",
+     "played": 5,
+     "won": 2,
+     "draw": 1,
+     "lost": 2,
+     "gf": 6,
+     "ga": 5,
+     "gd": 1,
+     "points": 7
+    },
+    {
+     "pos": 19,
+     "team": "Man United",
+     "tla": "MUN",
+     "played": 5,
+     "won": 2,
+     "draw": 1,
+     "lost": 2,
+     "gf": 10,
+     "ga": 10,
+     "gd": 0,
+     "points": 7
+    },
+    {
+     "pos": 20,
+     "team": "Bodø/Glimt",
+     "tla": "FK",
+     "played": 5,
+     "won": 2,
+     "draw": 1,
+     "lost": 2,
+     "gf": 5,
+     "ga": 9,
+     "gd": -4,
+     "points": 7
+    },
+    {
+     "pos": 21,
+     "team": "LASK",
+     "tla": "LIN",
+     "played": 5,
+     "won": 2,
+     "draw": 0,
+     "lost": 3,
+     "gf": 10,
+     "ga": 10,
+     "gd": 0,
+     "points": 6
+    },
+    {
+     "pos": 22,
+     "team": "Porto",
+     "tla": "FCP",
+     "played": 5,
+     "won": 2,
+     "draw": 0,
+     "lost": 3,
+     "gf": 7,
+     "ga": 7,
+     "gd": 0,
+     "points": 6
+    },
+    {
+     "pos": 23,
+     "team": "RB Leipzig",
+     "tla": "RBL",
+     "played": 5,
+     "won": 2,
+     "draw": 0,
+     "lost": 3,
+     "gf": 8,
+     "ga": 12,
+     "gd": -4,
+     "points": 6
+    },
+    {
+     "pos": 24,
+     "team": "Villarreal",
+     "tla": "VIL",
+     "played": 5,
+     "won": 2,
+     "draw": 0,
+     "lost": 3,
+     "gf": 9,
+     "ga": 14,
+     "gd": -5,
+     "points": 6
+    },
+    {
+     "pos": 25,
+     "team": "Roma",
+     "tla": "ROM",
+     "played": 5,
+     "won": 1,
+     "draw": 2,
+     "lost": 2,
+     "gf": 12,
+     "ga": 10,
+     "gd": 2,
+     "points": 5
+    },
+    {
+     "pos": 26,
+     "team": "Shaktar",
+     "tla": "SHD",
+     "played": 5,
+     "won": 1,
+     "draw": 1,
+     "lost": 3,
+     "gf": 4,
+     "ga": 5,
+     "gd": -1,
+     "points": 4
+    },
+    {
+     "pos": 27,
+     "team": "Viking",
+     "tla": "VIK",
+     "played": 5,
+     "won": 1,
+     "draw": 1,
+     "lost": 3,
+     "gf": 9,
+     "ga": 12,
+     "gd": -3,
+     "points": 4
+    },
+    {
+     "pos": 28,
+     "team": "Napoli",
+     "tla": "NAP",
+     "played": 5,
+     "won": 1,
+     "draw": 1,
+     "lost": 3,
+     "gf": 8,
+     "ga": 13,
+     "gd": -5,
+     "points": 4
+    },
+    {
+     "pos": 29,
+     "team": "Lille",
+     "tla": "LIL",
+     "played": 5,
+     "won": 1,
+     "draw": 1,
+     "lost": 3,
+     "gf": 6,
+     "ga": 11,
+     "gd": -5,
+     "points": 4
+    },
+    {
+     "pos": 30,
+     "team": "PSV",
+     "tla": "PSV",
+     "played": 5,
+     "won": 1,
+     "draw": 1,
+     "lost": 3,
+     "gf": 4,
+     "ga": 9,
+     "gd": -5,
+     "points": 4
+    },
+    {
+     "pos": 31,
+     "team": "PAE AEK",
+     "tla": "AEK",
+     "played": 5,
+     "won": 1,
+     "draw": 0,
+     "lost": 4,
+     "gf": 5,
+     "ga": 12,
+     "gd": -7,
+     "points": 3
+    },
+    {
+     "pos": 32,
+     "team": "Feyenoord",
+     "tla": "FEY",
+     "played": 5,
+     "won": 1,
+     "draw": 0,
+     "lost": 4,
+     "gf": 4,
+     "ga": 12,
+     "gd": -8,
+     "points": 3
+    },
+    {
+     "pos": 33,
+     "team": "Sabah FK",
+     "tla": "",
+     "played": 5,
+     "won": 1,
+     "draw": 0,
+     "lost": 4,
+     "gf": 5,
+     "ga": 14,
+     "gd": -9,
+     "points": 3
+    },
+    {
+     "pos": 34,
+     "team": "RC Lens",
+     "tla": "RCL",
+     "played": 5,
+     "won": 1,
+     "draw": 0,
+     "lost": 4,
      "gf": 5,
      "ga": 19,
      "gd": -14,
-     "points": 2
+     "points": 3
+    },
+    {
+     "pos": 35,
+     "team": "Slavia Praha",
+     "tla": "SLP",
+     "played": 5,
+     "won": 0,
+     "draw": 1,
+     "lost": 4,
+     "gf": 5,
+     "ga": 10,
+     "gd": -5,
+     "points": 1
+    },
+    {
+     "pos": 36,
+     "team": "Sl. Bratislava",
+     "tla": "SBA",
+     "played": 5,
+     "won": 0,
+     "draw": 0,
+     "lost": 5,
+     "gf": 1,
+     "ga": 19,
+     "gd": -18,
+     "points": 0
+    }
+   ]
+  },
+  {
+   "competition": {
+    "code": "SAU1",
+    "name": "الدوري السعودي"
+   },
+   "table": [
+    {
+     "pos": 1,
+     "team": "Al Hilal",
+     "tla": "AH",
+     "played": 12,
+     "won": 11,
+     "draw": 0,
+     "lost": 1,
+     "gf": 35,
+     "ga": 10,
+     "gd": 25,
+     "points": 33
+    },
+    {
+     "pos": 2,
+     "team": "Al Qadsiah",
+     "tla": "AQ",
+     "played": 13,
+     "won": 10,
+     "draw": 1,
+     "lost": 2,
+     "gf": 34,
+     "ga": 12,
+     "gd": 22,
+     "points": 31
+    },
+    {
+     "pos": 3,
+     "team": "Al Nassr FC",
+     "tla": "ANF",
+     "played": 13,
+     "won": 10,
+     "draw": 1,
+     "lost": 2,
+     "gf": 30,
+     "ga": 14,
+     "gd": 16,
+     "points": 31
+    },
+    {
+     "pos": 4,
+     "team": "Al Ahli",
+     "tla": "AA",
+     "played": 13,
+     "won": 9,
+     "draw": 0,
+     "lost": 4,
+     "gf": 34,
+     "ga": 21,
+     "gd": 13,
+     "points": 27
+    },
+    {
+     "pos": 5,
+     "team": "Al Ittihad",
+     "tla": "AI",
+     "played": 12,
+     "won": 8,
+     "draw": 3,
+     "lost": 1,
+     "gf": 22,
+     "ga": 11,
+     "gd": 11,
+     "points": 27
+    },
+    {
+     "pos": 6,
+     "team": "Neom SC",
+     "tla": "NS",
+     "played": 13,
+     "won": 7,
+     "draw": 1,
+     "lost": 5,
+     "gf": 18,
+     "ga": 11,
+     "gd": 7,
+     "points": 22
+    },
+    {
+     "pos": 7,
+     "team": "Al-Ettifaq",
+     "tla": "AE",
+     "played": 13,
+     "won": 5,
+     "draw": 4,
+     "lost": 4,
+     "gf": 19,
+     "ga": 20,
+     "gd": -1,
+     "points": 19
+    },
+    {
+     "pos": 8,
+     "team": "Al Shabab",
+     "tla": "AS",
+     "played": 12,
+     "won": 4,
+     "draw": 5,
+     "lost": 3,
+     "gf": 21,
+     "ga": 15,
+     "gd": 6,
+     "points": 17
+    },
+    {
+     "pos": 9,
+     "team": "Al Diriyah",
+     "tla": "AD",
+     "played": 13,
+     "won": 4,
+     "draw": 4,
+     "lost": 5,
+     "gf": 12,
+     "ga": 15,
+     "gd": -3,
+     "points": 16
+    },
+    {
+     "pos": 10,
+     "team": "Al Khaleej",
+     "tla": "AK",
+     "played": 13,
+     "won": 3,
+     "draw": 6,
+     "lost": 4,
+     "gf": 15,
+     "ga": 21,
+     "gd": -6,
+     "points": 15
+    },
+    {
+     "pos": 11,
+     "team": "Al Kholood",
+     "tla": "AK",
+     "played": 12,
+     "won": 4,
+     "draw": 3,
+     "lost": 5,
+     "gf": 19,
+     "ga": 27,
+     "gd": -8,
+     "points": 15
+    },
+    {
+     "pos": 12,
+     "team": "Al Riyadh",
+     "tla": "AR",
+     "played": 12,
+     "won": 3,
+     "draw": 3,
+     "lost": 6,
+     "gf": 11,
+     "ga": 26,
+     "gd": -15,
+     "points": 12
+    },
+    {
+     "pos": 13,
+     "team": "Al-Fayha",
+     "tla": "AF",
+     "played": 13,
+     "won": 2,
+     "draw": 5,
+     "lost": 6,
+     "gf": 16,
+     "ga": 22,
+     "gd": -6,
+     "points": 11
+    },
+    {
+     "pos": 14,
+     "team": "Al-Faisaly",
+     "tla": "AF",
+     "played": 13,
+     "won": 2,
+     "draw": 5,
+     "lost": 6,
+     "gf": 15,
+     "ga": 26,
+     "gd": -11,
+     "points": 11
+    },
+    {
+     "pos": 15,
+     "team": "Al Hazem",
+     "tla": "AH",
+     "played": 13,
+     "won": 2,
+     "draw": 4,
+     "lost": 7,
+     "gf": 14,
+     "ga": 21,
+     "gd": -7,
+     "points": 10
+    },
+    {
+     "pos": 16,
+     "team": "Al Fateh FC",
+     "tla": "AFF",
+     "played": 13,
+     "won": 2,
+     "draw": 3,
+     "lost": 8,
+     "gf": 11,
+     "ga": 25,
+     "gd": -14,
+     "points": 9
+    },
+    {
+     "pos": 17,
+     "team": "Al-Taawoun",
+     "tla": "AT",
+     "played": 13,
+     "won": 0,
+     "draw": 5,
+     "lost": 8,
+     "gf": 7,
+     "ga": 23,
+     "gd": -16,
+     "points": 5
+    },
+    {
+     "pos": 18,
+     "team": "Abha",
+     "tla": "ABH",
+     "played": 12,
+     "won": 0,
+     "draw": 3,
+     "lost": 9,
+     "gf": 7,
+     "ga": 20,
+     "gd": -13,
+     "points": 3
+    }
+   ]
+  },
+  {
+   "competition": {
+    "code": "EGY1",
+    "name": "الدوري المصري الممتاز"
+   },
+   "table": [
+    {
+     "pos": 1,
+     "team": "Pyramids FC",
+     "tla": "PF",
+     "played": 9,
+     "won": 9,
+     "draw": 0,
+     "lost": 0,
+     "gf": 21,
+     "ga": 4,
+     "gd": 17,
+     "points": 27
+    },
+    {
+     "pos": 2,
+     "team": "Zamalek SC",
+     "tla": "ZS",
+     "played": 9,
+     "won": 7,
+     "draw": 1,
+     "lost": 1,
+     "gf": 13,
+     "ga": 5,
+     "gd": 8,
+     "points": 22
+    },
+    {
+     "pos": 3,
+     "team": "Al Ahly SC",
+     "tla": "AAS",
+     "played": 9,
+     "won": 6,
+     "draw": 2,
+     "lost": 1,
+     "gf": 15,
+     "ga": 8,
+     "gd": 7,
+     "points": 20
+    },
+    {
+     "pos": 4,
+     "team": "Ceramica Cleopatra",
+     "tla": "CC",
+     "played": 9,
+     "won": 6,
+     "draw": 0,
+     "lost": 3,
+     "gf": 15,
+     "ga": 9,
+     "gd": 6,
+     "points": 18
+    },
+    {
+     "pos": 5,
+     "team": "Al Ittihad Alexandria",
+     "tla": "AIA",
+     "played": 9,
+     "won": 4,
+     "draw": 3,
+     "lost": 2,
+     "gf": 10,
+     "ga": 7,
+     "gd": 3,
+     "points": 15
+    },
+    {
+     "pos": 6,
+     "team": "Al Mokawloon Al Arab",
+     "tla": "AMA",
+     "played": 9,
+     "won": 4,
+     "draw": 2,
+     "lost": 3,
+     "gf": 13,
+     "ga": 9,
+     "gd": 4,
+     "points": 14
+    },
+    {
+     "pos": 7,
+     "team": "Modern Sport FC",
+     "tla": "MSF",
+     "played": 9,
+     "won": 4,
+     "draw": 2,
+     "lost": 3,
+     "gf": 12,
+     "ga": 10,
+     "gd": 2,
+     "points": 14
+    },
+    {
+     "pos": 8,
+     "team": "Al Masry SC",
+     "tla": "AMS",
+     "played": 9,
+     "won": 3,
+     "draw": 3,
+     "lost": 3,
+     "gf": 10,
+     "ga": 10,
+     "gd": 0,
+     "points": 12
+    },
+    {
+     "pos": 9,
+     "team": "National Bank",
+     "tla": "NB",
+     "played": 9,
+     "won": 3,
+     "draw": 3,
+     "lost": 3,
+     "gf": 10,
+     "ga": 10,
+     "gd": 0,
+     "points": 12
+    },
+    {
+     "pos": 10,
+     "team": "Smouha SC",
+     "tla": "SS",
+     "played": 9,
+     "won": 3,
+     "draw": 3,
+     "lost": 3,
+     "gf": 6,
+     "ga": 6,
+     "gd": 0,
+     "points": 12
+    },
+    {
+     "pos": 11,
+     "team": "ZED FC",
+     "tla": "ZF",
+     "played": 9,
+     "won": 3,
+     "draw": 3,
+     "lost": 3,
+     "gf": 9,
+     "ga": 10,
+     "gd": -1,
+     "points": 12
+    },
+    {
+     "pos": 12,
+     "team": "Al Sharkeyah-ENPPI",
+     "tla": "ASE",
+     "played": 9,
+     "won": 3,
+     "draw": 1,
+     "lost": 5,
+     "gf": 12,
+     "ga": 16,
+     "gd": -4,
+     "points": 10
+    },
+    {
+     "pos": 13,
+     "team": "Ghazl Al Mahalla",
+     "tla": "GAM",
+     "played": 9,
+     "won": 3,
+     "draw": 1,
+     "lost": 5,
+     "gf": 6,
+     "ga": 11,
+     "gd": -5,
+     "points": 10
+    },
+    {
+     "pos": 14,
+     "team": "Petrojet-Suez",
+     "tla": "PS",
+     "played": 9,
+     "won": 2,
+     "draw": 3,
+     "lost": 4,
+     "gf": 11,
+     "ga": 15,
+     "gd": -4,
+     "points": 9
+    },
+    {
+     "pos": 15,
+     "team": "Tala'ea El Gaish",
+     "tla": "TEE",
+     "played": 9,
+     "won": 2,
+     "draw": 3,
+     "lost": 4,
+     "gf": 6,
+     "ga": 12,
+     "gd": -6,
+     "points": 9
+    },
+    {
+     "pos": 16,
+     "team": "Wadi Degla FC",
+     "tla": "WDF",
+     "played": 9,
+     "won": 1,
+     "draw": 5,
+     "lost": 3,
+     "gf": 9,
+     "ga": 11,
+     "gd": -2,
+     "points": 8
+    },
+    {
+     "pos": 17,
+     "team": "Olympic El Qanah FC",
+     "tla": "OEQ",
+     "played": 9,
+     "won": 1,
+     "draw": 5,
+     "lost": 3,
+     "gf": 11,
+     "ga": 14,
+     "gd": -3,
+     "points": 8
+    },
+    {
+     "pos": 18,
+     "team": "Asyut Petroleum",
+     "tla": "AP",
+     "played": 9,
+     "won": 1,
+     "draw": 3,
+     "lost": 5,
+     "gf": 4,
+     "ga": 10,
+     "gd": -6,
+     "points": 6
+    },
+    {
+     "pos": 19,
+     "team": "Abo Qir Semad",
+     "tla": "AQS",
+     "played": 9,
+     "won": 1,
+     "draw": 2,
+     "lost": 6,
+     "gf": 3,
+     "ga": 12,
+     "gd": -9,
+     "points": 5
+    },
+    {
+     "pos": 20,
+     "team": "El Gouna FC",
+     "tla": "EGF",
+     "played": 9,
+     "won": 0,
+     "draw": 3,
+     "lost": 6,
+     "gf": 6,
+     "ga": 13,
+     "gd": -7,
+     "points": 3
     }
    ]
   }
@@ -3116,7 +3573,7 @@
    "id": "e286edfd801d",
    "source": "اليوم السابع",
    "url": "https://www.youm7.com/story/2026/11/29/الأهلي-والاتحاد-يستعدان-لموقعة-الحسم-بالسلة-موعد-المباراة-والقصة-الكاملة/7635061",
-   "published_at": "2026-11-29T08:49:24.652Z",
+   "published_at": "2026-11-29T08:53:06.724Z",
    "title_ar": "موقعة حسم السلة بين الأهلي والاتحاد",
    "summary_ar": "تترقب جماهير كرة السلة المصرية المواجهة المرتقبة بين الأهلي والاتحاد السكندري. تقام المباراة غدًا الاثنين في اللقاء الفاصل لتحديد بطل دوري المرتبط.",
    "league_tag": "الدوري المصري",
@@ -3126,7 +3583,7 @@
    "id": "6f870bd8748c",
    "source": "اليوم السابع",
    "url": "https://www.youm7.com/story/2026/11/29/بيراميدز-يتصدر-ترتيب-الدوري-المصري-الممتاز-قبل-انطلاق-الجولة-العاشرة/7634499",
-   "published_at": "2026-11-29T08:49:24.652Z",
+   "published_at": "2026-11-29T08:53:06.724Z",
    "title_ar": "بيراميدز على قمة الدوري المصري",
    "summary_ar": "يعتلي فريق بيراميدز صدارة ترتيب مسابقة الدوري المصري الممتاز برصيد 27 نقطة. يأتي هذا الصدارة قبل انطلاق منافسات الجولة العاشرة من بطولة الدوري الممتاز.",
    "league_tag": "الدوري المصري",
@@ -3136,7 +3593,7 @@
    "id": "16216f1411fc",
    "source": "اليوم السابع",
    "url": "https://www.youm7.com/story/2026/11/29/الأهلي-يبدأ-رحلة-تصحيح-المسار-أمام-أول-أغسطس-الأنجولى-الليلة/7634133",
-   "published_at": "2026-11-29T08:49:24.652Z",
+   "published_at": "2026-11-29T08:53:06.724Z",
    "title_ar": "الأهلي يواجه أول أغسطس بالكونفدرالية",
    "summary_ar": "تتجه أنظار جماهير النادي الأهلي مساء اليوم إلى استاد القاهرة الدولي لمتابعة المواجهة المرتقبة. يلتقي الفريقان في افتتاح مشوار دور المجموعات لبطولة كأس الكونفدرالية الأفريقية.",
    "league_tag": "عام",
@@ -3146,7 +3603,7 @@
    "id": "d9432074f17d",
    "source": "اليوم السابع",
    "url": "https://www.youm7.com/story/2026/11/29/لاعبو-الزمالك-يترقبون-صرف-جزء-من-مستحقاتهم-المالية/7635031",
-   "published_at": "2026-11-29T08:49:24.652Z",
+   "published_at": "2026-11-29T08:53:06.724Z",
    "title_ar": "لاعبو الزمالك يترقبون المستحقات",
    "summary_ar": "يترقب لاعبو الفريق الأول لكرة القدم بنادي الزمالك تحرك مجلس الإدارة لصرف المستحقات المتأخرة. يأتي ذلك خلال شهر ديسمبر بعدما حصل اللاعبون على وعد سابق من الإدارة.",
    "league_tag": "الدوري المصري",
@@ -3156,7 +3613,7 @@
    "id": "ec6fab868b97",
    "source": "اليوم السابع",
    "url": "https://www.youm7.com/story/2026/11/29/اتحاد-الكرة-يضيف-بند-الخطاب-الإعلامي-فى-عقد-على-ماهر/7634981",
-   "published_at": "2026-11-29T08:49:24.652Z",
+   "published_at": "2026-11-29T08:53:06.724Z",
    "title_ar": "بند جديد في عقد على ماهر",
    "summary_ar": "قرر مجلس إدارة اتحاد الكرة إضافة بند في عقد على ماهر يتعلق بالخطاب الإعلامي. يهدف هذا البند إلى ضبط التصريحات ومنع الدخول في مناوشات مع الأندية أو الجماهير.",
    "league_tag": "عام",
@@ -3166,7 +3623,7 @@
    "id": "a85330072a5e",
    "source": "اليوم السابع",
    "url": "https://www.youm7.com/story/2026/11/29/5-معلومات-عن-مباراة-الأهلي-أمام-أول-أغسطس-الأنجولي-اليوم/7634127",
-   "published_at": "2026-11-29T08:49:24.652Z",
+   "published_at": "2026-11-29T08:53:06.724Z",
    "title_ar": "الأهلي يستعد لأول أغسطس الأفريقي",
    "summary_ar": "يستعد النادي الأهلي لخوض مواجهة مهمة أمام أول أغسطس الأنجولي مساء اليوم الأحد. تقام المباراة على استاد القاهرة الدولي ضمن منافسات الجولة الأولى لدور المجموعات بالكونفدرالية.",
    "league_tag": "عام",
@@ -3176,7 +3633,7 @@
    "id": "de4c823d3249",
    "source": "اليوم السابع",
    "url": "https://www.youm7.com/story/2026/11/29/الزمالك-يسافر-إلى-الجزائر-الثلاثاء-بطائرة-عادية-استعدادًا-لمواجهة-المولودية/7635017",
-   "published_at": "2026-11-29T08:49:24.652Z",
+   "published_at": "2026-11-29T08:53:06.724Z",
    "title_ar": "الزمالك يشد الرحال إلى الجزائر",
    "summary_ar": "استقر مجلس إدارة نادي الزمالك على سفر بعثة فريق الكرة إلى الجزائر صباح الثلاثاء. تقري الرحلة على متن طائرة عادية استعداداً لمواجهة المولودية.",
    "league_tag": "الدوري المصري",
@@ -3186,175 +3643,239 @@
    "id": "6d7fce5858f4",
    "source": "اليوم السابع",
    "url": "https://www.youm7.com/story/2026/11/29/حسين-عبد-اللطيف-يستعين-بدورة-سويسرا-لدراسة-كولومبيا-قبل-لقاء/7634984",
-   "published_at": "2026-11-29T08:49:24.652Z",
+   "published_at": "2026-11-29T08:53:06.724Z",
    "title_ar": "دراسة كولومبيا لمونديال الناشئين",
    "summary_ar": "استعان حسين عبد اللطيف بدورة الصداقة الودية في سويسرا لدراسة منتخب كولومبيا جيداً. يأتي ذلك استعداداً للمواجهة المرتقبة بين المنتخبين في دور الـ32 لكأس العالم للناشئين في قطر.",
    "league_tag": "عام",
    "ai_written": true
   },
   {
-   "id": "12a88b81ae46",
-   "source": "Sky Sports",
-   "url": "https://www.skysports.com/cricket/live-blog/12040/13617441/australia-vs-england-fourth-t20-live-latest-cricket-score-and-updates-from-the-sydney-cricket-ground-as-harry-brooks-side-target-series-win",
-   "published_at": "2026-11-29T07:55:00.000Z",
-   "title_ar": "انهيار إنجليزي أمام أستراليا",
-   "summary_ar": "تراجع الفريق الإنجليزي إلى 32-4 بينما كان يسعى لحسم سلسلة المباريات أمام أستراليا. تتواصل التغطية الحية للمواجهة.",
-   "league_tag": "عام",
+   "id": "57a948f75b18",
+   "source": "اليوم السابع",
+   "url": "https://www.youm7.com/story/2026/11/29/غياب-الأهلي-والزمالك-يشعل-الجولة-الثالثة-لكأس-عاصمة-مصر-اعرف/7634224",
+   "published_at": "2026-11-29T08:53:06.724Z",
+   "title_ar": "صراع محتدم في كأس عاصمة مصر",
+   "summary_ar": "تتجه الأنظار إلى منافسات الجولة الثالثة من بطولة كأس عاصمة مصر. وتشهد الجولة مواجهات جديدة بين الأندية المشاركة.",
+   "league_tag": "الدوري المصري",
    "ai_written": true
   },
   {
-   "id": "cbe13d42e171",
-   "source": "Sky Sports",
-   "url": "https://www.skysports.com/watch/video/13617863/watch-ombudsman-storms-to-japan-cup-success",
-   "published_at": "2026-11-29T07:18:00.000Z",
-   "title_ar": "إنجاز تاريخي لـ Ombudsman في سباق اليابان",
-   "summary_ar": "حقق الحصان أومبودزمان فوزاً رائعاً وملحمياً في سباق اليابان ليختتم مسيرته بأفضل طريقة ممكنة. جاء هذا الأداء الاستثنائي بإشراف الثنائي جون وثادي جوسدن ولصالح جودلفين.",
-   "league_tag": "عام",
+   "id": "3db2ec19b678",
+   "source": "اليوم السابع",
+   "url": "https://www.youm7.com/story/2026/11/29/القيد-الشتوي-فى-الدوري-اتحاد-الكرة-يحدد-موعد-فتح-وغلق/7634979",
+   "published_at": "2026-11-29T08:53:06.724Z",
+   "title_ar": "مواعيد القيد الشتوي في الدوري",
+   "summary_ar": "يحدد اتحاد الكرة موعد فتح وغلق باب الانتقالات الشتوية. تسعى الأندية لإبرام صفقات جديدة لتدعيم صفوفها.",
+   "league_tag": "الدوري المصري",
    "ai_written": true
   },
   {
-   "id": "e3ddc2062a38",
-   "source": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c60md827w38mo?at_medium=RSS&at_campaign=rss",
-   "published_at": "2026-11-29T06:51:26.000Z",
-   "title_ar": "أهمية الهجمات المرتدة لمانشستر سيتي أمام أرسنال",
-   "summary_ar": "يوضح المحلل توني بوليس أن سلوك أرسنال ومانشستر سيتي بدون الكرة قد يحسم قمة الدوري الإنجليزي. وأشار إلى أن الهجمات المرتدة ستلعب دوراً حاسماً لمصلحة السيتي في هذه المواجهة.",
+   "id": "48e59d71d47e",
+   "source": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeldRRDRqd1VqRnM2YzNOdEhVTmgwRkh5T2Q4bno2ODctWVhvZVJ5dFFOa3RmSVZ3eVVQaVh5QnBjQzNrbV9xa0ZsdVJaTVFUelltS25qbk1XZnd6RWpZRDlwR1pRbjRuc3RRY2lLbTVzM0RmZzNHMU1ERnlNQUlrMlMzeC1tSnpodUVDWjNn?oc=5",
+   "published_at": "2026-11-29T07:34:36.000Z",
+   "title_ar": "الرقم القياسي في الدوري الإنجليزي",
+   "summary_ar": "يتناول الخبر صاحب الرقم القياسي لأطول سلسلة تسجيل أهداف في تاريخ الدوري الإنجليزي الممتاز.",
    "league_tag": "الدوري الإنجليزي",
    "ai_written": true
   },
   {
-   "id": "e3b824c0a2ab",
-   "source": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do?at_medium=RSS&at_campaign=rss",
-   "published_at": "2026-11-29T06:25:57.000Z",
-   "title_ar": "مواجهة أرسنال ومانشستر سيتي: قمة بلا حسم لللقب",
-   "summary_ar": "يلتقي فريقا أرسنال ومانشستر سيتي في مواجهة مباشرة ضمن صراع اللقب. قد تنتهي هذه المباراة الكبرى دون أن يكون لها تأثير حاسم على مصير بطولة الدوري.",
+   "id": "ee98196ac8b1",
+   "source": "365Scores",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aVUo4ajZfdXRvcFFHSGgzclJtQkJsSGpxbFktOUNBWklfUVZVaWtsTXdwUWRoazBvR2tWWE9MM2JvYkZVMXp1c1A2MGxDeXdZbzdlZmdmOFVXMzd6ZUJETzlPNFN1ZUxJVHUwRGZB?oc=5",
+   "published_at": "2026-11-29T06:48:41.000Z",
+   "title_ar": "مواعيد ونتائج الدوري السعودي",
+   "summary_ar": "يستعرض الخبر مواعيد ونتائج مباريات الدوري السعودي.",
+   "league_tag": "الدوري السعودي",
+   "ai_written": true
+  },
+  {
+   "id": "db33c51bcbf5",
+   "source": "اليوم السابع",
+   "url": "https://news.google.com/rss/articles/CBMilwRBVV95cUxNUGo1ZXZXY2U3Z1UtVnFrV3BoOElhaTQtZzRKTmJVb0VWZ2dBZUpwcUVGM0tfWE40MlJnWjhWVGY5X3JUZm9ycDlOYTlWVW8tbXBCVzBRVXkxb3pXajVEUVpNWG5qc3IwQU1JMERmY25nTS1WVGNHOHpUNk1UR2lsNldxcVVReGNucERfS29MLTN2a09MSXFibGFQeXlEc1dDLXhiMXRZMFk4eWdHaG9ndW9MTGd3dFRleEF3Z3dyM29wM1A1dzFZRExya2VsYTVkZ2ZLSVRONDNsLXBGQnFUQS13U2pfWFFBa0c0dlVRMVBRaGtDWThCUXRaWndUSXpnbHhBaTRma2xoMWFEYmJpUGN4bU4zNkdLczJ0SWZwREZZZjAxbXdjRU9zNXVjcFQ5Y1ZvWkJPMk5YbTJmUzBrTlJmZjkyMG14TmJZVXFrZUpOaF9RN05pc3RCRW5TT1R0eFhTYW0zMXl4elkzTWpkMm1EUW5LUU4ySEl2Y0kxX2ZkM0U0a1p4Vmhicl9IR1FMZVBvLXRGMUJLZXJuNFpEMWFnallzYW03TXNmeXJsM1Y4LVJnQWVMbEtpdzNpZjFCOEhTb1lTWUp3dW5qY1A4SlBUelpsZE4wajkteUd4Y0JZWmQtWkVQdGdfSTNlNG9IVFAwaml1WnJhV2VsV2dMcWlBZ05jTUVoWGV2Z2FzRTRlZ0lRTlZ30gGSBEFVX3lxTE9yNU1BcmZLNHVVaEc4czFHYnpaeEt2eDRFUlJfTTRWV1NMNHlMQkltNERDaWU2TnRZZXA5ekxDeE81dDhwYk1DcWVpUElGSFB3cmRjaFFzdDhkcG5UQWphRzczcUxmXzM0XzY2dm1fcFRnQmdVdkdxYXdZNy1sMWl5Y09xeUJ2V0Y5TTdsbjJmVjV2Z1dBdkVoRU41am9SRE5IbGJzcmJUa2gyb2swUjJyVl9sOGN5NkNRSlhNbjMxTGJSa3J1LU1tUVQtcjRydlBJUmc0UUc2WGQxWHo0SW5JXzVxNW5RZ2hXY1JUYUdrZ20zRTNGSkZydEdBRENkd3hHRmNJSlpub0tGdjFEYkI4dWJnMFJhb1V0dUZESEZEdTU3ajZKVmpaWWlXNzhOX0paejU1VkNsZU03Nk55VGFhWXlWT21rUXNneDV2OTdqckl5YnRLaWFDekJRbUp0eU00Tmw4SWp2Nm95enJ3aXRCdlh5cV9fQ2oxSWxEU2VUZG1vOUpuX3VwS2JoMzNmbzc3VExUVzU2eWJqZlVfNVVUc1IwYUFjSktWOGEzUEdPV19UMkl0NldmWXlFcl92UklSc0hVVk5RQ1NIYjZIdUZXV01DZlV1bi1XamlmQkR5R2lzSHZYd0N6UGI3emZ0Z2tvS1RPdGt6a2s1c0Mwc1ZCd1lsM1c0cERQYm15ZFlYaG1n?oc=5",
+   "published_at": "2026-11-29T06:00:00.000Z",
+   "title_ar": "توتنهام يواجه سندرلاند",
+   "summary_ar": "يخوض توتنهام مواجهة ضد سندرلاند في الدوري الإنجليزي. يأتي ذلك تحت أنظار اللاعب عمر مرموش.",
    "league_tag": "الدوري الإنجليزي",
    "ai_written": true
   },
   {
-   "id": "c974271e572b",
-   "source": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmn4k7vdqx4vo?at_medium=RSS&at_campaign=rss",
-   "published_at": "2026-11-29T06:08:23.000Z",
-   "title_ar": "ديربي مرتقب وليفربول يستعيد الثقة",
-   "summary_ar": "نجح أندوني إيراولا في إعادة الثقة لجماهير ليفربول مع تحسن الأداء الهجومي وصلابة الدفاع. يأتي هذا التطور الإيجابي في الوقت المناسب قبل خوض مباراة الديربي.",
+   "id": "b908efbd91d1",
+   "source": "اليوم السابع",
+   "url": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxONVJ5RGlibzE2dnNEUVU1M2RMZ0thSFoyMUZLYVM5d3BrbG1sTkRydXpvQXdtQWpwV2R4VnlKUkRNUUVORnY4MGNqWGFvUVdVX19Wa2h5TURueXJUSzZpRExHWTVSRHgyeTRabzQwSkU4YzR3bC11MG1sVWpUSGVPYklGcGdjVlJfNEVuSDRRdUVaNWFVYlhiME9xR2hPUHdxOTlubndzOXh0VnB4cnVuNnNxX2h1M2xwaTJZZlh6REJnc3A3cVRQaUdyNm9ONWN4SmIzc1d0ZkhhTlk0bjNKMW12N3NGak1rTkN3R2xySGNRYWJoQi1mQ2F5VExSaEFjWHZVSGJmd21ONXNJcDBOMDJCb3g5akh1MS1LelhORGxrVGJMWDg1THRSbjI4Snphbjh5VXNvMTVWel9ncVpUeUVzVmFmMS02SzZMSUQtRXRnMGMtSmZFTmdYRzJ4bEstMzBhS25zY25PZHlpbGN5Y2UweFJESi10RE9OQVZyWG5qcVBXcC0xNTFaSXpuQUVwT2VDTzRvTlVpeHdVZE1BaFc0Y1k3WnYxaHZ2QjRWUGlITWtvRjI0X0hSRnE3VFl1bjcw?oc=5",
+   "published_at": "2026-11-29T05:00:00.000Z",
+   "title_ar": "برشلونة يصطدم بديبورتيفو",
+   "summary_ar": "يصطدم فريق برشلونة بطموحات ديبورتيفو في منافسات الدوري الإسباني.",
+   "league_tag": "الدوري الإسباني",
+   "ai_written": true
+  },
+  {
+   "id": "08a16ab74211",
+   "source": "صدى البلد",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0wQlVRTWRNU2ZTT0tCLXJIY1p6NWZZc0lqaEY3UEJtMDBtaGlIVGxCclZlYUFjUHgzTWNlRExZWG9ZQUI4Tkc4?oc=5",
+   "published_at": "2026-11-29T04:30:00.000Z",
+   "title_ar": "موعد قمة آرسنال ومانشستر سيتي",
+   "summary_ar": "يُلتقى اليوم في الدوري الإنجليزي بين آرسنال ومانشستر سيتي. تم تحديد موعد المباراة والقناة الناقلة لها.",
    "league_tag": "الدوري الإنجليزي",
    "ai_written": true
   },
   {
-   "id": "93279cc530db",
-   "source": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/videos/cq7420v0ene3o?at_medium=RSS&at_campaign=rss",
-   "published_at": "2026-11-29T00:02:04.000Z",
-   "title_ar": "سر التألق تحت قيادة فاركي في ليدز يونايتد",
-   "summary_ar": "ناقش كاسبر شمايكل وداني ميرفي الأداء الرائع لفريق ليدز يونايتد تحت قيادة المدرب دانييل فاركي. حقق الفريق فوزاً جديداً وثميناً ضمن منافسات الدوري الإنجليزي الممتاز.",
+   "id": "862daa7852c6",
+   "source": "اليوم السابع",
+   "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxNSUFUWDQ2ZGpUTTBQaEJEc0VIQ0VzZTNaQnJ6RVF5d3hxZEJVYzY5SjYweFhiMGxDZlpkemNKMTIzUWhiUUVuZk1RN3hwUGVvZ203SnNKcXdMb2JGbFBpcVRHcTlnbFlldlM4dEN1MEtjNGpPZzRuTTRaTnJ3RUVGaEk1MmtNVUNWb2dBR3JhM2hjVWxRenRlX00zTjMyOHE3REw2bWVoVmJQaEN4SEt0NXBudlQ4cGZsWHhFRkVmc1ZjSjhGbGpqMFdsTnZmcEIzY3hOVk4yOXpZSVd4TTR4b1pKU3FINEVhaG9DN2puZTlRenZXQkFaWEhnT3RFay1aaXpJRHFjWWJxMTNtWW1QUldOTFZUamZfS05Dc1prR0NmQUd5d2FFeXBYdllLd0VGanBOdHN4TGduUjFZQWZpZm1rMXpfZXZ4TG44WW5MdTVVMkdrdmVkZXhSWDQwbk1TaDBOMjR3RXFHU0V1YW9hQUl1empCODJvVnNuaUF2LWpNamVuMzFCTWU1UHZwSjBUZlVoYW4weGlqcWRGZnNiYW9JUXZ6aHFqbjBYUzF0dTlxb01xQXA4engybHlwWjhlMFplWVFNME9WcFV2QS1Zek1COGNZYXVzeWV6V3RtR3hrMnozZkt5Szk0UE9Hczg3WVNJRC1PSVBNc1dzOHN2WTRvMVRjTXk0R092dlVtZ9IBigRBVV95cUxQcTZoRWhKRkd0RUVTWE52cjUxNWtuM0J5bVp4RUZ6Y0otZVg4aGFjU1M0Y1FoalBacXdIQ184aGZCM185cm42Y0J5bVJQMWZQZzU4c0tPbTN0SnV1Y1diXzRsemt4NFBfTU4zOUVFNkFFaDZRNGxJeGFkTkVwWjVaNE9TS1JFZHFKclBidnJsUWNCajRqQWFOMVRORERwd1JJSktHVFBSQmx6dVJ2NHgtbVB4c1RvbUx5UkF6R2c2VkRHdnNlTXpfajRfbVVNeG9jbkQzcGk5T2UzcWM3bVp6MHpyR3YtSDJ6emd3UlRjRlFlLVcwWF9zQ2xIUTNJa1c1WXFPUXo1T1dNTWRCZlVCWGc1M0lydkIzNTZKNDZBclU5UlRaa0Q5eUFPQk9FV0J4Nm1rcWF1ZU1Wa1VUNm4zcW5FaXM4LV9oMV9vWjRCWEdkQmFkb0VnTkVKXzVlUGpZRTJyT2FUb3k5RjFQOUJnSVRUVWduSlpKd0tYOEJNWHFFSU40blBwM0tGdm5hSkRlSVJuQXIzd3JfVzZ1YnZiU2xzNWFNa2R5SDVnVnhxQmNkMXV0VHRRS0lFTHJvZ3dpMkJjNUhsQnE1NGFhZWNUR2s1NFIyR3RmSTVUYzMxc1NLaFRKSEVfbHNOWGJLeE9vektaRjVFNzBlcEN5dXZUUG5oZTFyTXI2ZXc?oc=5",
+   "published_at": "2026-11-29T03:30:00.000Z",
+   "title_ar": "مفاجآت ترتيب كأس عاصمة مصر",
+   "summary_ar": "يشهد ترتيب كأس عاصمة مصر تواجداً للزمالك في المركز الأخير. بينما يتواجد الأهلي وبيراميدز بالعلامة الكاملة.",
+   "league_tag": "الدوري المصري",
+   "ai_written": true
+  },
+  {
+   "id": "3a5c9ac434f4",
+   "source": "صدى البلد",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBRUWtaZFRMVGR0VzhtUXgtZ2ZLU3hKSUZEQ2lqd2RDSjVaTzAxMlJLUXNtQXZEckhvcnpRZnFVMGx1NFE2Rm1B?oc=5",
+   "published_at": "2026-11-29T03:16:00.000Z",
+   "title_ar": "تصريحات محمد عبد الجليل",
+   "summary_ar": "صرح محمد عبد الجليل بأن بيراميدز قد أخذ مكان الأهلي في خريطة المنافسة وليس الزمالك.",
+   "league_tag": "الدوري المصري",
+   "ai_written": true
+  },
+  {
+   "id": "4691b53ed9a7",
+   "source": "Howl.Link",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5TcWJqUlpqMkw4dVZMSE9JVXZEcDhXNGUzajFJWUdDODRybDFlRmlReldYN25EZUFENGxV?oc=5",
+   "published_at": "2026-11-29T02:38:34.000Z",
+   "title_ar": "انتقادات ياسر القحطاني لبوسيتش",
+   "summary_ar": "انتقد ياسر القحطاني المدرب بوسيتش مؤكداً أنه لا يستحق الأهلي. وأشار إلى أن المحمدي أفضل منه.",
+   "league_tag": "الدوري السعودي",
+   "ai_written": true
+  },
+  {
+   "id": "7e6def4ac9c6",
+   "source": "اليوم السابع",
+   "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxNbTlGblZCWV9VOWgzSU4wN0Y1bGV5QTdES3RkLVplQTNSZmp4b2o2d2FlOXJObnZfdHVZTTNOX1VyZDdvNGFtVFFpM25od0JvU1M3UTRhXzZUc1VXT3hZRmluaFp0STF4WWhkV0E1N3dFdTZ3dW15bGxWWUR1UWtLdXBXdlczTzczZzNLWjVhRVZFV2RVVUlLczFQTy1rZjhmMnpCcm1DV3pYb3VnTXhwcW5EOTdwR3VWc0hwMXhTb2F6blRlWkFQb1d5VHVRLTlRVnA1QVExdlNZVldhdzJPUUpNZEg2ZzA2YzhxOWIxYmdZa2F1cjRzeDU3cERXWkMwNm16LVE3c0FtY1JaWF9MTnlDdjZ1dWdJTFNZeEdtek44SEZ5NnEweHNDQjZYd0V1bS1aYTVNZWJpV19qZ3VhZmlodnJVZjJUd1habkpEcnEwRVllaWtMLUpKWlI1YnJfYXRRbkVrQVhRMVI0SDZ6bmJPZVZEd0Z6empvdGNfU3RkbnRrSm5ya0hWbHNDSDZPUTVIdTZFVENDS2VXdDVHTGgyUDBwSDJiaFAwbHgzQUNEenJ1NDFvYUZxVmZvNlhyOWI4UnZ4YjVOMVdOV3hMZtIBywNBVV95cUxPSXRmaXcxU2t2ZDVuTXBfSEppbm1EUnF6T2FXWnpJUGlhNnVFYmd5SWZaV1l5OTdoSWpoX29rN1JkZ3lmSmRiRnpYbWtBbjBFcDNnUDNxOXM4c05PNVdHc1YzcmNZeXczS2tGMHJSbzBnU3N4c0pPSXpNdmtvR0tsbldTMUg1Rk5TLTNrdk9UV0Y1ejJNUDN0NGl6em0zUWxoVVZBX3ctLUI5azRaeGQ3Z1l1dVBRS2dLWkxIOGxfMnFKeVloOEdsVGZ2QUZtMjJxZmN6Vkd6OFJrbnhRNXFQejJMQ19makszUW03YVlpUHM1UEdOazJyeGZzU0QyaGE4TEk2bEc2bWhBRGNScjBkWUdWUDFUOEhzanNobGxnR053S0tmRzNWOWhmMk83Vy1WU1N2dUs3QnpBZTBQYXZzdkI1VkhLUWRlbnFuazJYcGZXNE16S19GNXhwaWdiWHBwU0k3YzNwMVgwQm90ckUyZjYxUVMybUphRlNPOWVuNGF2NXFmS211UWhMc0F6RXNFQTJVZDhBTW03Q3d1c21JSEFzZ3J2UEhQNHlxYWxCZ3htZGs3Vzc4bmRwNUJHXzZ2SlVzaXpIOHRrX1U?oc=5",
+   "published_at": "2026-11-29T02:30:00.000Z",
+   "title_ar": "خريطة الجولة العاشرة بالدوري الممتاز",
+   "summary_ar": "تنطلق مباريات الجولة العاشرة بالدوري الممتاز على مدار ثلاثة أيام من الإثارة.",
+   "league_tag": "الدوري المصري",
+   "ai_written": true
+  },
+  {
+   "id": "e14ac59a3122",
+   "source": "اليوم السابع",
+   "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxQcWMtM3hMN3R2OGRNNVUtQkp4cjVCUFhMX3oxWU1NdlU2S0xyeDVEVlJCeEZBcGc1XzVqX1M2Wng3UVpEaWNZMWNnb21ocFpLd2N5RllMYnJnb1UwemVEeUxZeFZYZTJWZXdfWUs5b1M4RGlnc0FOcW9mc2xDellndnl0a0hfRHdTRTItZVFsNU9pM3ZsMTJSbTNvYnNxX0RZelhKWUdqaWdOcC1fcTRKN3YtTGRudk5rZDRwZm13X0hFVnhISld0WWxDWDBoT2pIazdnZ0VDUGQ0RFlKc21VX1dBYTBHNC1yTHBtN2UzTk5EM3lIdHpYcVVYSVMtdGpYTGZQSXVKaTVvUHJVZG9kSExCSF9zaU9Qc1lrYTBIWkEwZHI1ZTdTNWtOUktVZDZ3Q200T0dScXR0Y3RZN2lDN1dXWmNNQ0FLYmtGRl9jSFpWS2VIRzViQ2ZOSTlVaDU2cGEzTXJOQlBmaGwtbTlWdG1nM0d3X1hUclA5NFg5Zzgtczg4YnFRVW5BcmxaQTNRQkU3VVJZUXpIMThhdmIxU3lIcjY0U3p3QkUxbVJoT0pkcTliYTRXb012b2Niblg5T3VMQm1oRHNTUE9JdmdpaGFR0gHSA0FVX3lxTFBxYy0zeEw3dHY4ZE01VS1CSnhyNUJQWExfejFZTU12VTZLTHJ4NURWUkJ4RkFwZzVfNWpfUzZaeDdRWkRpY1kxY2dvbWhwWkt3Y3lGWUxicmdvVTB6ZUR5TFl4VlhlMlZld19ZSzlvUzhEaWdzQU5xb2ZzbEN6WWd2eXRrSF9Ed1NFMi1lUWw1T2kzdmwxMlJtM29ic3FfRFl6WEpZR2ppZ05wLV9xNEo3di1MZG52TmtkNHBmbXdfSEVWeEhKV3RZbENYMGhPakhrN2dnRUNQZDREWUpzbVVfV0FhMEc0LXJMcG03ZTNOTkQzeUh0elhxVVhJUy10alhMZlBJdUppNW9QclVkb2RITEJIX3NpT1BzWWthMEhaQTBkcjVlN1M1a05SS1VkNndDbTRPR1JxdHRjdFk3aUM3V1daY01DQUtia0ZGX2NIWlZLZUhHNWJDZk5JOVVoNTZwYTNNck5CUGZobC1tOVZ0bWczR3dfWFRyUDk0WDlnOC1zODhicVFVbkFybFpBM1FCRTdVUllRekgxOGF2YjFTeUhyNjRTendCRTFtUmhPSmRxOWJhNFdvTXZvY2JuWDlPdUxCbWhEc1NQT0l2Z2loYVE?oc=5",
+   "published_at": "2026-11-29T02:02:13.000Z",
+   "title_ar": "صراع هدافي الدوري المصري",
+   "summary_ar": "يتصدر محمود ممدوح قائمة هدافي الدوري بينما يأتي صلاح محسن في الوصافة.",
+   "league_tag": "الدوري المصري",
+   "ai_written": true
+  },
+  {
+   "id": "d6845492440e",
+   "source": "المصري اليوم",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92aDQ3THFjajVrSlJmNEp0LTl2WWhIRF9fVTF4eFJWSWNWMXplZEZCcHhva3JybVZZbEpZTWk3eGtJcDFKVHp0NlR5VzMzMlVrcU5ybzFSZEVlbFZ0aWpr?oc=5",
+   "published_at": "2026-11-29T02:01:00.000Z",
+   "title_ar": "محمد عبدالجليل يتحدث عن المنافسة",
+   "summary_ar": "قال محمد عبدالجليل إن نادي بيراميدز قد أخذ مكان الأهلي وليس الزمالك في المنافسة.",
+   "league_tag": "الدوري المصري",
+   "ai_written": true
+  },
+  {
+   "id": "83a21effff84",
+   "source": "Premier League",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRFM3TlE3bGtpQUhfYU12Qm42YmlMWGhQbnlxZmZRQzdjVkRsYzE5WENQOGg4R0FiQUZwM2RDd2QzMlJDaTdCdDFtakxIRjZtVGlVN210WGgzRUdGSHNFX1lheDczbDJPTE55a2xOTmJfR2ZHenh0aVppMnJzSExxMWdaVGJycndHdTdTVEs1aHdVYXNrS0pocjNteGtQQ1NSaHc?oc=5",
+   "published_at": "2026-11-29T02:00:57.000Z",
+   "title_ar": "دروس من مباريات السبت",
+   "summary_ar": "يسلط الضوء على أبرز الدروس المستفادة من مباريات يوم السبت في الدوري الإنجليزي.",
    "league_tag": "الدوري الإنجليزي",
    "ai_written": true
   },
   {
-   "id": "d51e242dd275",
-   "source": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/videos/crlyeqw8ve0lo?at_medium=RSS&at_campaign=rss",
-   "published_at": "2026-11-29T00:02:01.000Z",
-   "title_ar": "دانسغارد يفكك دفاع مانشستر يونايتد بذكاء",
-   "summary_ar": "حلل داني ميرفي وكاسبر شمايكل الدور البارز الذي لعبه ميكيل دانسغارد في قيادة برينتفورد لتحقيق فوز كبير بنتيجة 4-0 على مانشستر يونايتد. جاء هذا الانتصار المدوي ضمن منافسات الدوري الإنجليزي الممتاز.",
+   "id": "805633c4e636",
+   "source": "المصري اليوم",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04ZTFSUkNiOGxjUEFVNjBnVDljaWtTLVp1dkxEdGZVNDNfZmtEVXZ1Y3BGWUhjakJIaVF6cThXdzVjWlVCd0tMMmp4SXBEbENTZFczWlVPeGVseHhEVFVz?oc=5",
+   "published_at": "2026-11-29T01:03:00.000Z",
+   "title_ar": "ترتيب الدوري الإسباني بعد سقوط الريال",
+   "summary_ar": "يتغير ترتيب الدوري الإسباني إثر خسارة ريال مدريد أمام ألافيس.",
+   "league_tag": "الدوري الإسباني",
+   "ai_written": true
+  },
+  {
+   "id": "b5824d4e82db",
+   "source": "Goal.com",
+   "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxOczBJOF81YTJaaE9hanNDMkVZQ0RTRTZhOHJIcVJtUlBFdWVSTEpNcHI3OEYtdElQTl9pdk0tbE1pbGhKdTByRXF0SXFlNkViM05aMm1Mb1A3MlpMeDlFN0JZSW4xVkRRb3QxQXJ2U3NiOFAtcUtxWkdZMFp6NVFUOUxvNzUyMTFyVG9rMDNESExjTFRtc2dIa0owNXdfVExFMmphbm4yQ3F3ek05WGdFMUdzaWZUWWlSTDk1RmxYdTVjbWVnRmtnVzdmMGJMXzVVLTdOQWotbW1WbnpMcnRTNl9BV0VUcHpFTzV6LU9kSHJFcWZHS0UzUG96cWE3TGZsamtwRGw5azhqaW4wUk1iUzA2S21zNFJHYmtxU01RWVBEbU1DQlRmVklqYVNkV3VmNHBQSTZmMGw3dlQtb2NBUVZEVFBBZks0VjI3WHU5YnY5UEF2VEd0YXlUMXEwQmFXaU9MX0VHUEg1cDdGS0NKcG9zTVVpd2pzSWhxd2g5SncydEhyS0ZrcXZDSmpneDZMc3h4Rm05bmVVUlBtR0dGSU00V1BaNlJQekZCZ1RKX054b25xT3lNMEJXNXpReXNTN3FhQjVTT1lhX2hwaE92VWtSczZUd3hGZVVFOUNyR2ZPWnFORndCc2xZd19FWWp4UU92bG0xdTZvMjg2YUJrUUwzeGNOWlA5RmVRSVprMkFlSEFpYjFfUFRQYlV3QTVpaGZuSVdrTQ?oc=5",
+   "published_at": "2026-11-29T01:00:00.000Z",
+   "title_ar": "جدول مباريات دوري روشن السعودي",
+   "summary_ar": "يستعرض جدول مباريات وترتيب وقنوات نقل دوري روشن السعودي لموسم 2026-2027.",
+   "league_tag": "الدوري السعودي",
+   "ai_written": true
+  },
+  {
+   "id": "7386435dd9b9",
+   "source": "Goal.com",
+   "url": "https://news.google.com/rss/articles/CBMirgRBVV95cUxNZE9veG1vN2UweDQ1TzBiNnlpNFgwUUQ5azJ1LUQ0RG1ud3pldzZTUi1BVFZJcjZNRGZLcExtTEZuUWk2dFRwbW5YdHg4RmJxNTEwaWdfLU1lOGVIRnY2SFNTbEZfV0xkbTItOVB5VmFtTlJvNFp0bVgtSG5YMFcyX1FCcWQtd3I1bWNQMmhMYXRtUE5oLWw2bGt6UURRMkxoRDBnaHJBM2NYdEY0UXNZM0RHVzFfaFBmLV9ybVNIcTFQVHpyQ2lnM3c1RkFETGlKRzFFaWlNSGNScHZaeTVzdlRoRi1VV3dvZG9GMUNEb2hnb0lmVWRGSVptY2JwNGZGU1NhY056WHRlelhrcDZkbXdmX2lOU0gxdHlGUmMzSTVZTzR1d3hrVGJXZ2dWQXYyZjJoWkRrLUd4Y2YtRUpSSXdnVWUtSHptQmVQTVZ2eHhKNk5NYmQ4NnpYZWZfMzNGd1hxRTFNaTJBcW5CWElaZUtQRE1vUXlWUUZSQmJ1OHNjbE9sZ2Z0bGNBbFFyYy00X1NxWGp6Nm5Ra1Z1SHRpT1Z4SlFVTkNLcFFOTVJJU2dMT2kyWHN2ZXVPYUVlcWFualVSVEFFVzkwdTlWby1NcTcyMEQyQlV2RVhWUDNnTDYwcHFvd1AzQUlWTWlVWlNfNDFpMW1LTHNwVGpteEQtYWlqX2RWY3BBeWdQeEFfS3pwUjVoc2Jud2d3VVJ4MXNMRVZZMnlmM010ZFVSclE?oc=5",
+   "published_at": "2026-11-29T01:00:00.000Z",
+   "title_ar": "جدول مباريات الدوري الإنجليزي",
+   "summary_ar": "يتيح جدول مباريات الدوري الإنجليزي لموسم 2026-2027 مع تفاصيل الترتيب والقنوات الناقلة.",
    "league_tag": "الدوري الإنجليزي",
    "ai_written": true
   },
   {
-   "id": "35bd07b09894",
-   "source": "Sky Sports",
-   "url": "https://www.skysports.com/boxing/news/12040/13617843/agit-kabayel-stops-nelson-hysa-in-two-rounds-to-retain-wbc-world-heavyweight-title-in-first-defence-in-dusseldorf",
-   "published_at": "2026-11-28T23:00:00.000Z",
-   "title_ar": "كاباييل يترقب الفائز من قمة فيوري وأج",
-   "summary_ar": "نجح أجيت كاباييل في الدفاع عن لقب العالم للوزن الثقيل لمنظمة المجلس العالمي للبوكسنغ. جاء ذلك بعد فوزه بالضربة القاضية في الجولة الثانية على نيلسون هيسا في مدينة دوسلدورف.",
-   "league_tag": "عام",
+   "id": "fd46c0c88c2f",
+   "source": "المصري اليوم",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hVm5YMUFJaGY4V0JINHd6QnBqTmU1aVNCNlItN3poYUMzckl5U2xZX3dvUVNvZnpEMnRYejBWa3kzWG9wYll3cUFlWFllOURfVFBDMDhjNUlLZ29nSndV?oc=5",
+   "published_at": "2026-11-29T00:49:00.000Z",
+   "title_ar": "الصدارة هلالية في الدوري السعودي",
+   "summary_ar": "يحافظ الهلال على صدارة الدوري السعودي بعد نهاية الجولة الثالثة عشرة.",
+   "league_tag": "الدوري السعودي",
    "ai_written": true
   },
   {
-   "id": "e42d36f2b9e2",
-   "source": "Sky Sports",
-   "url": "https://www.skysports.com/rugby-union/news/12040/13617804/england-8-26-new-zealand-wasteful-ill-disciplined-did-steve-borthwicks-side-get-ahead-of-themselves",
-   "published_at": "2026-11-28T23:00:00.000Z",
-   "title_ar": "خسارة قاسية لإنجلترا بعد أسبوع من التألق",
-   "summary_ar": "تعرض منتخب إنجلترا لهزيمة بفارق 18 نقطة أمام نفس المنافس نيوزيلندا بعد أسبوع فقط من تحقيقه فوزاً ساحقاً. أثار هذا التراجع المفاجئ تساؤلات حول أسباب ضياع التفوق والانضباط لدى الفريق.",
-   "league_tag": "عام",
+   "id": "5a97233f8614",
+   "source": "FilGoal",
+   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOWGtfLXhSNFRMR3loRjZ6SEg0Yk1FU19oRHNtbDlBd2FIMGQwTWp2VnhpaGNlZE9aamRXT0xpX043M01OQVV1N0kxMURCUDd5anZvNHBKd2t1ZGZmanFxZ0xPZERvVXZGOVZURDhTX0hMQVdIR0wwbXhyd2gtUUpYQkYwYUtYMzdoQ3Q2bURoX3JIcVZMV1hRV2QzNE9lbDJSYXhrY0VqaFdLMlYxeUNsYy04S1NvYjZYdWdRTjQ0alVBTVpNQ2FrU3FxZGxSTnltcTVDWDZINVNiNWNtelplbTBGY3hHV3BkQ2d5OWlSUkR5NFZZWUp6VzgwZW9jOTdkeEFYYkc0UmRRYy1KMWFvbDduLUJfWFlRbWx0SWptbFRNaDduUks4MHpFaE9HemdVUkQxdUtGeWxjcnFhLUFLRVZwSFM?oc=5",
+   "published_at": "2026-11-29T00:34:28.000Z",
+   "title_ar": "مباريات الدوري السعودي للمحترفين",
+   "summary_ar": "يعرض جدول مباريات اليوم ضمن منافسات بطولة الدوري السعودي للمحترفين.",
+   "league_tag": "الدوري السعودي",
    "ai_written": true
   },
   {
-   "id": "a01461b28fc4",
-   "source": "Sky Sports",
-   "url": "https://www.skysports.com/darts/news/12040/13617597/players-championship-finals-michael-van-gerwen-jonny-clayton-set-up-quarter-final-showdown-as-luke-humphries-and-beau-greaves-beaten",
-   "published_at": "2026-11-28T22:45:00.000Z",
-   "title_ar": "مواجهة مرتقبة بين إم في جي وكلايتون نهائيات البطولة",
-   "summary_ar": "تأهل جوني كلايتون لمواجهة حاسمة بعد فوزه المثير في اللحظات الأخيرة على لوك همفريز في دور الـ16 لبطولة بلايرز تشامبيونشيب في ماينهيد.",
-   "league_tag": "عام",
+   "id": "44bbad0b2038",
+   "source": "يلاكورة",
+   "url": "https://news.google.com/rss/articles/CBMihARBVV95cUxPazJRQVZFRTJRbzQyeTRzODhYVXc5RzlxT1Frd0ZucHNwaEM0UGNvbDYwQWRxUEttSDhicHZBZk96S3lYa3RNaENiVzVOVTFpTUpLU2VocW1yazYwSjh1R2VpV0t4NXo4REFwdnVoZU9jUHR5N1VWdEJiaFBYRTc2NTIyczJRSkpDZjg2em1ubXZudU54b2RLLUdZSGp3SFg2c1Bia1FqWkxpNUROX1VnSmd4dWc2cG9ZZ3Y0WlczazZMQ2hJNDRaRlNPck5SNEZGWW9TRWZqLUlOaTZCeEh3cTZlSkxqeGlHcG15Q3pBVkVxRnh0a0RSVlBZWWZYVm9TV1l1M094di05MjFyeGhYZjJkd29ORFpZc2RyR29YSzk3dGFuTjBscU1lR3BIa1pXRk9vQlFLNzNDTE05S3NhZlRoTXNIR2NLbU5DanM5aTA0ay1FTy1jUjNudzE2MEl2Z1VkYmw3SHF0LUE0VnNUTUJfb0JUTnZpWUhDVHJEaHhVNkI3dkVOU2Z3QXM2blBkTUpVYXFkME1iVDlyNTU5T0xqbDJ0bXdQV1lxME5Zai1wb1RsN21SWi1oRVVXY3pmTXczQU9Sbm1DQk9YeVA5cUt4VUU1emtzOEZ5QllJY21sbkxQV21KRHhIcmhtekUxODJsWF9xcFYxRDkyS3dvdS10MlfSAYQEQVVfeXFMT2syUUFWRUUyUW80Mnk0czg4WFV3OUc5cU9Ra3dGbnBzcGhDNFBjb2w2MEFkcVBLbUg4YnB2QWZPekt5WGt0TWhDYlc1TlUxaU1KS1NlaHFtcms2MEo4dUdlaVdLeDV6OERBcHZ1aGVPY1B0eTdVVnRCYmhQWEU3NjUyMnMyUUpKQ2Y4Nnptbm12bnVOeG9kSy1HWUhqd0hYNnNQYmtRalpMaTVETl9VZ0pneHVnNnBvWWd2NFpXM2s2TENoSTQ0WkZTT3JOUjRGRllvU0Vmai1JTmk2QnhId3E2ZUpManhpR3BteUN6QVZFcUZ4dGtEUlZQWVlmWFZvU1dZdTNPeHYtOTIxcnhoWGYyZHdvTkRaWXNkckdvWEs5N3Rhbk4wbHFNZUdwSGtaV0ZPb0JRSzczQ0xNOUtzYWZUaE1zSEdjS21OQ2pzOWkwNGstRU8tY1IzbncxNjBJdmdVZGJsN0hxdC1BNFZzVE1CX29CVE52aVlIQ1RyRGh4VTZCN3ZFTlNmd0FzNm5QZE1KVWFxZDBNYlQ5cjU1OU9MamwydG13UFdZcTBOWWotcG9UbDdtUlotaEVVV2N6Zk13M0FPUm5tQ0JPWHlQOXFLeFVFNXprczhGeUJZSWNtbG5MUFdtSkR4SHJobXpFMTgybFhfcXBWMUQ5Mkt3b3UtdDJX?oc=5",
+   "published_at": "2026-11-28T23:41:00.000Z",
+   "title_ar": "ملخص اخبار يلا كورة",
+   "summary_ar": "تضمن ملف يلا كورة فوز الزمالك وبيراميدز، ومفاوضات الأهلي مع المدرب كولر.",
+   "league_tag": "الدوري المصري",
    "ai_written": true
   },
   {
-   "id": "c30a2f7fbd91",
-   "source": "Sky Sports",
-   "url": "https://www.skysports.com/football/news/12040/13617797/manchester-united-get-worse-by-the-week-is-this-rock-bottom-or-can-new-levels-of-low-be-found-in-the-perils-of-the-premier-league-relegation-scrap",
-   "published_at": "2026-11-28T22:30:00.000Z",
-   "title_ar": "تساؤلات مستمرة حول أزمات مانشستر يونايتد",
-   "summary_ar": "يمر المدرب الجديد ماوريسيو بوكيتينو بفترة صعبة لا يتحمل وزرها وحده. وأشير إلى أن جوشوا زيركزي لم يبدأ أي مباراة بالدوري منذ أوائل مايو، نظراً لتواضع مستواه.",
-   "league_tag": "الدوري الإنجليزي",
+   "id": "9bf1b3c41e28",
+   "source": "التلفزيون العربي",
+   "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxQam5qUmdtOXFnWEFyME5WdWNGTmwwZXpBdi0xejdWN3pBcENHR1R6eUV6alhidjU3S2tqa3FaSms3Wk9OMUNsVzRkSk5Ec0tiV1JaTzY2RkRKV2FvVGlwZ3BBV2JHTHZRcmpza1N5OGV2TTBRX1NXNGxBaThBN3BOSHpHOExnSUxLUG5lYWlVQ3hQbG5rdmxhWU80Y0QwR0pXV1Zhb2FHV2Jtd1BjbkVEMzlYV0xfTWdWYjBxYWlkWTZ0akFCQ3JfZ01YWDAzVDRpcUVsWlJoMS1xSEpscnFHaEJLVG9ZS0lhQ291TEZqUzFqbHEtSGtJRHpvYWRjY2hrX1VoblVTWGllUzRadmVWem5oajFQR3FXMklqYndBSGVfVWRXVHI5U29vQVRNRUVGem11ZzV6REJJZDYxSzkwcEFITjlZaW5VMlFNSkJiVG9XV2tOejhQM24tX2V2U0xlcG51aWVsOS12VFZfMFBXVXZRdUhGNWVGZ3FxYlhVOGl3X3lLdnVBN1lrQkFFallKeC13VTF2RFllRFUxczRheVRwa3FmMEIxWHZVMWNTUWNyeXB3Y0xTWnVPOTlyU2tsS1ZIZTd3X1VTR3hDYnBNMkdiNEJab3NhMDRfN2RENmxHa0ZVOVFDelFyTXlCYVo5YnRaeHln0gH7A0FVX3lxTE1fdV83RVdyVktQRDNFMW82SjRnbzdpcGREWXJnUFRjTG9SYWZNQ0V1YncwMm1LaGswNE1uRTRIRUw1NTJreVdVV2hYVy00Uy1WNE9wcVptekNWU0M0MU9RaU1rYXFRQ2N0N2tKSGRxZXl4OUNpTkRqd3NZX1lGa09zRUtWQlFDdkMza1VNeVdnOGQ3UVJQd1FhSVpOOHl4dENpNWt5TEw5VFowZUZ6d25rZ1JTY00tb2NZZXlwLXRqaC14M013T3pDQ05zZ24waU9BXzdLc015c0hWbThVTjIzTmZWbWFtNzg2akJZSGViUnZsb1JkVG1qUW4xcjFyVklGZjM3REJuU2dRSTZBb2FNNW9xS2tORE0tREhqd2hPajNJMFVtSVB4MkF3NXBMMDFOeDJha3RYWUEza0lfSUFuMTdMdUZ6NVlISHV3QzVjczV2c1pkVjRDejFrYUwtOWg5Z2RybFZhT3hiamtUTjR3YjN0bG0wTGx3RFBtZ01IY2FWNkc2MVcwLUg2SmJEWWRWa1o3akthdm9OSUZGOVVyRkdjamE2SnFuTGtwaGtBTndMN1l0MS1xRTRqWTBxdFFlQ3duZ05GSEsxeERKZU14WkQtdGw3bWlqR09QaGE3ZW5jWUg0amRCYVhNdTlKNTVnLW5ZOXloeWZyOA?oc=5",
+   "published_at": "2026-11-28T23:01:05.000Z",
+   "title_ar": "ألافيس يوقف انتصارات ريال مدريد",
+   "summary_ar": "أوقف فريق ألافيس انتصارات ريال مدريد، بينما يواصل أتلتيكو مطاردة برشلونة في الدوري الإسباني.",
+   "league_tag": "الدوري الإسباني",
    "ai_written": true
   },
   {
-   "id": "2d39fd23c293",
-   "source": "Sky Sports",
-   "url": "https://www.skysports.com/f1/news/12040/13617471/kimi-antonelli-explains-qatar-gp-qualifying-unhappiness-as-george-russell-targets-victory-from-pole-position",
-   "published_at": "2026-11-28T21:50:00.000Z",
-   "title_ar": "أنطونيلي يعرب عن استيائه من قرار مرسيدس",
-   "summary_ar": "أبدى السائق كييمي أنطونيلي رغبته في مراجعة قرار فريق مرسيدس بعدم تلبية طلبه بشأن تمركز السيارة في الجولة الأخيرة لتصفيات سباق جائزة قطر الكبرى. وكان زميله جورج راسل قد خطف منه مركز الانطلاق الأول.",
-   "league_tag": "عام",
-   "ai_written": true
-  },
-  {
-   "id": "6e5aaaa600cf",
-   "source": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss",
-   "published_at": "2026-11-28T20:00:15.000Z",
-   "title_ar": "بداية كارثية لبوكيتينو وسقوط ثقيل لمانشستر يونايتد",
-   "summary_ar": "تلقى مانشستر يونايتد هزيمته الثانية على التوالي برباعية نظيفة، وهذه المرة أمام برينتفورد في أول مباراة يقودها المدرب ماوريسيو بوكيتينو على ملعب أولد ترافورد.",
-   "league_tag": "الدوري الإنجليزي",
-   "ai_written": true
-  },
-  {
-   "id": "47fc283bcbdc",
-   "source": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss",
-   "published_at": "2026-11-28T19:36:59.000Z",
-   "title_ar": "بداية صعبة لبوكيتينو ودفاع يعاني في مانشستر يونايتد",
-   "summary_ar": "يواجه المدير الفني ماوريسيو بوكيتينو بداية كابوسية مع مانشستر يونايتد بعد استقبال فريقه 10 أهداف في ثلاث مباريات. ويبقى التساؤل قائماً حول إمكانية خروج النادي من هذه الأزمة.",
-   "league_tag": "الدوري الإنجليزي",
-   "ai_written": true
-  },
-  {
-   "id": "262f084d483b",
-   "source": "BBC Sport",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6x2wjegj9nko?at_medium=RSS&at_campaign=rss",
-   "published_at": "2026-11-28T17:04:43.000Z",
-   "title_ar": "تقييم لاعبي مانشستر يونايتد بعد السقوط أمام برينتفورد",
-   "summary_ar": "سجل كالوم ويلسون هدفين ليمنح برينتفورد أول فوز له على ملعب أولد ترافورد منذ عام 1937. وساهمت هذه الهتيجة في إبقاء مانشستر يونايتد مهدداً بخطر الهبوط.",
-   "league_tag": "الدوري الإنجليزي",
-   "ai_written": true
-  },
-  {
-   "id": "fcb2778db699",
-   "source": "Sky Sports",
-   "url": "https://www.skysports.com/nfl/live-blog/12040/13572639/nfl-news-trades-injuries-and-rumours-latest-updates-and-highlights-from-2026-pre-season-regular-season-playoffs-and-super-bowl",
-   "published_at": "2026-11-20T18:30:00.000Z",
-   "title_ar": "فريق فالكونز يستغني عن المدافع القرصي تاغوفايلوا",
-   "summary_ar": "أعلن نادي فالكونز عن الاستغناء عن خدمات لاعب الوسط الهجومي تاغوفايلوا.",
-   "league_tag": "عام",
+   "id": "9fd77c37ed81",
+   "source": "قناة الغد",
+   "url": "https://news.google.com/rss/articles/CBMihARBVV95cUxOUGtYYTB3djRzaUxmNTNxYS0xR056MF9RZ2JZQXM1emRGdEg3YUVPRmVGYTZ1SG91SVhPNTZXcWlIU0kxRzNBQ3hvdHNTZ0lYdXl2dmFUelh5aXBCc3BzRGNlY1JteGtkNDNPWHNLYVdOX2JqLVhZeGIySWtqMmFXVm1ENm1QU1lXTFVEVGRBRWV6TDJiSVJicFpwcWxfbE9wMzdub3FsdzFob19qY2tlODFEa0dmSWpqeEJkYVNRQXdYdTcxeFpHeXllODlTekRUQmxELVNBUWk1ZWRBMHc3TEJsLWpoZndHRkN2ZGRRVGVTRXpiT2g4aVNJSlA5Y2l4QVpEVndhaGFPNGlld3ZVVE9FQnY0a05BOWkzTlEzeHB3QmpZZmNSNHZLMHJiaXlWOHpESVNsTG5HckdSbkpNTS1qTjc5S254ZllKejlBZVdNUmlsb2xVSm96UEZSWEcyTG5uOVFjTUplanRVOWxLZ3liYnFXOFFHQUJtZmdqdTRyRzB0R3NmWUVuUnhHN1JlUXdzbGpveVJnNlRmMy1yZHhJdE5yaXBEQzJoanhneVRpWmdhRWRUdURqNVp2RWZJdmhyYllfc2lWWGJRZXQtME9xZ25PWnRnOHVFU24xUmxySmZXLUhmMVFIMUZlM2ZUUzVRaVQ4N1dNN0dxVS1lZmY1X3o?oc=5",
+   "published_at": "2026-11-28T22:57:03.000Z",
+   "title_ar": "ألافيس يُسقط ريال مدريد",
+   "summary_ar": "حقق ألافيس مفاجأة بإسقاط ريال مدريد في ملعبه معقداً حسابات صدارة الدوري الإسباني.",
+   "league_tag": "الدوري الإسباني",
    "ai_written": true
   }
  ],
  "ai": {
   "model": "gemini-3.5-flash-lite",
   "ok": true
+ },
+ "sources": {
+  "openfoot_matches_at": "2026-11-29T08:53:03.570Z",
+  "openfoot_standings_at": "2026-11-29T08:53:06.155Z"
  }
 }
