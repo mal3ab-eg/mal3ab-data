@@ -1,0 +1,1441 @@
+[
+{
+"names": [
+"Arsenal"
+],
+"ar": "أرسنال",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/359.png&w=96&h=96",
+"espn": "359"
+},
+{
+"names": [
+"Aston Villa"
+],
+"ar": "أستون فيلا",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/362.png&w=96&h=96",
+"espn": "362"
+},
+{
+"names": [
+"Bournemouth",
+"AFC Bournemouth"
+],
+"ar": "بورنموث",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/349.png&w=96&h=96",
+"espn": "349"
+},
+{
+"names": [
+"Brentford"
+],
+"ar": "برينتفورد",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/337.png&w=96&h=96",
+"espn": "337"
+},
+{
+"names": [
+"Brighton & Hove Albion",
+"Brighton Hove",
+"Brighton"
+],
+"ar": "برايتون",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/331.png&w=96&h=96",
+"espn": "331"
+},
+{
+"names": [
+"Chelsea"
+],
+"ar": "تشيلسي",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/363.png&w=96&h=96",
+"espn": "363"
+},
+{
+"names": [
+"Coventry City"
+],
+"ar": "كوفنتري سيتي",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/388.png&w=96&h=96",
+"espn": "388"
+},
+{
+"names": [
+"Crystal Palace"
+],
+"ar": "كريستال بالاس",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/384.png&w=96&h=96",
+"espn": "384"
+},
+{
+"names": [
+"Everton"
+],
+"ar": "إيفرتون",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/368.png&w=96&h=96",
+"espn": "368"
+},
+{
+"names": [
+"Fulham"
+],
+"ar": "فولهام",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/370.png&w=96&h=96",
+"espn": "370"
+},
+{
+"names": [
+"Hull City"
+],
+"ar": "هال سيتي",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/306.png&w=96&h=96",
+"espn": "306"
+},
+{
+"names": [
+"Ipswich Town"
+],
+"ar": "إيبسويتش تاون",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/373.png&w=96&h=96",
+"espn": "373"
+},
+{
+"names": [
+"Leeds United"
+],
+"ar": "ليدز يونايتد",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/357.png&w=96&h=96",
+"espn": "357"
+},
+{
+"names": [
+"Liverpool"
+],
+"ar": "ليفربول",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/364.png&w=96&h=96",
+"espn": "364"
+},
+{
+"names": [
+"Manchester City",
+"Man City"
+],
+"ar": "مانشستر سيتي",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/382.png&w=96&h=96",
+"espn": "382"
+},
+{
+"names": [
+"Manchester United",
+"Man United",
+"Man Utd"
+],
+"ar": "مانشستر يونايتد",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/360.png&w=96&h=96",
+"espn": "360"
+},
+{
+"names": [
+"Newcastle United",
+"Newcastle"
+],
+"ar": "نيوكاسل يونايتد",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/361.png&w=96&h=96",
+"espn": "361"
+},
+{
+"names": [
+"Nottingham Forest",
+"Nottingham"
+],
+"ar": "نوتنجهام فورست",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/393.png&w=96&h=96",
+"espn": "393"
+},
+{
+"names": [
+"Sunderland"
+],
+"ar": "سندرلاند",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/366.png&w=96&h=96",
+"espn": "366"
+},
+{
+"names": [
+"Tottenham Hotspur",
+"Tottenham",
+"Spurs"
+],
+"ar": "توتنهام",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/367.png&w=96&h=96",
+"espn": "367"
+},
+{
+"names": [
+"Burnley"
+],
+"ar": "بيرنلي"
+},
+{
+"names": [
+"West Ham United",
+"West Ham"
+],
+"ar": "وست هام"
+},
+{
+"names": [
+"Wolverhampton Wanderers",
+"Wolves"
+],
+"ar": "وولفرهامبتون"
+},
+{
+"names": [
+"Leicester City"
+],
+"ar": "ليستر سيتي"
+},
+{
+"names": [
+"Southampton"
+],
+"ar": "ساوثهامبتون"
+},
+{
+"names": [
+"Alavés",
+"Deportivo Alavés"
+],
+"ar": "ألافيس",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/96.png&w=96&h=96",
+"espn": "96"
+},
+{
+"names": [
+"Athletic Club",
+"Athletic"
+],
+"ar": "أتلتيك بيلباو",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/93.png&w=96&h=96",
+"espn": "93"
+},
+{
+"names": [
+"Atlético Madrid",
+"Club Atlético de Madrid",
+"Atleti"
+],
+"ar": "أتلتيكو مدريد",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/1068.png&w=96&h=96",
+"espn": "1068"
+},
+{
+"names": [
+"Barcelona",
+"FC Barcelona",
+"Barça"
+],
+"ar": "برشلونة",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/83.png&w=96&h=96",
+"espn": "83"
+},
+{
+"names": [
+"Celta Vigo",
+"RC Celta de Vigo",
+"Celta"
+],
+"ar": "سيلتا فيجو",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/85.png&w=96&h=96",
+"espn": "85"
+},
+{
+"names": [
+"Deportivo",
+"RC Deportivo La Coruña"
+],
+"ar": "ديبورتيفو لا كورونيا",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/90.png&w=96&h=96",
+"espn": "90"
+},
+{
+"names": [
+"Elche",
+"Elche CF"
+],
+"ar": "إلتشي",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3751.png&w=96&h=96",
+"espn": "3751"
+},
+{
+"names": [
+"Espanyol",
+"RCD Espanyol de Barcelona"
+],
+"ar": "إسبانيول",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/88.png&w=96&h=96",
+"espn": "88"
+},
+{
+"names": [
+"Getafe",
+"Getafe CF"
+],
+"ar": "خيتافي",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2922.png&w=96&h=96",
+"espn": "2922"
+},
+{
+"names": [
+"Levante",
+"Levante UD"
+],
+"ar": "ليفانتي",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/1538.png&w=96&h=96",
+"espn": "1538"
+},
+{
+"names": [
+"Málaga",
+"Málaga CF",
+"Malaga"
+],
+"ar": "مالاجا",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/99.png&w=96&h=96",
+"espn": "99"
+},
+{
+"names": [
+"Osasuna",
+"CA Osasuna"
+],
+"ar": "أوساسونا",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/97.png&w=96&h=96",
+"espn": "97"
+},
+{
+"names": [
+"Racing Santander",
+"Santander"
+],
+"ar": "راسينج سانتاندر",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/87.png&w=96&h=96",
+"espn": "87"
+},
+{
+"names": [
+"Rayo Vallecano",
+"Rayo Vallecano de Madrid"
+],
+"ar": "رايو فاليكانو",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/101.png&w=96&h=96",
+"espn": "101"
+},
+{
+"names": [
+"Real Betis",
+"Real Betis Balompié"
+],
+"ar": "ريال بيتيس",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/244.png&w=96&h=96",
+"espn": "244"
+},
+{
+"names": [
+"Real Madrid",
+"Real Madrid CF"
+],
+"ar": "ريال مدريد",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/86.png&w=96&h=96",
+"espn": "86"
+},
+{
+"names": [
+"Real Sociedad",
+"Real Sociedad de Fútbol"
+],
+"ar": "ريال سوسيداد",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/89.png&w=96&h=96",
+"espn": "89"
+},
+{
+"names": [
+"Sevilla",
+"Sevilla FC"
+],
+"ar": "إشبيلية",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/243.png&w=96&h=96",
+"espn": "243"
+},
+{
+"names": [
+"Valencia",
+"Valencia CF"
+],
+"ar": "فالنسيا",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/94.png&w=96&h=96",
+"espn": "94"
+},
+{
+"names": [
+"Villarreal",
+"Villarreal CF"
+],
+"ar": "فياريال",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/102.png&w=96&h=96",
+"espn": "102"
+},
+{
+"names": [
+"Girona"
+],
+"ar": "جيرونا"
+},
+{
+"names": [
+"Mallorca"
+],
+"ar": "ريال مايوركا"
+},
+{
+"names": [
+"AC Milan",
+"Milan"
+],
+"ar": "ميلان",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/103.png&w=96&h=96",
+"espn": "103"
+},
+{
+"names": [
+"AS Roma",
+"Roma"
+],
+"ar": "روما",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/104.png&w=96&h=96",
+"espn": "104"
+},
+{
+"names": [
+"Atalanta",
+"Atalanta BC"
+],
+"ar": "أتالانتا",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/105.png&w=96&h=96",
+"espn": "105"
+},
+{
+"names": [
+"Bologna"
+],
+"ar": "بولونيا",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/107.png&w=96&h=96",
+"espn": "107"
+},
+{
+"names": [
+"Cagliari",
+"Cagliari Calcio"
+],
+"ar": "كالياري",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2925.png&w=96&h=96",
+"espn": "2925"
+},
+{
+"names": [
+"Como",
+"Como 1907"
+],
+"ar": "كومو",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2572.png&w=96&h=96",
+"espn": "2572"
+},
+{
+"names": [
+"Fiorentina",
+"ACF Fiorentina"
+],
+"ar": "فيورنتينا",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/109.png&w=96&h=96",
+"espn": "109"
+},
+{
+"names": [
+"Frosinone",
+"Frosinone Calcio"
+],
+"ar": "فروزينوني",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/4057.png&w=96&h=96",
+"espn": "4057"
+},
+{
+"names": [
+"Genoa",
+"Genoa CFC"
+],
+"ar": "جنوى",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3263.png&w=96&h=96",
+"espn": "3263"
+},
+{
+"names": [
+"Internazionale",
+"Inter",
+"FC Internazionale Milano"
+],
+"ar": "إنتر ميلان",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/110.png&w=96&h=96",
+"espn": "110"
+},
+{
+"names": [
+"Juventus",
+"Juventus FC"
+],
+"ar": "يوفنتوس",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/111.png&w=96&h=96",
+"espn": "111"
+},
+{
+"names": [
+"Lazio",
+"SS Lazio"
+],
+"ar": "لاتسيو",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/112.png&w=96&h=96",
+"espn": "112"
+},
+{
+"names": [
+"Lecce",
+"US Lecce"
+],
+"ar": "ليتشي",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/113.png&w=96&h=96",
+"espn": "113"
+},
+{
+"names": [
+"Monza",
+"AC Monza"
+],
+"ar": "مونزا",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/4007.png&w=96&h=96",
+"espn": "4007"
+},
+{
+"names": [
+"Napoli",
+"SSC Napoli"
+],
+"ar": "نابولي",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/114.png&w=96&h=96",
+"espn": "114"
+},
+{
+"names": [
+"Parma",
+"Parma Calcio 1913"
+],
+"ar": "بارما",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/115.png&w=96&h=96",
+"espn": "115"
+},
+{
+"names": [
+"Sassuolo",
+"US Sassuolo Calcio"
+],
+"ar": "ساسولو",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3997.png&w=96&h=96",
+"espn": "3997"
+},
+{
+"names": [
+"Torino",
+"Torino FC"
+],
+"ar": "تورينو",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/239.png&w=96&h=96",
+"espn": "239"
+},
+{
+"names": [
+"Udinese",
+"Udinese Calcio"
+],
+"ar": "أودينيزي",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/118.png&w=96&h=96",
+"espn": "118"
+},
+{
+"names": [
+"Venezia",
+"Venezia FC"
+],
+"ar": "فينيسيا",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/17530.png&w=96&h=96",
+"espn": "17530"
+},
+{
+"names": [
+"1. FC Union Berlin",
+"Union Berlin"
+],
+"ar": "يونيون برلين",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/598.png&w=96&h=96",
+"espn": "598"
+},
+{
+"names": [
+"Bayer Leverkusen",
+"Bayer 04 Leverkusen",
+"Leverkusen"
+],
+"ar": "باير ليفركوزن",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/131.png&w=96&h=96",
+"espn": "131"
+},
+{
+"names": [
+"Bayern Munich",
+"FC Bayern München",
+"Bayern"
+],
+"ar": "بايرن ميونخ",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/132.png&w=96&h=96",
+"espn": "132"
+},
+{
+"names": [
+"Borussia Dortmund",
+"Dortmund"
+],
+"ar": "بوروسيا دورتموند",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/124.png&w=96&h=96",
+"espn": "124"
+},
+{
+"names": [
+"Borussia Mönchengladbach",
+"M'gladbach",
+"Gladbach"
+],
+"ar": "بوروسيا مونشنجلادباخ",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/268.png&w=96&h=96",
+"espn": "268"
+},
+{
+"names": [
+"Eintracht Frankfurt",
+"Frankfurt"
+],
+"ar": "آينتراخت فرانكفورت",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/125.png&w=96&h=96",
+"espn": "125"
+},
+{
+"names": [
+"FC Augsburg",
+"Augsburg"
+],
+"ar": "أوجسبورج",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3841.png&w=96&h=96",
+"espn": "3841"
+},
+{
+"names": [
+"FC Cologne",
+"1. FC Köln",
+"Köln",
+"Koln",
+"Cologne"
+],
+"ar": "كولن",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/122.png&w=96&h=96",
+"espn": "122"
+},
+{
+"names": [
+"Hamburg SV",
+"Hamburger SV",
+"HSV"
+],
+"ar": "هامبورج",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/127.png&w=96&h=96",
+"espn": "127"
+},
+{
+"names": [
+"Mainz",
+"1. FSV Mainz 05",
+"Mainz 05"
+],
+"ar": "ماينز",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2950.png&w=96&h=96",
+"espn": "2950"
+},
+{
+"names": [
+"RB Leipzig"
+],
+"ar": "لايبزيج",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/11420.png&w=96&h=96",
+"espn": "11420"
+},
+{
+"names": [
+"SC Freiburg",
+"Freiburg"
+],
+"ar": "فرايبورج",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/126.png&w=96&h=96",
+"espn": "126"
+},
+{
+"names": [
+"SC Paderborn 07",
+"SC Paderborn",
+"Paderborn"
+],
+"ar": "بادربورن",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3307.png&w=96&h=96",
+"espn": "3307"
+},
+{
+"names": [
+"SV Elversberg",
+"SV 07 Elversberg",
+"Elversberg"
+],
+"ar": "إلفرسبرج",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/10388.png&w=96&h=96",
+"espn": "10388"
+},
+{
+"names": [
+"Schalke 04",
+"FC Schalke 04",
+"Schalke"
+],
+"ar": "شالكه",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/133.png&w=96&h=96",
+"espn": "133"
+},
+{
+"names": [
+"TSG Hoffenheim",
+"TSG 1899 Hoffenheim",
+"Hoffenheim"
+],
+"ar": "هوفنهايم",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/7911.png&w=96&h=96",
+"espn": "7911"
+},
+{
+"names": [
+"VfB Stuttgart",
+"Stuttgart"
+],
+"ar": "شتوتجارت",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/134.png&w=96&h=96",
+"espn": "134"
+},
+{
+"names": [
+"Werder Bremen",
+"Bremen"
+],
+"ar": "فيردر بريمن",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/137.png&w=96&h=96",
+"espn": "137"
+},
+{
+"names": [
+"AJ Auxerre",
+"Auxerre"
+],
+"ar": "أوكسير",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/172.png&w=96&h=96",
+"espn": "172"
+},
+{
+"names": [
+"AS Monaco",
+"AS Monaco FC",
+"Monaco"
+],
+"ar": "موناكو",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/174.png&w=96&h=96",
+"espn": "174"
+},
+{
+"names": [
+"Angers",
+"Angers SCO"
+],
+"ar": "أنجيه",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/7868.png&w=96&h=96",
+"espn": "7868"
+},
+{
+"names": [
+"Brest"
+],
+"ar": "بريست",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/6997.png&w=96&h=96",
+"espn": "6997"
+},
+{
+"names": [
+"Le Havre AC",
+"Le Havre"
+],
+"ar": "لوهافر",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3236.png&w=96&h=96",
+"espn": "3236"
+},
+{
+"names": [
+"Le Mans",
+"Le Mans FC"
+],
+"ar": "لومان",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2697.png&w=96&h=96",
+"espn": "2697"
+},
+{
+"names": [
+"Lens",
+"RC Lens",
+"Racing Club de Lens"
+],
+"ar": "لانس",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/175.png&w=96&h=96",
+"espn": "175"
+},
+{
+"names": [
+"Lille",
+"Lille OSC"
+],
+"ar": "ليل",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/166.png&w=96&h=96",
+"espn": "166"
+},
+{
+"names": [
+"Lorient",
+"FC Lorient"
+],
+"ar": "لوريان",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/273.png&w=96&h=96",
+"espn": "273"
+},
+{
+"names": [
+"Lyon",
+"Olympique Lyon",
+"Olympique Lyonnais"
+],
+"ar": "ليون",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/167.png&w=96&h=96",
+"espn": "167"
+},
+{
+"names": [
+"Marseille",
+"Olympique de Marseille"
+],
+"ar": "مارسيليا",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/176.png&w=96&h=96",
+"espn": "176"
+},
+{
+"names": [
+"Nice",
+"OGC Nice"
+],
+"ar": "نيس",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2502.png&w=96&h=96",
+"espn": "2502"
+},
+{
+"names": [
+"Paris FC"
+],
+"ar": "باريس إف سي",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/6851.png&w=96&h=96",
+"espn": "6851"
+},
+{
+"names": [
+"Paris Saint-Germain",
+"Paris Saint-Germain FC",
+"PSG"
+],
+"ar": "باريس سان جيرمان",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/160.png&w=96&h=96",
+"espn": "160"
+},
+{
+"names": [
+"Stade Rennais",
+"Stade Rennais FC 1901",
+"Rennes"
+],
+"ar": "رين",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/169.png&w=96&h=96",
+"espn": "169"
+},
+{
+"names": [
+"Strasbourg",
+"RC Strasbourg Alsace"
+],
+"ar": "ستراسبورج",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/180.png&w=96&h=96",
+"espn": "180"
+},
+{
+"names": [
+"Toulouse",
+"Toulouse FC"
+],
+"ar": "تولوز",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/179.png&w=96&h=96",
+"espn": "179"
+},
+{
+"names": [
+"Troyes",
+"ES Troyes AC"
+],
+"ar": "تروا",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/170.png&w=96&h=96",
+"espn": "170"
+},
+{
+"names": [
+"AEK Athens",
+"PAE AEK",
+"AEK"
+],
+"ar": "إيه إي كيه أثينا",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/887.png&w=96&h=96",
+"espn": "887"
+},
+{
+"names": [
+"Bodo/Glimt",
+"Bodø/Glimt"
+],
+"ar": "بودو جليمت",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2980.png&w=96&h=96",
+"espn": "2980"
+},
+{
+"names": [
+"Club Brugge"
+],
+"ar": "كلوب بروج",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/570.png&w=96&h=96",
+"espn": "570"
+},
+{
+"names": [
+"FC Porto",
+"Porto"
+],
+"ar": "بورتو",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/437.png&w=96&h=96",
+"espn": "437"
+},
+{
+"names": [
+"Fenerbahce",
+"Fenerbahçe"
+],
+"ar": "فنربخشة",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/436.png&w=96&h=96",
+"espn": "436"
+},
+{
+"names": [
+"Feyenoord Rotterdam",
+"Feyenoord"
+],
+"ar": "فينورد",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/142.png&w=96&h=96",
+"espn": "142"
+},
+{
+"names": [
+"Galatasaray"
+],
+"ar": "جالطة سراي",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/432.png&w=96&h=96",
+"espn": "432"
+},
+{
+"names": [
+"LASK Linz",
+"LASK"
+],
+"ar": "لاسك لينز",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/4411.png&w=96&h=96",
+"espn": "4411"
+},
+{
+"names": [
+"PSV Eindhoven",
+"PSV"
+],
+"ar": "آيندهوفن",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/148.png&w=96&h=96",
+"espn": "148"
+},
+{
+"names": [
+"Sabah FK"
+],
+"ar": "صباح",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21922.png&w=96&h=96",
+"espn": "21922"
+},
+{
+"names": [
+"Shakhtar Donetsk",
+"Shaktar",
+"Shakhtar"
+],
+"ar": "شاختار دونيتسك",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/493.png&w=96&h=96",
+"espn": "493"
+},
+{
+"names": [
+"Slavia Prague",
+"Slavia Praha"
+],
+"ar": "سلافيا براج",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/494.png&w=96&h=96",
+"espn": "494"
+},
+{
+"names": [
+"Slovan Bratislava",
+"Sl. Bratislava"
+],
+"ar": "سلوفان براتيسلافا",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/521.png&w=96&h=96",
+"espn": "521"
+},
+{
+"names": [
+"Sporting CP",
+"Sporting"
+],
+"ar": "سبورتينج لشبونة",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2250.png&w=96&h=96",
+"espn": "2250"
+},
+{
+"names": [
+"Viking FK",
+"Viking"
+],
+"ar": "فايكنج",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/510.png&w=96&h=96",
+"espn": "510"
+},
+{
+"names": [
+"Benfica"
+],
+"ar": "بنفيكا"
+},
+{
+"names": [
+"Ajax"
+],
+"ar": "أياكس"
+},
+{
+"names": [
+"Celtic"
+],
+"ar": "سلتيك"
+},
+{
+"names": [
+"Union Saint-Gilloise"
+],
+"ar": "يونيون سان جيلواز"
+},
+{
+"names": [
+"Qarabag"
+],
+"ar": "قره باغ"
+},
+{
+"names": [
+"Kairat Almaty",
+"Kairat"
+],
+"ar": "كايرات ألماتي"
+},
+{
+"names": [
+"Pafos"
+],
+"ar": "بافوس"
+},
+{
+"names": [
+"Olympiacos"
+],
+"ar": "أولمبياكوس"
+},
+{
+"names": [
+"Copenhagen"
+],
+"ar": "كوبنهاجن"
+},
+{
+"names": [
+"Abha"
+],
+"ar": "أبها",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21833.png&w=96&h=96",
+"espn": "21833"
+},
+{
+"names": [
+"Al Ahli",
+"Al-Ahli"
+],
+"ar": "الأهلي السعودي",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/8346.png&w=96&h=96",
+"espn": "8346"
+},
+{
+"names": [
+"Al Diriyah",
+"Al-Diriyah"
+],
+"ar": "الدرعية",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/131746.png&w=96&h=96",
+"espn": "131746"
+},
+{
+"names": [
+"Al Ettifaq",
+"Al-Ettifaq"
+],
+"ar": "الاتفاق",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/8363.png&w=96&h=96",
+"espn": "8363"
+},
+{
+"names": [
+"Al Faisaly",
+"Al-Faisaly"
+],
+"ar": "الفيصلي",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21446.png&w=96&h=96",
+"espn": "21446"
+},
+{
+"names": [
+"Al Fateh",
+"Al Fateh FC",
+"Al-Fateh"
+],
+"ar": "الفتح",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/13033.png&w=96&h=96",
+"espn": "13033"
+},
+{
+"names": [
+"Al Fayha",
+"Al-Fayha"
+],
+"ar": "الفيحاء",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21827.png&w=96&h=96",
+"espn": "21827"
+},
+{
+"names": [
+"Al Hazem",
+"Al-Hazem"
+],
+"ar": "الحزم",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21964.png&w=96&h=96",
+"espn": "21964"
+},
+{
+"names": [
+"Al Hilal"
+],
+"ar": "الهلال",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/929.png&w=96&h=96",
+"espn": "929"
+},
+{
+"names": [
+"Al Ittihad"
+],
+"ar": "الاتحاد",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2276.png&w=96&h=96",
+"espn": "2276"
+},
+{
+"names": [
+"Al Khaleej",
+"Al-Khaleej"
+],
+"ar": "الخليج",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21829.png&w=96&h=96",
+"espn": "21829"
+},
+{
+"names": [
+"Al Kholood",
+"Al-Kholood"
+],
+"ar": "الخلود",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/22028.png&w=96&h=96",
+"espn": "22028"
+},
+{
+"names": [
+"Al Nassr",
+"Al Nassr FC",
+"Al-Nassr"
+],
+"ar": "النصر",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/817.png&w=96&h=96",
+"espn": "817"
+},
+{
+"names": [
+"Al Qadsiah",
+"Al-Qadsiah"
+],
+"ar": "القادسية",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/22022.png&w=96&h=96",
+"espn": "22022"
+},
+{
+"names": [
+"Al Riyadh",
+"Al-Riyadh"
+],
+"ar": "الرياض",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21965.png&w=96&h=96",
+"espn": "21965"
+},
+{
+"names": [
+"Al Shabab",
+"Al-Shabab"
+],
+"ar": "الشباب",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/793.png&w=96&h=96",
+"espn": "793"
+},
+{
+"names": [
+"Al Taawoun",
+"Al-Taawoun"
+],
+"ar": "التعاون",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/18459.png&w=96&h=96",
+"espn": "18459"
+},
+{
+"names": [
+"Neom SC",
+"Neom"
+],
+"ar": "نيوم",
+"crest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/130899.png&w=96&h=96",
+"espn": "130899"
+},
+{
+"names": [
+"Damac"
+],
+"ar": "ضمك"
+},
+{
+"names": [
+"Al Okhdood"
+],
+"ar": "الأخدود"
+},
+{
+"names": [
+"Al Wehda"
+],
+"ar": "الوحدة"
+},
+{
+"names": [
+"Abo Qir Semad",
+"Abou Qir Fertilizers"
+],
+"ar": "أبو قير للأسمدة",
+"crest": "https://r2.thesportsdb.com/images/media/team/badge/i7rxde1786059556.png/small"
+},
+{
+"names": [
+"Al Ahly SC",
+"Al Ahly"
+],
+"ar": "الأهلي",
+"crest": "https://r2.thesportsdb.com/images/media/team/badge/x8753q1751421890.png/small"
+},
+{
+"names": [
+"Al Ittihad Alexandria"
+],
+"ar": "الاتحاد السكندري",
+"crest": "https://r2.thesportsdb.com/images/media/team/badge/bqnmfm1786058466.png/small"
+},
+{
+"names": [
+"Al Masry SC",
+"Al Masry"
+],
+"ar": "المصري البورسعيدي",
+"crest": "https://r2.thesportsdb.com/images/media/team/badge/3aw86h1589807260.png/small"
+},
+{
+"names": [
+"Al Mokawloon Al Arab"
+],
+"ar": "المقاولون العرب"
+},
+{
+"names": [
+"Al Sharkeyah-ENPPI",
+"ENPPI"
+],
+"ar": "إنبي",
+"crest": "https://r2.thesportsdb.com/images/media/team/badge/m6p9ml1787512639.png/small"
+},
+{
+"names": [
+"Asyut Petroleum"
+],
+"ar": "بتروليوم أسيوط",
+"crest": "https://r2.thesportsdb.com/images/media/team/badge/kkohuv1786057778.png/small"
+},
+{
+"names": [
+"Ceramica Cleopatra"
+],
+"ar": "سيراميكا كليوباترا",
+"crest": "https://r2.thesportsdb.com/images/media/team/badge/xy4shs1751422167.png/small"
+},
+{
+"names": [
+"El Gouna FC",
+"El Gouna"
+],
+"ar": "الجونة",
+"crest": "https://r2.thesportsdb.com/images/media/team/badge/6vdj631589807310.png/small"
+},
+{
+"names": [
+"Ghazl Al Mahalla",
+"Ghazl El Mahalla"
+],
+"ar": "غزل المحلة",
+"crest": "https://r2.thesportsdb.com/images/media/team/badge/18f9091786058467.png/small"
+},
+{
+"names": [
+"Modern Sport FC",
+"Modern Sport"
+],
+"ar": "مودرن سبورت",
+"crest": "https://r2.thesportsdb.com/images/media/team/badge/larnky1729784569.png/small"
+},
+{
+"names": [
+"National Bank",
+"National Bank of Egypt"
+],
+"ar": "البنك الأهلي",
+"crest": "https://r2.thesportsdb.com/images/media/team/badge/p0j65z1614891546.png/small"
+},
+{
+"names": [
+"Olympic El Qanah FC",
+"El Qanah"
+],
+"ar": "أوليمبي القناة",
+"crest": "https://r2.thesportsdb.com/images/media/team/badge/9amngv1786057661.png/small"
+},
+{
+"names": [
+"Petrojet-Suez",
+"Petrojet"
+],
+"ar": "بتروجت",
+"crest": "https://r2.thesportsdb.com/images/media/team/badge/gy9ge11729783347.png/small"
+},
+{
+"names": [
+"Pyramids FC",
+"Pyramids"
+],
+"ar": "بيراميدز",
+"crest": "https://r2.thesportsdb.com/images/media/team/badge/8liy611607352549.png/small"
+},
+{
+"names": [
+"Smouha SC",
+"Smouha"
+],
+"ar": "سموحة",
+"crest": "https://r2.thesportsdb.com/images/media/team/badge/qq4pkd1589807413.png/small"
+},
+{
+"names": [
+"Tala'ea El Gaish",
+"Talaea El Gaish"
+],
+"ar": "طلائع الجيش",
+"crest": "https://r2.thesportsdb.com/images/media/team/badge/a4scm31589807423.png/small"
+},
+{
+"names": [
+"Wadi Degla FC",
+"Wadi Degla"
+],
+"ar": "وادي دجلة",
+"crest": "https://r2.thesportsdb.com/images/media/team/badge/2rchzz1589807440.png/small"
+},
+{
+"names": [
+"ZED FC",
+"ZED"
+],
+"ar": "زد",
+"crest": "https://r2.thesportsdb.com/images/media/team/badge/dfpdle1729784943.png/small"
+},
+{
+"names": [
+"Zamalek SC",
+"Zamalek"
+],
+"ar": "الزمالك",
+"crest": "https://r2.thesportsdb.com/images/media/team/badge/tgekj81580930027.png/small"
+}
+]
