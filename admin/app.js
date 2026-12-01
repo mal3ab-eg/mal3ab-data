@@ -4,7 +4,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const FEED='https://raw.githubusercontent.com/mal3ab-eg/mal3ab-data/main/data/data.json';
 const HL='https://raw.githubusercontent.com/mal3ab-eg/mal3ab-data/main/data/highlights.json';
 let db,me=null,role=null;
-const TITLES={overview:'نظرة عامة',matches:'الماتشات',content:'المحتوى',notify:'الإشعارات',users:'المستخدمين',reports:'الإبلاغات',analytics:'التحليلات',settings:'إعدادات التطبيق',admins:'المشرفين والأدوار',account:'حسابي وكلمة السر',audit:'سجل العمليات'};
+const TITLES={updates:'تحديثات التطبيق',overview:'نظرة عامة',matches:'الماتشات',content:'المحتوى',notify:'الإشعارات',users:'المستخدمين',reports:'الإبلاغات',analytics:'التحليلات',settings:'إعدادات التطبيق',admins:'المشرفين والأدوار',account:'حسابي وكلمة السر',audit:'سجل العمليات'};
 const RANK={owner:3,editor:2,moderator:1};
 function can(r){ if(!r) return true; if(role==='owner') return true; if(r==='editor') return role==='editor'; if(r==='mod') return role==='moderator'; return false; }
 const when=v=>{const d=v&&v.toDate?v.toDate():v?new Date(v):null;return d&&!isNaN(d)?d.toLocaleString('ar-EG',{dateStyle:'short',timeStyle:'short',timeZone:'Africa/Cairo'}):'—'};
@@ -194,6 +194,47 @@ R.settings=async el=>{
   $('#s-ok').onclick=async()=>{const m=$('#s-m').classList.contains('on');if(m&&!await confirmBox('تفعيل الصيانة','التطبيق هيتقفل عند كل المستخدمين لحد ما توقفها.'))return;
     guard(async()=>{const features={};$$('[data-f]',el).forEach(t=>features[t.dataset.f]=t.classList.contains('on'));
       await db.set('settings','general',{maintenance:m,maintenance_msg:$('#s-mm').value.trim(),min_version:parseInt($('#s-v').value)||0,announcement:$('#s-a').value.trim(),features});await audit('تعديل إعدادات التطبيق');toast('اتحفظ')})};
+};
+
+/* ---------- تحديثات التطبيق: رفع APK من اللوحة (بيتقسم لأجزاء داخل Firestore: settings/update + settings/apk_N) ---------- */
+const CHUNK=600*1024, MAX_APK=24*1024*1024;
+const b64Of=u8=>{let s='';for(let i=0;i<u8.length;i+=8192)s+=String.fromCharCode.apply(null,u8.subarray(i,i+8192));return btoa(s)};
+const hex=buf=>Array.from(new Uint8Array(buf),x=>x.toString(16).padStart(2,'0')).join('');
+R.updates=async el=>{
+  const u=(await db.get('settings','update'))||{};
+  const cur=u.version_code?`<div class="card"><h3>المنشور حاليًا</h3><div>الإصدار <b>${esc(u.version_name||'')}</b> (كود ${esc(u.version_code)})${u.chunks?` · ملف APK ${(u.size/1048576).toFixed(1)} ميجا`:u.url?' · رابط خارجي':''}</div><div class="sm mut">${esc(when(u.updated))}</div><pre style="white-space:pre-wrap">${esc(u.notes||'')}</pre><button class="btn o" id="u-rm">إلغاء نشر التحديث</button></div>`:'<div class="card mut">مفيش تحديث منشور دلوقتي.</div>';
+  el.innerHTML=cur+`<div class="card"><h3>نشر تحديث جديد</h3>
+  <label>رقم الإصدار (versionCode) لازم يكون أكبر من الحالي</label><input id="u-vc" type="number" value="${esc((u.version_code||0)+1)}">
+  <label>اسم الإصدار (مثال 2.7.4)</label><input id="u-vn" value="">
+  <label>إيه الجديد (بيظهر للمستخدم)</label><textarea id="u-n"></textarea>
+  <label>ملف التحديث APK (لحد 24 ميجا)</label><input id="u-f" type="file" accept=".apk,application/vnd.android.package-archive">
+  <label>أو رابط تنزيل https بدل الرفع (اختياري)</label><input id="u-url" placeholder="https://...">
+  <div id="u-p" class="sm mut" style="margin:8px 0"></div>
+  <button class="btn" id="u-go">نشر التحديث</button></div>
+  <p class="sm mut">التطبيق بيعرض "تحديثات" للمستخدمين اللي إصدارهم أقل. أندرويد بيسأل المستخدم يؤكد التثبيت، وبيرفض أي ملف مش موقّع بنفس مفتاح ملعب.</p>`;
+  const rm=$('#u-rm');if(rm)rm.onclick=()=>guard(async()=>{if(!await confirmBox('إلغاء النشر','المستخدمين مش هيشوفوا التحديث تاني.'))return;await db.set('settings','update',{version_code:0,chunks:0,url:'',updated:db.now()});await audit('إلغاء نشر تحديث التطبيق');toast('اتلغى');R.updates(el)});
+  $('#u-go').onclick=()=>guard(async()=>{
+    const vc=parseInt($('#u-vc').value)||0,vn=$('#u-vn').value.trim(),notes=$('#u-n').value.trim(),file=$('#u-f').files[0],url=$('#u-url').value.trim();
+    if(!vc||!vn)return toast('اكتب رقم واسم الإصدار');
+    if(!file&&!isHttps(url))return toast('ارفع ملف APK أو حط رابط https');
+    if(file&&file.size>MAX_APK)return toast('الملف أكبر من 24 ميجا');
+    if(!await confirmBox('نشر التحديث',`الإصدار ${vn} هيظهر لكل المستخدمين. متأكد؟`,false))return;
+    const P=$('#u-p'),btn=$('#u-go');btn.disabled=true;
+    try{
+      let meta={version_code:vc,version_name:vn,notes,chunks:0,size:0,sha256:'',url:file?'':url};
+      if(file){
+        const buf=await file.arrayBuffer(),u8=new Uint8Array(buf);
+        if(u8[0]!==0x50||u8[1]!==0x4B)throw new Error('الملف مش APK صالح');
+        meta.sha256=hex(await crypto.subtle.digest('SHA-256',buf));meta.size=u8.length;
+        const n=Math.ceil(u8.length/CHUNK);meta.chunks=n;
+        for(let i=0;i<n;i++){P.textContent=`بيرفع الجزء ${i+1} من ${n}…`;await db.set('settings','apk_'+i,{i,v:vc,b64:b64Of(u8.subarray(i*CHUNK,(i+1)*CHUNK))},false)}
+        for(let i=n;i<(u.chunks||0);i++){try{await db.del('settings','apk_'+i)}catch(e){}}
+      }
+      meta.updated=db.now();
+      await db.set('settings','update',meta,false);
+      await audit('نشر تحديث التطبيق '+vn);toast('اتنشر التحديث');R.updates(el);
+    }finally{btn.disabled=false}
+  });
 };
 /* ---------- المشرفين ---------- */
 const ROLES={owner:'أدمن رئيسي',editor:'محرر محتوى',moderator:'مشرف تعليقات'};
