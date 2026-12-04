@@ -16,7 +16,7 @@ function confirmBox(title,msg,danger=true){return new Promise(res=>{modal(`<h3 s
 async function audit(action){try{await db.add('audit',{by:me.email,action,at:db.now()})}catch(e){console.warn('audit',e)}}
 const guard=async fn=>{try{await fn()}catch(e){console.error(e);toast('فشلت العملية: '+(e.code||e.message||e))}};
 const tbl=(h,r)=>`<table><thead><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${r||`<tr><td colspan="${h.length}" class="mut">لا يوجد</td></tr>`}</tbody></table>`;
-const empty=(t)=>`<div class="card mut">${t}</div>`;
+const empty=(t)=>`<div class="card mut empty">${t}</div>`;
 const slug=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]+/g,'_').replace(/^_+|_+$/g,'');
 const tvKey=m=>`${new Date(m.utc_date).toISOString().slice(0,10)}_${slug(m.home.name)}_${slug(m.away.name)}`;
 const cairoDay=d=>new Date(d).toLocaleDateString('sv-SE',{timeZone:'Africa/Cairo'});
