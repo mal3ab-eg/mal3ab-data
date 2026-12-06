@@ -36,7 +36,7 @@ const AR = {
   'medeama': 'ميدياما', 'hearts of oak': 'هارتس أوف أوك', 'asante kotoko': 'أسانتي كوتوكو',
   'vipers sc': 'فايبرز', 'kitara fc': 'كيتارا', 'aprt fc': 'أبريل', 'april fc': 'أبريل',
   'rayon sport': 'رايون سبورت', 'apk': 'أبك', 'as kigali': 'كيغالي',
-  'black bulls': 'بلاك بولز', 'ferroviario da beira': 'فيروفياريو', 'ud songo': 'سونجو',
+  'black bulls': 'بلاك بولز', 'associacao black bulls': 'بلاك بولز', 'ferroviario da beira': 'فيروفياريو', 'ud songo': 'سونجو',
   'east end lions': 'إيست إند ليونز', 'bo rangers': 'بو رينجرز', 'fc kallon': 'كالون',
   'saint eloi lupopo': 'سانت إيلوي لوبوبو', 'fc saint eloi lupopo': 'سانت إيلوي لوبوبو',
   'coton sport': 'كوتون سبورت', 'canon yaounde': 'كانون ياوندي', 'panthere fc': 'بانثير',
@@ -113,7 +113,7 @@ export async function getCafMatches() {
             short: t.team?.shortDisplayName || t.team?.displayName || '',
             tla: (t.team?.abbreviation || '').slice(0, 3),
           };
-          const ar = AR[key(t.team?.displayName)] || AR[key(t.team?.name)];
+          const ar = AR[key(t.team?.displayName)] || AR[key(t.team?.name)] || AR[key(t.team?.shortDisplayName)];
           if (ar) o.name_ar = ar;
           const c = crest.get(String(t.team?.id));
           if (c) o.crest = c;
