@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import { createHash } from 'node:crypto';
 import { getCafMatches } from './caf.mjs';
+import { getEspnMatches, ESPN_CODES, ESPN_NAMES } from './espn.mjs';
 
 const FD_KEY = process.env.FOOTBALL_DATA_KEY || '';
 const GEMINI_KEY = process.env.GEMINI_API_KEY || '';
@@ -12,7 +13,7 @@ const OUT = 'data/data.json';
 const OF_KEY = process.env.OPENFOOT_API_KEY || '';
 const COMPS = ['PL', 'PD', 'SA', 'BL1', 'FL1', 'CL']; // football-data codes we keep (everything else is dropped)
 const CAF_CODES = ['CAFCL', 'CAFCONF']; // ESPN-sourced African club competitions
-const AR_NAMES = { PL: 'الدوري الإنجليزي الممتاز', PD: 'الدوري الإسباني', SA: 'الدوري الإيطالي', BL1: 'الدوري الألماني', FL1: 'الدوري الفرنسي', CL: 'دوري أبطال أوروبا', SAU1: 'الدوري السعودي', EGY1: 'الدوري المصري الممتاز', CAFCL: 'دوري أبطال أفريقيا', CAFCONF: 'كأس الكونفدرالية الأفريقية' };
+const AR_NAMES = { PL: 'الدوري الإنجليزي الممتاز', PD: 'الدوري الإسباني', SA: 'الدوري الإيطالي', BL1: 'الدوري الألماني', FL1: 'الدوري الفرنسي', CL: 'دوري أبطال أوروبا', SAU1: 'الدوري السعودي', EGY1: 'الدوري المصري الممتاز', CAFCL: 'دوري أبطال أفريقيا', CAFCONF: 'كأس الكونفدرالية الأفريقية', ...ESPN_NAMES };
 const OF_COMPS = [{ id: 'comp_saudi_pro_league_sau', code: 'SAU1' }, { id: 'comp_egyptian_prem_egy', code: 'EGY1' }];
 const OF_MATCH_EVERY_MIN = 55, OF_TABLE_EVERY_MIN = 170; // keeps OpenFoot free quota (5000/month) safe
 const FEEDS = JSON.parse(fs.readFileSync('scripts/feeds.json', 'utf8'));
@@ -188,12 +189,34 @@ async function summarize(items) {
   return { news: kept, ai };
 }
 
+const normName = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+const srcPrio = (m) => (String(m.id).startsWith('espn-') ? 3 : String(m.id).startsWith('caf-') ? 2 : 1);
+// Same fixture from two sources, or one club twice on the same day: keep the better source, drop the copy.
+function dedupe(list) {
+  const kept = [], seenFixture = new Set();
+  for (const m of [...list].sort((a, b) => srcPrio(a) - srcPrio(b) || a.utc_date.localeCompare(b.utc_date))) {
+    const day = m.utc_date.slice(0, 10);
+    const h = normName(m.home.name), a = normName(m.away.name);
+    const k1 = `${day}|${h}|${a}`, k2 = `${day}|${a}|${h}`;
+    if (seenFixture.has(k1) || seenFixture.has(k2)) { log('dedupe: same fixture twice', m.competition.name, m.home.name, m.away.name); continue; }
+    seenFixture.add(k1); kept.push(m);
+  }
+  const final = [], teamDay = new Map();
+  for (const m of kept) {
+    const day = m.utc_date.slice(0, 10);
+    const hk = `${day}|${normName(m.home.name)}`, ak = `${day}|${normName(m.away.name)}`;
+    const clash = teamDay.get(hk) || teamDay.get(ak);
+    if (clash && clash.competition.name !== m.competition.name) { log('dedupe: club twice in a day', m.home.name, m.away.name, m.competition.name, 'vs', clash.competition.name); continue; }
+    teamDay.set(hk, m); teamDay.set(ak, m); final.push(m);
+  }
+  return final.sort((a, b) => a.utc_date.localeCompare(b.utc_date));
+}
 log('start', { fd: !!FD_KEY, openfoot: !!OF_KEY, gemini: !!GEMINI_KEY, model: GEMINI_MODEL });
 const minsSince = (iso) => (iso ? (Date.now() - Date.parse(iso)) / 60000 : Infinity);
 const src = { ...(old.sources || {}) };
 const keepOld = (codes, arr) => (arr || []).filter((x) => codes.includes(x.competition.code));
 const OF_CODES = OF_COMPS.map((c) => c.code);
-let fdMatches = keepOld(COMPS, old.matches), ofMatches = keepOld(OF_CODES, old.matches), cafMatches = keepOld(CAF_CODES, old.matches);
+let fdMatches = keepOld(COMPS, old.matches), ofMatches = keepOld(OF_CODES, old.matches), cafMatches = keepOld(CAF_CODES, old.matches), espnMatches = keepOld(ESPN_CODES, old.matches);
 let fdStand = keepOld(COMPS, old.standings), ofStand = keepOld(OF_CODES, old.standings);
 if (FD_KEY) {
   try { fdMatches = await getMatches(); } catch (e) { log('matches failed', e.message); }
@@ -204,8 +227,19 @@ if (OF_KEY) {
   if (minsSince(src.openfoot_standings_at) >= OF_TABLE_EVERY_MIN) { const t = await getOfStandings(); if (t && t.length) { ofStand = t; src.openfoot_standings_at = new Date().toISOString(); } }
 } else log('no OPENFOOT_API_KEY: keeping old Saudi/Egypt data');
 try { const c = await getCafMatches(); if (c && c.length) cafMatches = c; else log('caf: empty, keeping old CAF matches'); } catch (e) { log('caf failed, keeping old CAF matches', e.message); }
+// ESPN cup/continental competitions: the next round per league plus today and tomorrow, every run.
+const ymdOff = (n) => new Date(Date.now() + n * 86400000).toISOString().slice(0, 10).replace(/-/g, '');
+espnMatches = espnMatches.filter((m) => m.utc_date > new Date(Date.now() - 2 * 86400000).toISOString());
+try {
+  const fresh = await getEspnMatches([ymdOff(0), ymdOff(1)]);
+  if (fresh.length) {
+    const have = new Set(fresh.map((m) => m.id));
+    const keepFrom = new Date(Date.now() - 3600000).toISOString();
+    espnMatches = [...fresh, ...espnMatches.filter((m) => !have.has(m.id) && m.utc_date > keepFrom)];
+  } else log('espn: empty, keeping old extra-competition matches');
+} catch (e) { log('espn failed, keeping old extra-competition matches', e.message); }
 const result = { version: 1, updated_at: new Date().toISOString(), delayed_scores: true,
-  matches: [...fdMatches, ...ofMatches, ...cafMatches].sort((a, b) => a.utc_date.localeCompare(b.utc_date)),
+  matches: dedupe([...fdMatches, ...ofMatches, ...cafMatches, ...espnMatches]),
   standings: [...fdStand, ...ofStand], news: (old.news || []).filter((n) => !/BBC|Sky Sports/i.test(n.source || '')), ai: old.ai || {}, sources: src };
 try { const items = await getNews(); log('news items', items.length); if (items.length) { const r = await summarize(items); if (r.news.length) { result.news = r.news; } result.ai = r.ai; } } catch (e) { log('news failed', e.message); }
 
