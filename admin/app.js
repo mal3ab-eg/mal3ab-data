@@ -49,6 +49,7 @@ async function boot(){
     else role=ad&&['owner','editor','moderator'].includes(ad.role)?ad.role:null;
     if(!role){ try{await db.set('admin_requests',u.uid,{email:u.email,at:db.now()},false)}catch(e){} show('denied');return}
     if(!ad&&role==='owner'){ try{await db.set('admins',u.uid,{role:'owner',email:u.email,name:ad&&ad.name||''},true)}catch(e){} }
+    else if(ad&&u.email&&ad.email!==u.email){ try{await db.set('admins',u.uid,{email:u.email},true)}catch(e){} }
     const name=(ad&&ad.name)||(u.email||'').split('@')[0];
     $('#sideEm').textContent=u.email||'—';
     $('#sideAv').textContent=(name||'م').trim().charAt(0);
@@ -335,7 +336,7 @@ R.admins=async el=>{
     ${tbl(['المشرف','الدور','اتضاف',''],rows)}</div>
   <div class="grid g2e">
     <div class="card"><h3><svg class="i"><use href="#i-info"/></svg>إيه اللي ممكن يتعمل من غير سيرفر</h3>
-      <div class="sw"><div class="t">إيميل حسابك انت<small>بيتغير فعليًا من صفحة «حسابي والأمان» بكلمة سرك الحالية.</small></div><span class="tag t-g">مباشر</span></div>
+      <div class="sw"><div class="t">إيميل حسابك انت<small>من «حسابي والأمان»: بتبعت رابط تأكيد على الإيميل الجديد، وبعد ما تفتحه الإيميل بيتغيّر.</small></div><span class="tag t-g">رابط تأكيد</span></div>
       <div class="sw"><div class="t">إيميل مشرف تاني<small>اللوحة بتعمل حساب دخول جديد بالإيميل الجديد وتنقل الدور له، والحساب القديم بيفقد الصلاحية فورًا.</small></div><span class="tag t-y">حساب جديد</span></div>
       <div class="sw"><div class="t">كلمة سر مشرف تاني<small>بتتبعتله رسالة رسمية من Firebase فيها رابط يختار منه كلمة سر جديدة.</small></div><span class="tag t-y">رابط إيميل</span></div>
       <div class="sw"><div class="t">كلمة سرك انت<small>بتتغير فورًا من «حسابي والأمان» بكلمة السر الحالية.</small></div><span class="tag t-g">مباشر</span></div>
@@ -441,25 +442,18 @@ R.account=async el=>{
     if(!okEmail(next)){err.textContent='اكتب إيميل صحيح';return}
     if(next===email.toLowerCase()){err.textContent='ده نفس الإيميل الحالي';return}
     if(!pw){err.textContent='اكتب كلمة السر الحالية';return}
-    if(!await confirmBox('تغيير إيميل الدخول',`هتدخل من المرة الجاية بـ ${next} وبنفس كلمة السر. لو حصلت مشكلة بنرجّع القديم تلقائيًا.`,false,'تغيير'))return;
-    const b=$('#ce-ok');busy(b,true,'بيغيّر…');
+    if(!await confirmBox('تغيير إيميل الدخول',`هنبعت رابط تأكيد على ${next}. الإيميل بيتغيّر بعد ما تفتح الرابط من صندوقه، وكلمة السر بتفضل زي ما هي.`,false,'ابعت الرابط'))return;
+    const b=$('#ce-ok');busy(b,true,'بيبعت…');
     try{
       await db.changeEmail(pw,next);
-      let ok=false,why='';
-      try{const r=await db.probe(next,pw);ok=!!(r&&r.ok)}catch(e){why=e.code||e.message}
-      if(!ok){
-        let reverted=false;
-        try{await db.changeEmail(pw,email);reverted=true}catch(e){why+=' / رجوع فشل: '+(e.code||e.message)}
-        err.textContent=reverted?('الإيميل الجديد مش بيدخل ('+why+')، فرجّعت القديم '+email):('فشل التحقق ('+why+') ومقدرتش أرجع القديم — جرّب تدخل بالإيميل الجديد أو استخدم الاسترجاع.');
-        busy(b,false);return;
-      }
-      try{await db.set('admins',me.uid,{email:next})}catch(e){}
-      await audit(`تغيير إيميل الدخول من ${email} إلى ${next}`);
-      $('#sideEm').textContent=next;
-      modal('تم تغيير الإيميل',`<p class="sm2">بقى إيميل الدخول <b dir="ltr">${esc(next)}</b> وبنفس كلمة السر الحالية. اتأكدت إنه بيدخل فعلًا في جلسة منفصلة.</p><p class="sm2 mut">رسائل الاسترجاع هتروح على الإيميل الجديد من دلوقتي.</p>`,`<button class="btn" id="ce-d">تمام</button>`);
+      await audit(`طلب تغيير إيميل الدخول من ${email} إلى ${next} (رابط تأكيد)`);
+      modal('الرابط في طريقه',`<p class="sm2">بعتنالك رابط تأكيد على <b dir="ltr">${esc(next)}</b>. افتحه من صندوق الإيميل، والإيميل بيتغيّر بعدها فورًا. كلمة السر بتفضل زي ما هي.</p>
+        <div class="warn info"><svg class="i"><use href="#i-info"/></svg><div>لو مش لاقيه، بص في «الرسائل غير المرغوب فيها». الرسالة بتيجي من Firebase باسم مشروع mal3ab-live.</div></div>
+        <p class="sm dim" style="margin-bottom:0">بعد ما تفتح الرابط، اعمل تحديث للصفحة وهتلاقي إيميل الدخول الجديد في «بيانات الحساب».</p>`,`<button class="btn" id="ce-d">تمام</button>`);
       $('#ce-d').onclick=()=>{closeModal();R.account(el)};
+      busy(b,false);
     }catch(e){
-      err.textContent=/email-already-in-use/.test(e.code||'')?'الإيميل الجديد مستخدم في حساب تاني.':/wrong-password|invalid-credential/.test(e.code||'')?'كلمة السر الحالية غلط.':/requires-recent-login/.test(e.code||'')?'محتاج تسجل دخول تاني وبعدها جرب.':('فشل: '+(e.code||e.message));
+      err.textContent=/email-already-in-use/.test(e.code||'')?'الإيميل الجديد مستخدم في حساب تاني.':/wrong-password|invalid-credential/.test(e.code||'')?'كلمة السر الحالية غلط.':/requires-recent-login/.test(e.code||'')?'محتاج تسجل دخول تاني وبعدها جرب.':/operation-not-allowed/.test(e.code||'')?'المشروع بيمنع تغيير الإيميل مباشرة — جرّب تاني، أو غيّره من Firebase Console.':('فشل: '+(e.code||e.message));
       busy(b,false);
     }
   };

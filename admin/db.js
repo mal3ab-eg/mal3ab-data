@@ -25,7 +25,9 @@ export async function makeDB(){
     resetEmail:(e,o)=>Au.sendPasswordResetEmail(auth,e,o),
     changePassword:async(cur,nw)=>{const u=auth.currentUser;await Au.reauthenticateWithCredential(u,Au.EmailAuthProvider.credential(u.email,cur));await Au.updatePassword(u,nw)},
     // تغيير إيميل الدخول للحساب الحالي: إعادة تحقق بالباسورد الحالي ثم تحديث الإيميل
-    changeEmail:async(cur,next)=>{const u=auth.currentUser;await Au.reauthenticateWithCredential(u,Au.EmailAuthProvider.credential(u.email,cur));await Au.updateEmail(u,next);return u.email},
+    // Email Enumeration Protection مفعّل في المشروع، فالتحديث المباشر مرفوض (operation-not-allowed).
+    // الطريق الرسمي: رابط تأكيد على الإيميل الجديد، والإيميل بيتغيّر بعد ما صاحبه يفتحه.
+    changeEmail:async(cur,next)=>{const u=auth.currentUser;await Au.reauthenticateWithCredential(u,Au.EmailAuthProvider.credential(u.email,cur));await Au.verifyBeforeUpdateEmail(u,next);return next},
     probe,
     me:()=>{const u=auth.currentUser;if(!u)return null;return {uid:u.uid,email:u.email,lastSignIn:u.metadata&&u.metadata.lastSignInTime,created:u.metadata&&u.metadata.creationTime,verified:u.emailVerified}},
     logout:()=>Au.signOut(auth),
