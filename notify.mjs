@@ -125,13 +125,12 @@ const upcoming = (feed.matches || []).filter(m => {
   return t >= now - 10 * 60000 && t <= now + WINDOW_MIN * 60000 && m.status !== 'FINISHED';
 });
 
-if (!upcoming.length) { console.log('no upcoming matches in window'); process.exit(0); }
-
 const at = await accessToken();
-const users = DRY ? [] : await loadUsers(at);
+const users = await loadUsers(at);
 console.log('users with token: ' + users.length + ', upcoming: ' + upcoming.length);
 
 let sent = 0;
+if (!upcoming.length) console.log('no upcoming matches in window');
 for (const m of upcoming) {
   const id = String(m.id || arName(m));
   if (state[id]) continue;
@@ -160,4 +159,34 @@ for (const m of upcoming) {
 // keep the state file small: drop entries older than 7 days
 for (const k of Object.keys(state)) if (now - Number(state[k]) > 7 * 86400000) delete state[k];
 fs.writeFileSync(STATE, JSON.stringify(state, null, 0));
+
+// ---- broadcasts written by the dashboard (settings/push_*) ----
+async function broadcasts(token, users) {
+  const base = `https://firestore.googleapis.com/v1/projects/${PROJECT}/databases/(default)/documents`;
+  const q = { structuredQuery: { from: [{ collectionId: 'settings' }], where: { fieldFilter: { field: { fieldPath: 'kind' }, op: 'EQUAL', value: { stringValue: 'push' } } } } };
+  const r = await fetch(base + ':runQuery', { method: 'POST', headers: { authorization: 'Bearer ' + token, 'content-type': 'application/json' }, body: JSON.stringify(q) });
+  if (!r.ok) { console.log('broadcast query ' + r.status + ' ' + (await r.text()).slice(0, 200)); return 0; }
+  const rows = await r.json();
+  let total = 0;
+  for (const row of rows) {
+    const d = row.document; if (!d) continue;
+    const f = d.fields || {};
+    const str = k => (f[k] && f[k].stringValue) || '';
+    if (str('status') !== 'pending') continue;
+    const title = str('title'), body = str('body'), id = d.name.split('/').pop();
+    let ok = 0, err = 0;
+    for (const u of users) {
+      const res = DRY ? 'dry' : await send(u.token, title, body, { key: 'bc-' + id });
+      if (res === 'ok' || res === 'dry') ok++; else { err++; if (err < 4) console.log('broadcast send: ' + res); }
+    }
+    const fields = { ...f, status: { stringValue: DRY ? 'dry-run' : 'sent' }, sent_at: { stringValue: new Date().toISOString() }, sent_count: { integerValue: String(ok) }, fail_count: { integerValue: String(err) } };
+    const patch = d.name + '?updateMask.fieldPaths=status&updateMask.fieldPaths=sent_at&updateMask.fieldPaths=sent_count&updateMask.fieldPaths=fail_count';
+    const pr = await fetch(patch, { method: 'PATCH', headers: { authorization: 'Bearer ' + token, 'content-type': 'application/json' }, body: JSON.stringify({ fields }) });
+    if (!pr.ok) console.log('broadcast mark ' + pr.status + ' ' + (await pr.text()).slice(0, 160));
+    console.log('broadcast ' + id + ' -> ' + ok + ' ok / ' + err + ' err' + (DRY ? ' (dry run)' : ''));
+    total += ok;
+  }
+  return total;
+}
+sent += await broadcasts(at, users);
 console.log('sent messages: ' + sent);
