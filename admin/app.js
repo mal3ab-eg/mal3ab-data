@@ -212,7 +212,8 @@ R.notify=async el=>{
       await db.add('notifications',{title:t,body:b,createdAt:db.now()});
       let pushOk=false,pushErr='';
       if(push){try{await db.set('settings','push_'+Date.now(),{kind:'push',title:t,body:b,status:'pending',createdAt:db.now(),by:me.email},false);pushOk=true}catch(e){pushErr=e.code||e.message}}
-      await audit('إشعار لكل المستخدمين: '+t+(push?(pushOk?' (+push)':' (push فشل)')':''));
+      const tag=push?(pushOk?' (+push)':' (push فشل)'):'';
+      await audit('إشعار لكل المستخدمين: '+t+tag);
       if(push&&!pushOk) toast('الإشعار داخل التطبيق اتبعت. إشعار الموبايل مش اتبعت: '+pushErr,'err');
       else toast(push?'اتبعت داخل التطبيق وعلى الموبايل':'اتبعت داخل التطبيق');
       R.notify(el);
