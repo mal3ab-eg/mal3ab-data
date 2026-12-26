@@ -266,19 +266,43 @@ R.analytics=async el=>{
 };
 /* ---------- الإعدادات ---------- */
 const FEATS=[['leagues','الدوريات'],['videos','الفيديوهات الرسمية'],['predictions','التوقعات'],['comments','التعليقات والتصويت'],['banners','البنرات والإعلانات'],['playerPages','صفحة اللاعب'],['transfers','أخبار الانتقالات'],['fantasy','الفانتزي المصغّر'],['teamForm','حالة الفريق (آخر 5 نتائج)'],['prematchPoll','استفتاء قبل الماتش'],['googleLogin','تسجيل الدخول بجوجل']];
+const THEMES_DEF=[['newyear','رأس السنة ✨','2026-12-31','2027-01-02'],['christmas','كريسماس 🎄','2026-12-20','2027-01-07'],['ramadan','رمضان 🌙','',''],['eid','العيد 🎉','','']];
+function themeCard(th){
+  const t=th||{},themes=t.themes||{};
+  return `<div class="card"><h3><svg class="i"><use href="#i-bell"/></svg>الثيمات الموسمية</h3>
+  <div class="sw"><div class="t">تشغيل الثيمات<small>لو مقفول، التطبيق بيرجع للشكل العادي فورًا</small></div><div class="tg ${t.enabled!==false?'on':''}" id="th-on" role="switch"></div></div>
+  <label>الثيم الشغّال<span class="hint">«تلقائي» بيفعّل الثيم اللي تاريخ النهاردة جوه نافذته</span></label>
+  <select id="th-active">${[['auto','تلقائي — حسب التاريخ'],['christmas','كريسماس 🎄'],['ramadan','رمضان 🌙'],['eid','العيد 🎉'],['newyear','رأس السنة ✨']].map(([k,l])=>`<option value="${k}" ${((t.active||'auto')===k)?'selected':''}>${l}</option>`).join('')}</select>
+  ${THEMES_DEF.map(([k,l,df,dt])=>{const w=themes[k]||{};return `<div style="margin-top:14px;padding-top:10px;border-top:1px solid var(--line)">
+    <div class="sw"><div class="t">${l}</div><div class="tg ${w.enabled!==false?'on':''}" data-th="${k}" role="switch"></div></div>
+    <div class="f2"><div><label>من تاريخ</label><input type="date" id="th-from-${k}" value="${esc(w.from||df)}"></div>
+    <div><label>لحد تاريخ</label><input type="date" id="th-to-${k}" value="${esc(w.to||dt)}"></div></div></div>`}).join('')}
+  <div class="sw"><div class="t">ثلج في الخلفية</div><div class="tg ${t.snow!==false?'on':''}" id="th-snow" role="switch"></div></div>
+  <div class="sw"><div class="t">كروت الماتشات بشكل كروت هدايا</div><div class="tg ${t.gift!==false?'on':''}" id="th-gift" role="switch"></div></div>
+  <div class="sw"><div class="t">قسم ماتشات الأعياد في الرئيسية</div><div class="tg ${t.section!==false?'on':''}" id="th-sec" role="switch"></div></div>
+  <div style="margin-top:16px"><button class="btn wide" id="th-ok">حفظ الثيمات</button></div>
+  <p class="sm dim" style="margin-top:8px">التطبيق بيقرا الإعداد ده لحظيًا: الثيم بيتغيّر عند المستخدمين من غير تحديث، وبيقف لوحده بعد آخر يوم. الثيم من غير تاريخين مش هيتفعّل تلقائي — لازم تختاره يدوي.</p></div>`;
+}
 R.settings=async el=>{
-  const g=(await db.get('settings','general'))||{};const f=g.features||{};
+  const g=(await db.get('settings','general'))||{};const f=g.features||{};const th=(await db.get('settings','theme'))||{};
   el.innerHTML=`<div class="grid g2e"><div class="card"><h3><svg class="i"><use href="#i-gear"/></svg>التشغيل</h3>
   <div class="sw"><div class="t">وضع الصيانة<small>يقفل التطبيق برسالة للمستخدمين</small></div><div class="tg ${g.maintenance?'on':''}" id="s-m" role="switch"></div></div>
   <label>رسالة الصيانة</label><input id="s-mm" value="${esc(g.maintenance_msg||'التطبيق في صيانة قصيرة، راجع بعد شوية')}">
   <label>الحد الأدنى للإصدار (versionCode)<span class="hint">أي إصدار أقل من كده التطبيق بيطلب منه تحديث</span></label><input id="s-v" type="number" value="${esc(g.min_version||0)}">
   <label>إعلان الرئيسية (اختياري)</label><textarea id="s-a">${esc(g.announcement||'')}</textarea></div>
-  <div class="card"><h3><svg class="i"><use href="#i-check"/></svg>تشغيل/إيقاف الميزات</h3>${FEATS.map(([k,l])=>`<div class="sw"><div class="t">${l}</div><div class="tg ${f[k]!==false?'on':''}" data-f="${k}" role="switch"></div></div>`).join('')}<div style="margin-top:16px"><button class="btn wide" id="s-ok">حفظ الإعدادات</button></div></div></div>
+  <div class="card"><h3><svg class="i"><use href="#i-check"/></svg>تشغيل/إيقاف الميزات</h3>${FEATS.map(([k,l])=>`<div class="sw"><div class="t">${l}</div><div class="tg ${f[k]!==false?'on':''}" data-f="${k}" role="switch"></div></div>`).join('')}<div style="margin-top:16px"><button class="btn wide" id="s-ok">حفظ الإعدادات</button></div></div>${themeCard(th)}</div>
   <p class="sm dim">الإعدادات دي بيقراها التطبيق. الميزات اللي لسه مش في إصدار المستخدم بتتجاهلها نسخته لحد ما يحدّث.</p>`;
   $$('.tg',el).forEach(t=>t.onclick=()=>t.classList.toggle('on'));
   $('#s-ok').onclick=async()=>{const m=$('#s-m').classList.contains('on');if(m&&!await confirmBox('تفعيل الصيانة','التطبيق هيتقفل عند كل المستخدمين لحد ما توقفها.',true,'تفعيل'))return;
     guard(async()=>{const features={};$$('[data-f]',el).forEach(t=>features[t.dataset.f]=t.classList.contains('on'));
       await db.set('settings','general',{maintenance:m,maintenance_msg:$('#s-mm').value.trim(),min_version:parseInt($('#s-v').value)||0,announcement:$('#s-a').value.trim(),features});await audit('تعديل إعدادات التطبيق');toast('اتحفظ')})};
+  $('#th-ok').onclick=()=>guard(async()=>{
+    const themes={};
+    THEMES_DEF.forEach(([k])=>{const tg=$('[data-th="'+k+'"]',el);themes[k]={enabled:!!(tg&&tg.classList.contains('on')),from:($('#th-from-'+k).value||''),to:($('#th-to-'+k).value||'')}});
+    const active=$('#th-active').value;
+    await db.set('settings','theme',{enabled:$('#th-on').classList.contains('on'),active,themes,snow:$('#th-snow').classList.contains('on'),gift:$('#th-gift').classList.contains('on'),section:$('#th-sec').classList.contains('on'),updated:db.now(),by:(me&&me.email)||'—'});
+    await audit('تعديل الثيمات الموسمية');toast('الثيمات اتحفظت');
+  });
 };
 /* ---------- تحديثات التطبيق ---------- */
 const CHUNK=600*1024, MAX_APK=24*1024*1024;
