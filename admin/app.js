@@ -288,14 +288,17 @@ R.settings=async el=>{
   el.innerHTML=`<div class="grid g2e"><div class="card"><h3><svg class="i"><use href="#i-gear"/></svg>التشغيل</h3>
   <div class="sw"><div class="t">وضع الصيانة<small>يقفل التطبيق برسالة للمستخدمين</small></div><div class="tg ${g.maintenance?'on':''}" id="s-m" role="switch"></div></div>
   <label>رسالة الصيانة</label><input id="s-mm" value="${esc(g.maintenance_msg||'التطبيق في صيانة قصيرة، راجع بعد شوية')}">
-  <label>الحد الأدنى للإصدار (versionCode)<span class="hint">أي إصدار أقل من كده التطبيق بيطلب منه تحديث</span></label><input id="s-v" type="number" value="${esc(g.min_version||0)}">
+  <label>الحد الأدنى للإصدار (versionCode)<span class="hint">أي إصدار أقل من كده التطبيق بيطلب منه تحديث — ومينفعش تكون أكبر من آخر إصدار منشور</span></label><input id="s-v" type="number" value="${esc(g.min_version||0)}">
   <label>إعلان الرئيسية (اختياري)</label><textarea id="s-a">${esc(g.announcement||'')}</textarea></div>
   <div class="card"><h3><svg class="i"><use href="#i-check"/></svg>تشغيل/إيقاف الميزات</h3>${FEATS.map(([k,l])=>`<div class="sw"><div class="t">${l}</div><div class="tg ${f[k]!==false?'on':''}" data-f="${k}" role="switch"></div></div>`).join('')}<div style="margin-top:16px"><button class="btn wide" id="s-ok">حفظ الإعدادات</button></div></div>${themeCard(th)}</div>
   <p class="sm dim">الإعدادات دي بيقراها التطبيق. الميزات اللي لسه مش في إصدار المستخدم بتتجاهلها نسخته لحد ما يحدّث.</p>`;
   $$('.tg',el).forEach(t=>t.onclick=()=>t.classList.toggle('on'));
   $('#s-ok').onclick=async()=>{const m=$('#s-m').classList.contains('on');if(m&&!await confirmBox('تفعيل الصيانة','التطبيق هيتقفل عند كل المستخدمين لحد ما توقفها.',true,'تفعيل'))return;
     guard(async()=>{const features={};$$('[data-f]',el).forEach(t=>features[t.dataset.f]=t.classList.contains('on'));
-      await db.set('settings','general',{maintenance:m,maintenance_msg:$('#s-mm').value.trim(),min_version:parseInt($('#s-v').value)||0,announcement:$('#s-a').value.trim(),features});await audit('تعديل إعدادات التطبيق');toast('اتحفظ')})};
+      let mv=parseInt($('#s-v').value)||0;let note='';
+      const up=(await db.get('settings','update'))||{};const pub=parseInt(up.version_code,10)||0;
+      if(mv>0&&pub>0&&mv>pub){mv=pub;$('#s-v').value=String(pub);note=' • أقل نسخة مسموحة اتظبطت على آخر إصدار منشور ('+pub+')'}else if(mv>0&&!pub){mv=0;$('#s-v').value='0';note=' • مفيش إصدار منشور لسه، فالأقل نسخة مسموحة رجعت صفر'}
+      await db.set('settings','general',{maintenance:m,maintenance_msg:$('#s-mm').value.trim(),min_version:mv,announcement:$('#s-a').value.trim(),features});await audit('تعديل إعدادات التطبيق');toast('اتحفظ'+note)})};
   $('#th-ok').onclick=()=>guard(async()=>{
     const themes={};
     THEMES_DEF.forEach(([k])=>{const tg=$('[data-th="'+k+'"]',el);themes[k]={enabled:!!(tg&&tg.classList.contains('on')),from:($('#th-from-'+k).value||''),to:($('#th-to-'+k).value||'')}});
