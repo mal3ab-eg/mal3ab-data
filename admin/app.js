@@ -269,7 +269,7 @@ const FEATS=[['leagues','الدوريات'],['videos','الفيديوهات ال
 const THEMES_DEF=[['newyear','رأس السنة ✨','2026-12-31','2027-01-02'],['christmas','كريسماس 🎄','2026-12-20','2027-01-07'],['ramadan','رمضان 🌙','',''],['eid','العيد 🎉','','']];
 function themeCard(th){
   const t=th||{},themes=t.themes||{};
-  return `<div class="card"><h3><svg class="i"><use href="#i-bell"/></svg>الثيمات الموسمية</h3>
+  return `<div class="card" style="grid-column:1/-1"><h3><svg class="i"><use href="#i-bell"/></svg>الثيمات الموسمية</h3>
   <div class="sw"><div class="t">تشغيل الثيمات<small>لو مقفول، التطبيق بيرجع للشكل العادي فورًا</small></div><div class="tg ${t.enabled!==false?'on':''}" id="th-on" role="switch"></div></div>
   <label>الثيم الشغّال<span class="hint">«تلقائي» بيفعّل الثيم اللي تاريخ النهاردة جوه نافذته</span></label>
   <select id="th-active">${[['auto','تلقائي — حسب التاريخ'],['christmas','كريسماس 🎄'],['ramadan','رمضان 🌙'],['eid','العيد 🎉'],['newyear','رأس السنة ✨']].map(([k,l])=>`<option value="${k}" ${((t.active||'auto')===k)?'selected':''}>${l}</option>`).join('')}</select>
