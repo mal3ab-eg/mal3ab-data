@@ -1,0 +1,74 @@
+name: publish-update-2.7.29
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Publish settings/update + apk chunks
+        env:
+          FCM_SA_JSON: ${{ secrets.FCM_SA_JSON }}
+        run: |
+          cat > /tmp/pub.mjs <<'JS'
+          import crypto from 'node:crypto';
+          const SA = JSON.parse(process.env.FCM_SA_JSON || '{}');
+          if (!SA.client_email || !SA.private_key) { console.error('NO_SA'); process.exit(1); }
+          const PROJECT = SA.project_id;
+          const b64u = b => Buffer.from(b).toString('base64url');
+          const now = Math.floor(Date.now() / 1000);
+          const h = b64u(JSON.stringify({ alg: 'RS256', typ: 'JWT' }));
+          const c = b64u(JSON.stringify({ iss: SA.client_email, scope: 'https://www.googleapis.com/auth/datastore', aud: 'https://oauth2.googleapis.com/token', iat: now, exp: now + 3600 }));
+          const s = crypto.createSign('RSA-SHA256'); s.update(h + '.' + c);
+          const jwt = h + '.' + c + '.' + s.sign(SA.private_key, 'base64url');
+          const tr = await fetch('https://oauth2.googleapis.com/token', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams({ grant_type: 'urn:ietf:params:oauth:grant-type:jwt-bearer', assertion: jwt }) });
+          const tj = await tr.json();
+          if (!tj.access_token) { console.error('TOKEN_ERR', JSON.stringify(tj)); process.exit(1); }
+          const H = { Authorization: 'Bearer ' + tj.access_token, 'Content-Type': 'application/json' };
+          const base = `https://firestore.googleapis.com/v1/projects/${PROJECT}/databases/(default)/documents/settings`;
+          const VC = 40, VN = '2.7.29';
+          const NOTES = [
+            'الثيمات الموسمية: كريسماس ورمضان والعيد ورأس السنة — ألوان وشخصية لكل موسم، بتتفعّل وتقف لوحدها من لوحة التحكم بتاريخ بداية ونهاية، من غير تحديث للتطبيق.',
+            'كريسماس: أحمر وأخضر ودهبي، ثلج خفيف في الخلفية، وكروت الماتشات بشكل كروت هدايا.',
+            'قسم «ماتشات الأعياد» في الرئيسية: ماتشات الفترة من النهاردة ورايح، واسمه بيتغيّر مع الموسم.',
+            'شريط ترحيب موسمي وعلامة الموسم في هيدر التطبيق.',
+            'إصلاح «مفتوح ومجاني»: قنوات beIN كانت بتظهر مفتوحة بالغلط.',
+            'إصلاح منتقي الفرق المفضلة: البحث بقى بيكتب في مكانه الصح.'
+          ].join('\n');
+          const APK_URL = 'https://github.com/mal3ab-eg/hadaf/releases/latest/download/hadaf.apk';
+          const r = await fetch(APK_URL);
+          if (!r.ok) { console.error('APK_HTTP', r.status); process.exit(1); }
+          const apk = Buffer.from(await r.arrayBuffer());
+          const sha = crypto.createHash('sha256').update(apk).digest('hex');
+          const CH = 600 * 1024;
+          const n = Math.ceil(apk.length / CH);
+          console.log('apk', apk.length, 'sha', sha, 'chunks', n);
+          for (let i = 0; i < n; i++) {
+            const b64 = apk.subarray(i * CH, (i + 1) * CH).toString('base64');
+            const body = { fields: { i: { integerValue: String(i) }, v: { integerValue: String(VC) }, b64: { stringValue: b64 } } };
+            const pr = await fetch(`${base}/apk_${i}`, { method: 'PATCH', headers: H, body: JSON.stringify(body) });
+            if (!pr.ok) { console.error('CHUNK_FAIL', i, pr.status, (await pr.text()).slice(0, 300)); process.exit(1); }
+            if (i % 5 === 0) console.log('wrote chunk', i);
+          }
+          for (let i = n; i < n + 6; i++) {
+            const dr = await fetch(`${base}/apk_${i}`, { method: 'DELETE', headers: H });
+            if (dr.ok) console.log('deleted stale chunk', i);
+          }
+          const meta = { fields: {
+            version_code: { integerValue: String(VC) },
+            version_name: { stringValue: VN },
+            notes: { stringValue: NOTES },
+            size: { integerValue: String(apk.length) },
+            chunks: { integerValue: String(n) },
+            sha256: { stringValue: sha },
+            url: { stringValue: '' },
+            updated: { timestampValue: new Date().toISOString() },
+            by: { stringValue: 'admin@mal3ab.app' }
+          } };
+          const mr = await fetch(`${base}/update`, { method: 'PATCH', headers: H, body: JSON.stringify(meta) });
+          if (!mr.ok) { console.error('META_FAIL', mr.status, (await mr.text()).slice(0, 300)); process.exit(1); }
+          console.log('META_OK chunks=' + n + ' sha=' + sha + ' size=' + apk.length);
+          JS
+          node /tmp/pub.mjs
