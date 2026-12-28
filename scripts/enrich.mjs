@@ -26,7 +26,11 @@ export function decorate(result) {
     }
     return t;
   };
-  for (const m of result.matches) { one(m.home, m.home.name, m.home.short); one(m.away, m.away.name, m.away.short); }
+  for (const m of result.matches) {
+    one(m.home, m.home.name, m.home.short);
+    one(m.away, m.away.name, m.away.short);
+    for (const t of [m.home, m.away]) if (!String(t.name_ar || '').trim()) t.name_ar = t.name || '';
+  }
   for (const s of result.standings) for (const r of s.table) {
     const t = one({}, r.team); if (t.name_ar) r.team_ar = t.name_ar; if (t.crest) r.crest = t.crest;
   }
