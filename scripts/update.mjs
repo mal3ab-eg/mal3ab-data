@@ -14,7 +14,7 @@ const OUT = 'data/data.json';
 const OF_KEY = process.env.OPENFOOT_API_KEY || '';
 const COMPS = ['PL', 'PD', 'SA', 'BL1', 'FL1', 'CL']; // football-data codes we keep (everything else is dropped)
 const CAF_CODES = ['CAFCL', 'CAFCONF']; // ESPN-sourced African club competitions
-const EGYCUP_CODES = ['EGYCUP']; // Egypt Cup, 365Scores
+const EGYCUP_CODES = ['EGYCUP', 'EGYSC']; // Egypt Cup + Egyptian Super Cup, 365Scores
 const AR_NAMES = { PL: 'الدوري الإنجليزي الممتاز', PD: 'الدوري الإسباني', SA: 'الدوري الإيطالي', BL1: 'الدوري الألماني', FL1: 'الدوري الفرنسي', CL: 'دوري أبطال أوروبا', SAU1: 'الدوري السعودي', EGY1: 'الدوري المصري الممتاز', CAFCL: 'دوري أبطال أفريقيا', CAFCONF: 'كأس الكونفدرالية الأفريقية', ...ESPN_NAMES };
 const OF_COMPS = [{ id: 'comp_saudi_pro_league_sau', code: 'SAU1' }, { id: 'comp_egyptian_prem_egy', code: 'EGY1' }];
 const OF_MATCH_EVERY_MIN = 55, OF_TABLE_EVERY_MIN = 170; // keeps OpenFoot free quota (5000/month) safe
