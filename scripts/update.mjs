@@ -191,14 +191,17 @@ async function summarize(items) {
   return { news: kept, ai };
 }
 
-const normName = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+const normName = (s) => String(s || '').toLowerCase()
+  .replace(/[\u064B-\u0652\u0640]/g, '').replace(/[\u0623\u0625\u0622\u0671]/g, '\u0627').replace(/\u0649/g, '\u064A').replace(/\u0629/g, '\u0647').replace(/\u0624/g, '\u0648').replace(/\u0626/g, '\u064A')
+  .normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9\u0621-\u064a ]/g, ' ').replace(/\s+/g, ' ').trim();
 const srcPrio = (m) => (String(m.id).startsWith('espn-') ? 3 : String(m.id).startsWith('caf-') ? 2 : 1);
 // Same fixture from two sources, or one club twice on the same day: keep the better source, drop the copy.
 function dedupe(list) {
   const kept = [], seenFixture = new Set();
   for (const m of [...list].sort((a, b) => srcPrio(a) - srcPrio(b) || a.utc_date.localeCompare(b.utc_date))) {
     const day = m.utc_date.slice(0, 10);
-    const h = normName(m.home.name), a = normName(m.away.name);
+    const h = normName(m.home.name_ar || m.home.name), a = normName(m.away.name_ar || m.away.name);
+    if (!h || !a) { kept.push(m); continue; }
     const k1 = `${day}|${h}|${a}`, k2 = `${day}|${a}|${h}`;
     if (seenFixture.has(k1) || seenFixture.has(k2)) { log('dedupe: same fixture twice', m.competition.name, m.home.name, m.away.name); continue; }
     seenFixture.add(k1); kept.push(m);
@@ -206,7 +209,8 @@ function dedupe(list) {
   const final = [], teamDay = new Map();
   for (const m of kept) {
     const day = m.utc_date.slice(0, 10);
-    const hk = `${day}|${normName(m.home.name)}`, ak = `${day}|${normName(m.away.name)}`;
+    const hk = `${day}|${normName(m.home.name_ar || m.home.name)}`, ak = `${day}|${normName(m.away.name_ar || m.away.name)}`;
+    if (hk.endsWith('|') || ak.endsWith('|')) { final.push(m); continue; }
     const clash = teamDay.get(hk) || teamDay.get(ak);
     if (clash && clash.competition.name !== m.competition.name) { log('dedupe: club twice in a day', m.home.name, m.away.name, m.competition.name, 'vs', clash.competition.name); continue; }
     teamDay.set(hk, m); teamDay.set(ak, m); final.push(m);
