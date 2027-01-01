@@ -1,9 +1,14 @@
-// Egypt Cup (كأس مصر) from 365Scores' public web API — the same free, keyless feed the TV script already uses.
-// Covers the whole season: qualification, round of 32, round of 16, then the quarter-finals and semi-finals as
-// 365Scores publishes them. Arabic names come from langId=27. Fails soft: returns [] on any problem.
-const COMP = 553;
+// Egyptian cup competitions from 365Scores' public web API — the same free, keyless feed the TV script already uses.
+// Covers the whole season: qualification rounds, round of 32, round of 16, then the quarter-finals and semi-finals
+// as 365Scores publishes them, plus the Egyptian Super Cup. Arabic names come from langId=27.
+// Fails soft: returns [] on any problem.
+const COMPS = [
+  { id: 553, code: 'EGYCUP', name: 'كأس مصر' },
+  { id: 5595, code: 'EGYSC', name: 'كأس السوبر المصري' },
+];
 const BASE = 'https://webws.365scores.com/web';
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36';
+const SINCE = Date.parse('2026-08-01T00:00:00Z'); // current season only; older editions are not fixtures
 const log = (...a) => console.log('[egycup]', ...a);
 
 // 365Scores carries a couple of odd Arabic names; keep the ones people use.
@@ -43,27 +48,33 @@ const side = (c) => {
 const scoreOf = (c) => { const n = Number(c?.score); return Number.isFinite(n) && n >= 0 ? n : null; };
 
 export async function getEgyptCupMatches() {
-  const games = new Map();
-  for (const ep of ['games/results', 'games/fixtures']) {
-    try {
-      const j = await get(`${ep}/?appTypeId=5&langId=27&timezoneName=Africa/Cairo&userCountryId=131&competitions=${COMP}`);
-      for (const g of j.games || []) if (g && g.id && g.homeCompetitor && g.awayCompetitor) games.set(g.id, g);
-    } catch (e) { log('fail', ep, e.message); }
-  }
   const out = [];
-  for (const g of games.values()) {
-    const st = status(g);
-    out.push({
-      id: 'egc-' + g.id,
-      competition: { code: 'EGYCUP', name: 'كأس مصر' },
-      utc_date: new Date(g.startTime).toISOString(),
-      status: st,
-      home: side(g.homeCompetitor),
-      away: side(g.awayCompetitor),
-      score: { home: st === 'SCHEDULED' ? null : scoreOf(g.homeCompetitor), away: st === 'SCHEDULED' ? null : scoreOf(g.awayCompetitor) },
-      venue: g.fieldName || g.venueName || '',
-      round: String(g.stageName || '').trim(),
-    });
+  const seen = new Set();
+  for (const C of COMPS) {
+    for (const ep of ['games/results', 'games/fixtures']) {
+      let j;
+      try {
+        j = await get(`${ep}/?appTypeId=5&langId=27&timezoneName=Africa/Cairo&userCountryId=131&competitions=${C.id}`);
+      } catch (e) { log('fail', C.code, ep, e.message); continue; }
+      for (const g of j.games || []) {
+        if (!g || !g.id || !g.homeCompetitor || !g.awayCompetitor || seen.has(g.id)) continue;
+        const t = Date.parse(g.startTime);
+        if (!Number.isFinite(t) || t < SINCE) continue;
+        seen.add(g.id);
+        const st = status(g);
+        out.push({
+          id: 'egc-' + g.id,
+          competition: { code: C.code, name: C.name },
+          utc_date: new Date(g.startTime).toISOString(),
+          status: st,
+          home: side(g.homeCompetitor),
+          away: side(g.awayCompetitor),
+          score: { home: st === 'SCHEDULED' ? null : scoreOf(g.homeCompetitor), away: st === 'SCHEDULED' ? null : scoreOf(g.awayCompetitor) },
+          venue: g.fieldName || g.venueName || '',
+          round: String(g.stageName || '').trim(),
+        });
+      }
+    }
   }
   log(`matches ${out.length}`);
   return out;
