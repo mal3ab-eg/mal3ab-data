@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import { createHash } from 'node:crypto';
 import { getCafMatches } from './caf.mjs';
 import { getEspnMatches, ESPN_CODES, ESPN_NAMES } from './espn.mjs';
+import { getEgyptCupMatches } from './egycup.mjs';
 
 const FD_KEY = process.env.FOOTBALL_DATA_KEY || '';
 const GEMINI_KEY = process.env.GEMINI_API_KEY || '';
@@ -13,6 +14,7 @@ const OUT = 'data/data.json';
 const OF_KEY = process.env.OPENFOOT_API_KEY || '';
 const COMPS = ['PL', 'PD', 'SA', 'BL1', 'FL1', 'CL']; // football-data codes we keep (everything else is dropped)
 const CAF_CODES = ['CAFCL', 'CAFCONF']; // ESPN-sourced African club competitions
+const EGYCUP_CODES = ['EGYCUP']; // Egypt Cup, 365Scores
 const AR_NAMES = { PL: 'الدوري الإنجليزي الممتاز', PD: 'الدوري الإسباني', SA: 'الدوري الإيطالي', BL1: 'الدوري الألماني', FL1: 'الدوري الفرنسي', CL: 'دوري أبطال أوروبا', SAU1: 'الدوري السعودي', EGY1: 'الدوري المصري الممتاز', CAFCL: 'دوري أبطال أفريقيا', CAFCONF: 'كأس الكونفدرالية الأفريقية', ...ESPN_NAMES };
 const OF_COMPS = [{ id: 'comp_saudi_pro_league_sau', code: 'SAU1' }, { id: 'comp_egyptian_prem_egy', code: 'EGY1' }];
 const OF_MATCH_EVERY_MIN = 55, OF_TABLE_EVERY_MIN = 170; // keeps OpenFoot free quota (5000/month) safe
@@ -216,7 +218,7 @@ const minsSince = (iso) => (iso ? (Date.now() - Date.parse(iso)) / 60000 : Infin
 const src = { ...(old.sources || {}) };
 const keepOld = (codes, arr) => (arr || []).filter((x) => codes.includes(x.competition.code));
 const OF_CODES = OF_COMPS.map((c) => c.code);
-let fdMatches = keepOld(COMPS, old.matches), ofMatches = keepOld(OF_CODES, old.matches), cafMatches = keepOld(CAF_CODES, old.matches), espnMatches = keepOld(ESPN_CODES, old.matches);
+let fdMatches = keepOld(COMPS, old.matches), ofMatches = keepOld(OF_CODES, old.matches), cafMatches = keepOld(CAF_CODES, old.matches), espnMatches = keepOld(ESPN_CODES, old.matches), egyMatches = keepOld(EGYCUP_CODES, old.matches);
 let fdStand = keepOld(COMPS, old.standings), ofStand = keepOld(OF_CODES, old.standings);
 if (FD_KEY) {
   try { fdMatches = await getMatches(); } catch (e) { log('matches failed', e.message); }
@@ -227,6 +229,7 @@ if (OF_KEY) {
   if (minsSince(src.openfoot_standings_at) >= OF_TABLE_EVERY_MIN) { const t = await getOfStandings(); if (t && t.length) { ofStand = t; src.openfoot_standings_at = new Date().toISOString(); } }
 } else log('no OPENFOOT_API_KEY: keeping old Saudi/Egypt data');
 try { const c = await getCafMatches(); if (c && c.length) cafMatches = c; else log('caf: empty, keeping old CAF matches'); } catch (e) { log('caf failed, keeping old CAF matches', e.message); }
+try { const e = await getEgyptCupMatches(); if (e && e.length) egyMatches = e; else log('egycup: empty, keeping old Egypt Cup matches'); } catch (e) { log('egycup failed, keeping old Egypt Cup matches', e.message); }
 // ESPN cup/continental competitions: the next round per league plus today and tomorrow, every run.
 const ymdOff = (n) => new Date(Date.now() + n * 86400000).toISOString().slice(0, 10).replace(/-/g, '');
 espnMatches = espnMatches.filter((m) => m.utc_date > new Date(Date.now() - 2 * 86400000).toISOString());
@@ -239,7 +242,7 @@ try {
   } else log('espn: empty, keeping old extra-competition matches');
 } catch (e) { log('espn failed, keeping old extra-competition matches', e.message); }
 const result = { version: 1, updated_at: new Date().toISOString(), delayed_scores: true,
-  matches: dedupe([...fdMatches, ...ofMatches, ...cafMatches, ...espnMatches]),
+  matches: dedupe([...fdMatches, ...ofMatches, ...cafMatches, ...egyMatches, ...espnMatches]),
   standings: [...fdStand, ...ofStand], news: (old.news || []).filter((n) => !/BBC|Sky Sports/i.test(n.source || '')), ai: old.ai || {}, sources: src };
 try { const items = await getNews(); log('news items', items.length); if (items.length) { const r = await summarize(items); if (r.news.length) { result.news = r.news; } result.ai = r.ai; } } catch (e) { log('news failed', e.message); }
 
